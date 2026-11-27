@@ -1,0 +1,921 @@
+[
+  {
+    "id": 1,
+    "elementId": "EL1",
+    "title": "Modul 1: Klasifikasi dan Keanekaragaman Makhluk Hidup",
+    "subtitle": "Taksonomi, Binomial Nomenklatur, Tingkat Keanekaragaman Hayati, Biogeografi Indonesia & Konservasi",
+    "duration": "45 Menit",
+    "indicators": [
+      "IND-01",
+      "IND-02",
+      "IND-03",
+      "IND-04"
+    ],
+    "objectives": [
+      "Menjelaskan tujuan, dasar klasifikasi (alami, artifisial, filogenetik), urutan takson, serta aturan penulisan nama ilmiah (binomial nomenklatur).",
+      "Mengelompokkan organisme ke dalam sistem lima kingdom atau tiga domain berdasarkan ciri struktur sel, cara memperoleh nutrisi, dan hubungan kekerabatan.",
+      "Membedakan keanekaragaman tingkat gen, jenis, dan ekosistem serta menganalisis persebaran fauna Indonesia berdasarkan Garis Wallace dan Weber.",
+      "Mengevaluasi ancaman kelestarian hayati dan menentukan strategi konservasi insitu maupun eksitu yang tepat."
+    ],
+    "explanation": [
+      {
+        "heading": "A. Prinsip Klasifikasi dan Aturan Binomial Nomenklatur",
+        "body": "Klasifikasi adalah pengelompokan makhluk hidup secara sistematis berdasarkan persamaan dan perbedaan ciri untuk mempermudah pengenalan serta mempelajari hubungan kekerabatan evolusioner (filogeni). Urutan tingkat takson dari tertinggi ke terendah adalah: Domain → Kingdom → Filum (hewan) / Divisio (tumbuhan) → Kelas → Ordo → Famili → Genus → Spesies. Semakin rendah tingkat takson, semakin banyak persamaan ciri dan semakin dekat hubungan kekerabatannya. Menurut aturan Carolus Linnaeus (Binomial Nomenklatur), nama spesies terdiri atas dua kata bahasa Latin/yang dilatinkan: kata pertama adalah Genus (huruf awal kapital), kata kedua adalah penunjuk spesies (huruf kecil semua), dan ditulis miring (Oryza sativa) atau digarisbawahi terpisah."
+      },
+      {
+        "heading": "B. Tingkat Keanekaragaman Hayati & Biogeografi Nusantara",
+        "body": "Keanekaragaman hayati terbagi atas tiga tingkatan: (1) Keanekaragaman Gen, yaitu variasi susunan gen dalam satu spesies yang sama (contoh: varietas padi IR64, Rojolele, Pandan Wangi; kucing anggora dan persia); (2) Keanekaragaman Jenis (Spesies), yaitu variasi antarspesies berbeda dalam satu famili atau ekosistem (contoh: harimau Panthera tigris, singa Panthera leo, dan macan tutul Panthera pardus); (3) Keanekaragaman Ekosistem, yaitu variasi interaksi komunitas biotik dan faktor abiotik pada lingkungan berbeda (contoh: hutan hujan tropis, sabana, mangrove, terumbu karang). Secara biogeografis, Indonesia terbagi menjadi Zona Asiatis (Sumatra, Jawa, Kalimantan; mamalia besar seperti gajah, harimau, orangutan) yang dibatasi Garis Wallace, Zona Peralihan/Wallacea (Sulawesi, Nusa Tenggara, Maluku; fauna endemik seperti anoa, babirusa, komodo, maleo), dan Zona Australis (Papua; mamalia berkantung seperti kanguru pohon, walabi, dan burung cenderawasih) yang dibatasi Garis Weber."
+      },
+      {
+        "heading": "C. Ancaman dan Strategi Konservasi Insitu vs Eksitu",
+        "body": "Ancaman utama keanekaragaman hayati meliputi fragmentasi/hilangnya habitat akibat alih fungsi hutan, eksploitasi berlebihan, polusi, serta masuknya spesies invasif (seperti eceng gondok atau ikan aligator yang menekan spesies asli). Pelestarian dilakukan melalui dua pendekatan: (1) Konservasi Insitu, yaitu pelestarian langsung di habitat aslinya (contoh: Taman Nasional Ujung Kulon untuk badak bercula satu, Taman Nasional Komodo, Cagar Alam Rafflesia); (2) Konservasi Eksitu, yaitu pelestarian di luar habitat aslinya karena habitat asli rusak atau populasi sangat kritis (contoh: Kebun Raya Bogor, Taman Safari, bank plasma nutfah/biji)."
+      }
+    ],
+    "table": {
+      "headers": [
+        "Tingkat Keanekaragaman",
+        "Penyebab Utama",
+        "Ciri Kunci",
+        "Contoh Nyata di Indonesia"
+      ],
+      "rows": [
+        [
+          "Tingkat Gen",
+          "Variasi alel/gen dalam satu spesies",
+          "Mampu kawin dan menghasilkan keturunan fertil",
+          "Pisang raja, pisang ambon, pisang kepok (Musa paradisiaca)"
+        ],
+        [
+          "Tingkat Jenis (Spesies)",
+          "Perbedaan spesies dalam genus/famili",
+          "Umumnya tidak menghasilkan keturunan fertil jika disilangkan",
+          "Kelapa (Cocos nucifera), pinang (Areca catechu), aren (Arenga pinnata)"
+        ],
+        [
+          "Tingkat Ekosistem",
+          "Perbedaan iklim, topografi, tanah, dan komunitas",
+          "Komposisi produsen, konsumen, dan abiotik khas",
+          "Ekosistem mangrove Cilacap, sabana Baluran, hutan lumut Kerinci"
+        ]
+      ]
+    },
+    "dailyExamples": [
+      "Saat berbelanja buah mangga di pasar, adanya mangga gadung, manalagi, dan arumanis menunjukkan keanekaragaman tingkat gen karena semuanya masih spesies Mangifera indica.",
+      "Penggunaan kunci determinasi dikotom sederhana oleh siswa saat mengidentifikasi jenis tanaman obat keluarga (TOGA) di kebun sekolah.",
+      "Penangkaran jalak bali (Leucopsar rothschildi) di kebun binatang sebelum dilepasliarkan kembali ke Taman Nasional Bali Barat merupakan perpaduan konservasi eksitu dan insitu."
+    ],
+    "solvingSteps": [
+      "Langkah 1: Periksa nama ilmiah dua organisme. Jika kata pertama (Genus) sama, keduanya berada dalam satu genus dan famili yang sama (kekerabatan sangat dekat).",
+      "Langkah 2: Bedakan tingkat gen vs jenis dengan menguji apakah contoh yang disebutkan masih satu spesies (varietas/ras) atau sudah berbeda spesies.",
+      "Langkah 3: Untuk soal biogeografi Indonesia, petakan lokasi pulau terhadap Garis Wallace (antara Kalimantan-Sulawesi dan Bali-Lombok) serta Garis Weber (sebelah barat Papua)."
+    ],
+    "workedExample": {
+      "question": "Dua spesies tumbuhan memiliki nama ilmiah Shorea leprosula dan Shorea parvifolia, sedangkan tumbuhan ketiga bernama Dipterocarpus retusus. Manakah pernyataan kekerabatan taksonomi yang paling tepat?",
+      "solution": "Shorea leprosula dan Shorea parvifolia memiliki kata pertama (Genus) yang sama yaitu Shorea, sehingga keduanya berkerabat lebih dekat (satu genus) dibandingkan dengan Dipterocarpus retusus yang berbeda genus."
+    },
+    "commonMistakes": [
+      "Menganggap harimau, singa, dan jaguar sebagai keanekaragaman tingkat gen — padahal ketiganya berbeda spesies dalam genus Panthera (keanekaragaman tingkat jenis).",
+      "Menulis huruf awal penunjuk spesies dengan huruf kapital (misal: Zea Mays — salah; yang benar: Zea mays).",
+      "Tertukar antara lokasi Taman Nasional Ujung Kulon (insitu) dan Kebun Raya Bogor (eksitu)."
+    ],
+    "interactiveQuiz": [
+      {
+        "q": "Penulisan nama ilmiah tanaman jagung yang sesuai kaidah binomial nomenklatur adalah...",
+        "options": [
+          "Zea Mays",
+          "Zea mays (dicetak miring)",
+          "zea mays",
+          "ZEA MAYS"
+        ],
+        "answer": 1,
+        "explanation": "Kata pertama (Genus) diawali huruf kapital, kata kedua (penunjuk spesies) diawali huruf kecil, dan seluruhnya dicetak miring."
+      },
+      {
+        "q": "Fauna endemik seperti anoa, babirusa, dan burung maleo ditemukan pada wilayah biogeografi...",
+        "options": [
+          "Zona Asiatis di sebelah barat Garis Wallace",
+          "Zona Peralihan (Wallacea) antara Garis Wallace dan Garis Weber",
+          "Zona Australis di sebelah timur Garis Weber",
+          "Zona Neotropis"
+        ],
+        "answer": 1,
+        "explanation": "Sulawesi dan Nusa Tenggara berada di Zona Peralihan (Wallacea) yang dibatasi Garis Wallace di barat dan Garis Weber di timur."
+      }
+    ],
+    "summary": [
+      "Urutan takson: Kingdom – Filum/Divisio – Kelas – Ordo – Famili – Genus – Spesies.",
+      "Keanekaragaman hayati meliputi tingkat gen (intraspesies), jenis (antarspesies), dan ekosistem.",
+      "Garis Wallace memisahkan zona Asiatis dan Peralihan; Garis Weber memisahkan zona Peralihan dan Australis.",
+      "Konservasi insitu berlangsung di habitat asli, sedangkan eksitu di luar habitat asli."
+    ],
+    "reflectionPrompts": [
+      "Saya dapat membedakan keanekaragaman tingkat gen, jenis, dan ekosistem beserta contohnya.",
+      "Saya dapat menentukan hubungan kekerabatan dua makhluk hidup berdasarkan nama ilmiahnya.",
+      "Saya mampu mengelompokkan fauna khas Indonesia ke dalam zona Asiatis, Peralihan, dan Australis."
+    ]
+  },
+  {
+    "id": 2,
+    "elementId": "EL1",
+    "title": "Modul 2: Bakteri (Struktur Gram Positif & Negatif; Peranan Bakteri)",
+    "subtitle": "Organisasi Sel Prokariotik, Dinding Sel Peptidoglikan, Rekombinasi Genetik & Peran Ekologis-Medis",
+    "duration": "45 Menit",
+    "indicators": [
+      "IND-05",
+      "IND-06",
+      "IND-07",
+      "IND-08"
+    ],
+    "objectives": [
+      "Membandingkan struktur dinding sel bakteri Gram positif dan Gram negatif serta menjelaskan mekanisme hasil pewarnaan Gram.",
+      "Menganalisis reproduksi bakteri melalui pembelahan biner dan perpindahan materi genetik (transformasi, transduksi, konjugasi).",
+      "Mengidentifikasi peranan bakteri yang menguntungkan dalam industri pangan, fiksasi nitrogen, bioremediasi, dan bioteknologi.",
+      "Menganalisis patogenisitas bakteri penyebab penyakit serta mekanisme resistensi antibiotik."
+    ],
+    "explanation": [
+      {
+        "heading": "A. Perbandingan Bakteri Gram Positif dan Gram Negatif",
+        "body": "Bakteri adalah organisme prokariotik uniseluler yang tidak memiliki membran inti dan organel bermembran ganda. Berdasarkan komposisi dinding selnya, bakteri dibedakan menjadi dua kelompok besar: (1) Bakteri Gram Positif memiliki lapisan peptidoglikan yang sangat tebal (20–80 nm) dan mengandung asam teikoat, tanpa membran luar. Saat diwarnai dengan pewarnaan Gram (kristal violet + iodin, dibilas alkohol, lalu safranin), dinding peptidoglikan tebal menahan kompleks kristal violet-iodin sehingga tampak berwarna ungu. Contoh: Staphylococcus aureus, Bacillus subtilis, Lactobacillus bulgaricus. (2) Bakteri Gram Negatif memiliki lapisan peptidoglikan tipis (2–7 nm) yang diapit membran plasma di dalam dan membran luar yang kaya lipopolisakarida (LPS/endotoksin) di luar. Pembilasan alkohol melarutkan lipid membran luar sehingga warna ungu luntur dan menyerap pewarna tandingan safranin menjadi merah muda/merah. Adanya membran luar LPS membuat bakteri Gram negatif umumnya lebih kebal terhadap antibiotik penisilin dan lisozim. Contoh: Escherichia coli, Salmonella typhi, Vibrio cholerae."
+      },
+      {
+        "heading": "B. Reproduksi dan Rekombinasi Genetik Bakteri",
+        "body": "Bakteri memperbanyak diri secara aseksual melalui pembelahan biner (amitosis) yang berlangsung sangat cepat pada kondisi optimum (generasi E. coli hanya ±20 menit). Untuk memperoleh variasi genetik baru tanpa reproduksi seksual sejati, bakteri melakukan paraseksual (rekombinasi genetik) melalui tiga cara: (1) Transformasi, pengambilan fragmen DNA telanjang langsung dari lingkungan sekitar; (2) Transduksi, pemindahan materi genetik dari satu bakteri ke bakteri lain melalui perantara virus bakteriofage; (3) Konjugasi, transfer plasmid (seperti plasmid F atau plasmid R pembawa gen resistensi antibiotik) secara langsung melalui jembatan sitoplasma/pilus seks."
+      },
+      {
+        "heading": "C. Peranan Menguntungkan dan Merugikan Bakteri",
+        "body": "Banyak bakteri sangat bermanfaat bagi manusia: Rhizobium leguminosarum bersimbiosis dengan bintil akar kacang-kacangan menambat N₂ bebas menjadi amonia; Azotobacter dan Clostridium pasteurianum memfiksasi N₂ secara bebas; Nitrosomonas dan Nitrobacter berperan dalam nitrifikasi; Lactobacillus bulgaricus dan Streptococcus thermophilus membuat yoghurt; Acetobacter xylinum membuat nata de coco; Methanobacterium menghasilkan biogas; Pseudomonas putida mendegradasi tumpahan minyak (bioremediasi); serta Escherichia coli rekayasa menghasilkan hormon insulin manusia. Sebaliknya, bakteri patogen menimbulkan penyakit seperti Mycobacterium tuberculosis (TBC), Vibrio cholerae (kolera), Clostridium tetani (tetanus), dan Treponema pallidum (sifilis)."
+      }
+    ],
+    "table": {
+      "headers": [
+        "Karakteristik",
+        "Bakteri Gram Positif",
+        "Bakteri Gram Negatif"
+      ],
+      "rows": [
+        [
+          "Ketebalan Peptidoglikan",
+          "Tebal (20–80 nm), berlapis-lapis",
+          "Tipis (2–7 nm), lapisan tunggal"
+        ],
+        [
+          "Membran Luar (LPS)",
+          "Tidak ada",
+          "Ada, mengandung lipopolisakarida (endotoksin)"
+        ],
+        [
+          "Asam Teikoat",
+          "Ada pada dinding sel",
+          "Tidak ada"
+        ],
+        [
+          "Hasil Pewarnaan Gram",
+          "Ungu (menahan kristal violet)",
+          "Merah / merah muda (menyerap safranin)"
+        ],
+        [
+          "Sensitivitas Penisilin",
+          "Lebih sensitif terhadap penisilin & lisozim",
+          "Lebih resisten karena terlindung membran luar LPS"
+        ]
+      ]
+    },
+    "dailyExamples": [
+      "Pembuatan yoghurt di rumah menggunakan bibit Lactobacillus bulgaricus yang memfermentasi laktosa susu menjadi asam laktat sehingga protein susu menggumpal.",
+      "Kewaspadaan dokter terhadap penggunaan antibiotik tidak tuntas yang memicu seleksi bakteri pembawa plasmid R melalui konjugasi.",
+      "Penggunaan teknik pewarnaan Gram di laboratorium klinik rumah sakit untuk menentukan jenis antibiotik awal bagi pasien infeksi."
+    ],
+    "solvingSteps": [
+      "Langkah 1: Cek warna hasil pewarnaan Gram pada soal: Ungu = Gram Positif (peptidoglikan tebal); Merah = Gram Negatif (peptidoglikan tipis + membran luar LPS).",
+      "Langkah 2: Untuk rekombinasi genetik, cari kata kunci perantara: DNA bebas (transformasi), virus bakteriofage (transduksi), pilus seks/kontak langsung (konjugasi).",
+      "Langkah 3: Kelompokkan nama spesies bakteri berdasarkan perannya (pangan, pertanian/siklus N, bioremediasi, atau patogen)."
+    ],
+    "workedExample": {
+      "question": "Mengapa antibiotik penisilin yang bekerja menghambat sintesis ikatan silang peptidoglikan jauh lebih efektif membunuh Streptococcus pneumoniae dibandingkan Escherichia coli?",
+      "solution": "Streptococcus pneumoniae adalah bakteri Gram positif dengan dinding peptidoglikan tebal yang terpapar langsung di permukaan luar. Sebaliknya, Escherichia coli adalah bakteri Gram negatif yang memiliki membran luar lipopolisakarida (LPS) yang menghalangi molekul penisilin mencapai lapisan peptidoglikan tipis di dalamnya."
+    },
+    "commonMistakes": [
+      "Mengira bakteri Gram negatif tidak memiliki peptidoglikan sama sekali — Gram negatif tetap memiliki peptidoglikan, hanya saja tipis dan tertutup membran luar.",
+      "Menyamakan endospora bakteri (struktur dorman tahan panas pada Bacillus/Clostridium) dengan alat reproduksi — endospora bukan alat perkembangbiakan, melainkan struktur pertahanan diri."
+    ],
+    "interactiveQuiz": [
+      {
+        "q": "Pemindahan plasmid pembawa gen resistensi antibiotik antarsel bakteri melalui pilus seks disebut...",
+        "options": [
+          "Transformasi",
+          "Transduksi",
+          "Konjugasi",
+          "Pembelahan biner"
+        ],
+        "answer": 2,
+        "explanation": "Konjugasi adalah transfer langsung materi genetik (plasmid) antarbakteri menggunakan pilus seks."
+      },
+      {
+        "q": "Bakteri yang bersimbiosis dengan akar tanaman Leguminosae untuk mengikat nitrogen bebas dari udara adalah...",
+        "options": [
+          "Nitrosomonas",
+          "Rhizobium leguminosarum",
+          "Acetobacter xylinum",
+          "Vibrio cholerae"
+        ],
+        "answer": 1,
+        "explanation": "Rhizobium leguminosarum membentuk bintil akar pada kacang-kacangan dan memfiksasi N₂ udara menjadi senyawa nitrogen yang dapat diserap tumbuhan."
+      }
+    ],
+    "summary": [
+      "Gram positif: peptidoglikan tebal, tanpa membran luar, berwarna ungu. Gram negatif: peptidoglikan tipis, bermembran luar LPS, berwarna merah.",
+      "Rekombinasi genetik bakteri terjadi melalui transformasi, transduksi (fage), dan konjugasi (pilus seks).",
+      "Bakteri berperan vital dalam siklus nitrogen, fermentasi pangan, bioremediasi, dan rekayasa genetika."
+    ],
+    "reflectionPrompts": [
+      "Saya dapat menjelaskan alasan pewarnaan Gram menghasilkan warna ungu vs merah.",
+      "Saya dapat membedakan transformasi, transduksi, dan konjugasi pada bakteri.",
+      "Saya dapat menyebutkan minimal 5 spesies bakteri bermanfaat beserta produk/perannya."
+    ]
+  },
+  {
+    "id": 3,
+    "elementId": "EL1",
+    "title": "Modul 3: Ekosistem (Komponen, Interaksi & Pelestarian Ekosistem)",
+    "subtitle": "Interaksi Biotik-Abiotik, Aliran Energi, Piramida Ekologi, Daur Biogeokimia & Keseimbangan Lingkungan",
+    "duration": "50 Menit",
+    "indicators": [
+      "IND-09",
+      "IND-10",
+      "IND-11"
+    ],
+    "objectives": [
+      "Menganalisis interaksi antarspesies (netralisme, kompetisi, predasi, parasitisme, komensalisme, mutualisme, alelopati) dalam komunitas.",
+      "Menghitung efisiensi transfer energi antartingkat trofik (hukum 10%) serta menafsirkan piramida jumlah, biomassa, dan energi.",
+      "Menganalisis tahapan penting dalam daur karbon, nitrogen, air, dan fosfor serta akibat gangguan pada siklus tersebut.",
+      "Mengevaluasi fenomena eutrofikasi, biomagnifikasi, hujan asam, serta merancang upaya pelestarian ekosistem."
+    ],
+    "explanation": [
+      {
+        "heading": "A. Interaksi Komponen dan Aliran Energi Ekosistem",
+        "body": "Ekosistem tersusun atas komponen abiotik (cahaya, suhu, air, pH, mineral) dan komponen biotik (produsen/autotrof, konsumen/heterotrof, detritivor, dan dekomposer/pengurai). Interaksi antarpopulasi meliputi kompetisi (-/-), predasi (+/-), parasitisme (+/-), komensalisme (+/0), mutualisme (+/+), dan amensalisme/alelopati (-/0). Energi matahari masuk melalui fotosintesis produsen dan mengalir satu arah ke konsumen I, II, dan III. Menurut Hukum 10% Lindeman, rata-rata hanya sekitar 10% energi dari satu tingkat trofik yang tersimpan menjadi biomassa pada tingkat trofik berikutnya, sedangkan 90% lainnya terlepas sebagai panas respirasi atau tidak tercerna. Oleh karena itu, piramida energi selalu berbentuk tegak lurus dan tidak pernah terbalik."
+      },
+      {
+        "heading": "B. Daur Biogeokimia (Karbon, Nitrogen, Fosfor, Air)",
+        "body": "Berbeda dengan energi yang mengalir satu arah, materi unsur kimia didaur ulang melalui daur biogeokimia: (1) Daur Karbon: CO₂ diserap produsen lewat fotosintesis, berpindah melalui rantai makanan, dan kembali ke atmosfer melalui respirasi, dekomposisi, serta pembakaran bahan bakar fosil. (2) Daur Nitrogen: N₂ atmosfer difiksasi oleh Rhizobium/Azotobacter menjadi NH₃/NH₄⁺ → diubah oleh Nitrosomonas menjadi nitrit (NO₂⁻) → diubah oleh Nitrobacter menjadi nitrat (NO₃⁻) yang siap diserap akar tumbuhan (asimilasi) → dikembalikan ke atmosfer oleh bakteri denitrifikasi (Pseudomonas denitrificans). (3) Daur Fosfor: merupakan daur sedimenter yang tidak memiliki fase gas di atmosfer; bersumber dari pelapukan batuan fosfat."
+      },
+      {
+        "heading": "C. Gangguan Ekosistem dan Pelestarian Berkelanjutan",
+        "body": "Aktivitas manusia yang tidak terkendali memicu ketidakseimbangan ekosistem: (1) Eutrofikasi, yakni pengayaan nutrien fosfat dan nitrat dari limbah pupuk/deterjen ke perairan yang memicu ledakan alga (algal bloom), menutupi cahaya, dan menurunkan oksigen terlarut (DO) saat alga mati membusuk sehingga ikan mati massal; (2) Biomagnifikasi (akumulasi biologis), yaitu peningkatan konsentrasi zat pencemar persisten (merkuri, DDT, mikroplastik) pada tingkat trofik tertinggi; (3) Deforestasi dan emisi gas rumah kaca yang mempercepat pemanasan global."
+      }
+    ],
+    "table": {
+      "headers": [
+        "Jenis Piramida Ekologi",
+        "Parameter yang Diukur",
+        "Bentuk Umum",
+        "Pengecualian"
+      ],
+      "rows": [
+        [
+          "Piramida Jumlah",
+          "Jumlah individu per satuan luas",
+          "Umumnya tegak",
+          "Dapat terbalik jika satu pohon besar dihuni ribuan serangga herbivora"
+        ],
+        [
+          "Piramida Biomassa",
+          "Massa kering organisme (g/m²)",
+          "Tegak pada ekosistem darat",
+          "Dapat terbalik di perairan karena fitoplankton bereproduksi sangat cepat meski biomassanya kecil"
+        ],
+        [
+          "Piramida Energi",
+          "Aliran energi (kkal/m²/tahun)",
+          "SELALU TEGAK LURUS",
+          "Tidak pernah terbalik karena hukum termodinamika (hukum 10%)"
+        ]
+      ]
+    },
+    "dailyExamples": [
+      "Fenomena eceng gondok dan alga hijau yang menutupi permukaan danau di dekat area pertanian akibat limpasan pupuk NPK (eutrofikasi).",
+      "Penerapan sistem tumpang sari tanaman palawija dengan kacang tanah di lahan pertanian untuk menyuburkan tanah secara alami lewat bakteri Rhizobium.",
+      "Pembuatan sabuk hijau mangrove di pesisir pantai untuk mencegah abrasi sekaligus menjadi habitat pemijahan ikan dan kepiting."
+    ],
+    "solvingSteps": [
+      "Langkah 1: Untuk perhitungan aliran energi, kalikan energi produsen dengan 0,1 (10%) setiap kali naik satu tingkat trofik.",
+      "Langkah 2: Pada soal daur nitrogen, bedakan urutan: Fiksasi (N₂ → NH₄⁺), Nitrifikasi (NH₄⁺ → NO₂⁻ oleh Nitrosomonas → NO₃⁻ oleh Nitrobacter), dan Denitrifikasi (NO₃⁻ → N₂).",
+      "Langkah 3: Untuk soal pencemaran air, hubungkan tingginya BOD (Biological Oxygen Demand) dengan rendahnya DO (Dissolved Oxygen)."
+    ],
+    "workedExample": {
+      "question": "Jika fitoplankton pada ekosistem danau menangkap energi cahaya matahari dan menghasilkan energi kimia sebesar 25.000 kkal, berapakah energi yang diterima oleh burung pemakan ikan (konsumen tersier)?",
+      "solution": "Fitoplankton (produsen) = 25.000 kkal → Zooplankton (konsumen I) = 2.500 kkal → Ikan kecil (konsumen II) = 250 kkal → Burung pemakan ikan (konsumen III) = 25 kkal."
+    },
+    "commonMistakes": [
+      "Tertukar antara nitrifikasi (mengubah amonia menjadi nitrat yang menyuburkan tanah) dan denitrifikasi (mengubah nitrat menjadi gas N₂ kembali ke udara).",
+      "Mengira dekomposer dan detritivor adalah hal yang sama — detritivor memakan serpihan organik kasar (cacing tanah, keluwing), sedangkan dekomposer menguraikan zat organik menjadi anorganik secara enzimatis (bakteri dan jamur)."
+    ],
+    "interactiveQuiz": [
+      {
+        "q": "Bakteri yang mengoksidasi ion nitrit (NO₂⁻) menjadi ion nitrat (NO₃⁻) dalam siklus nitrogen adalah...",
+        "options": [
+          "Nitrosomonas",
+          "Nitrobacter",
+          "Rhizobium",
+          "Thiobacillus"
+        ],
+        "answer": 1,
+        "explanation": "Nitrosomonas mengubah amonia menjadi nitrit, kemudian Nitrobacter mengubah nitrit menjadi nitrat."
+      },
+      {
+        "q": "Peningkatan konsentrasi logam berat merkuri secara berlipat pada jaringan tubuh ikan tuna dibandingkan fitoplankton disebut...",
+        "options": [
+          "Eutrofikasi",
+          "Biomagnifikasi",
+          "Suksesi primer",
+          "Nitrifikasi"
+        ],
+        "answer": 1,
+        "explanation": "Biomagnifikasi adalah akumulasi polutan persisten yang makin pekat pada tingkat trofik yang lebih tinggi."
+      }
+    ],
+    "summary": [
+      "Aliran energi bersifat satu arah dengan efisiensi ~10% per tingkat trofik sehingga piramida energi selalu tegak.",
+      "Daur nitrogen melibatkan fiksasi, amonifikasi, nitrifikasi (Nitrosomonas & Nitrobacter), asimilasi, dan denitrifikasi.",
+      "Eutrofikasi memicu algal bloom dan penurunan DO, sedangkan biomagnifikasi melipatgandakan kadar polutan di puncak rantai makanan."
+    ],
+    "reflectionPrompts": [
+      "Saya dapat menghitung energi pada tiap tingkat trofik menggunakan aturan 10%.",
+      "Saya memahami urutan proses dan bakteri yang terlibat pada daur nitrogen.",
+      "Saya mampu menjelaskan keterkaitan limbah pupuk dengan penurunan kadar oksigen terlarut (DO) air."
+    ]
+  },
+  {
+    "id": 4,
+    "elementId": "EL2",
+    "title": "Modul 4: Metabolisme Sel (Enzim, Katabolisme & Anabolisme)",
+    "subtitle": "Biokatalisator Enzim, Respirasi Aerob-Anaerob & Fotosintesis (Reaksi Terang dan Siklus Calvin)",
+    "duration": "55 Menit",
+    "indicators": [
+      "IND-12",
+      "IND-13",
+      "IND-14"
+    ],
+    "objectives": [
+      "Menjelaskan struktur holoenzim, cara kerja enzim menurunkan energi aktivasi (lock and key vs induced fit), serta perbedaan inhibitor kompetitif dan nonkompetitif.",
+      "Menganalisis empat tahapan respirasi aerob (glikolisis, dekarboksilasi oksidatif, siklus Krebs, transpor elektron) beserta lokasi, substrat, dan hasil ATP/NADH/FADH₂.",
+      "Membandingkan respirasi aerob dengan fermentasi alkohol dan fermentasi asam laktat.",
+      "Menganalisis reaksi terang (fotofosforilasi siklik & nonsiklik) dan reaksi gelap (siklus Calvin) pada fotosintesis."
+    ],
+    "explanation": [
+      {
+        "heading": "A. Sifat, Cara Kerja, dan Regulasi Enzim",
+        "body": "Enzim adalah biokatalisator protein yang mempercepat laju reaksi biokimia dengan cara menurunkan energi aktivasi tanpa ikut habis bereaksi. Enzim bekerja spesifik pada substrat tertentu sesuai model Lock and Key (gembok-kunci) atau Induced Fit (kecocokan terinduksi). Aktivitas enzim dipengaruhi suhu (optimum sekitar 35–40°C pada manusia; di atas 55°C protein enzim mengalami denaturasi permanen), pH (pepsin optimum pada pH 2, amilase pada pH 7, tripsin pada pH 8), konsentrasi enzim dan substrat, serta inhibitor. Inhibitor kompetitif bersaing langsung menempati sisi aktif enzim dan dapat diatasi dengan menambah konsentrasi substrat, sedangkan inhibitor nonkompetitif berikatan pada sisi alosterik sehingga mengubah bentuk sisi aktif dan tidak dapat diatasi hanya dengan menambah substrat."
+      },
+      {
+        "heading": "B. Katabolisme: Respirasi Aerob dan Fermentasi",
+        "body": "Respirasi aerob mengoksidasi 1 molekul glukosa (C₆H₁₂O₆) secara sempurna menjadi 6 CO₂ + 6 H₂O + energi (36–38 ATP) melalui empat tahap: (1) Glikolisis (sitoplasma): 1 glukosa → 2 asam piruvat + 2 ATP + 2 NADH; (2) Dekarboksilasi Oksidatif (matriks mitokondria): 2 piruvat → 2 asetil-KoA + 2 CO₂ + 2 NADH; (3) Siklus Krebs (matriks mitokondria): 2 asetil-KoA → 4 CO₂ + 2 ATP + 6 NADH + 2 FADH₂; (4) Sistem Transpor Elektron & Kemiosmosis (krista mitokondria): oksidasi 10 NADH dan 2 FADH₂ dengan oksigen sebagai akseptor elektron terakhir menghasilkan ±32–34 ATP dan H₂O. Tanpa oksigen, sel melakukan fermentasi di sitoplasma: fermentasi alkohol oleh Saccharomyces menghasilkan 2 etanol + 2 CO₂ + 2 ATP, sedangkan fermentasi asam laktat di sel otot menghasilkan 2 asam laktat + 2 ATP tanpa membebaskan CO₂."
+      },
+      {
+        "heading": "C. Anabolisme: Fotosintesis (Reaksi Terang & Siklus Calvin)",
+        "body": "Fotosintesis menyintesis glukosa dari CO₂ dan H₂O menggunakan energi cahaya di kloroplas melalui dua tahap: (1) Reaksi Terang (membran tilakoid/grana): fotofosforilasi nonsiklik melibatkan Fotosistem II (P680) dan Fotosistem I (P700), memecah air (fotolisis: 2H₂O → 4H⁺ + 4e⁻ + O₂) serta menghasilkan ATP dan NADPH untuk dibawa ke stroma. (2) Siklus Calvin / Reaksi Gelap (stroma): tidak membutuhkan cahaya langsung tetapi bergantung pada ATP dan NADPH dari reaksi terang. Terdiri atas tiga fase: fiksasi CO₂ oleh enzim RuBisCO ke senyawa RuBP (5C) membentuk 3-PGA, reduksi 3-PGA menjadi G3P/PGAL menggunakan ATP dan NADPH, serta regenerasi RuBP."
+      }
+    ],
+    "table": {
+      "headers": [
+        "Tahap Respirasi Aerob",
+        "Lokasi Seluler",
+        "Bahan Masuk (Substrat)",
+        "Produk Utama per 1 Glukosa"
+      ],
+      "rows": [
+        [
+          "1. Glikolisis",
+          "Sitoplasma (Sitosol)",
+          "1 Glukosa (6C)",
+          "2 Asam piruvat (3C), 2 ATP, 2 NADH"
+        ],
+        [
+          "2. Dekarboksilasi Oksidatif",
+          "Matriks Mitokondria",
+          "2 Asam piruvat (3C)",
+          "2 Asetil-KoA (2C), 2 CO₂, 2 NADH"
+        ],
+        [
+          "3. Siklus Krebs",
+          "Matriks Mitokondria",
+          "2 Asetil-KoA (2C)",
+          "4 CO₂, 2 ATP, 6 NADH, 2 FADH₂"
+        ],
+        [
+          "4. Transpor Elektron",
+          "Krista (Membran Dalam)",
+          "10 NADH, 2 FADH₂, 6 O₂",
+          "32–34 ATP, 6 H₂O"
+        ]
+      ]
+    },
+    "dailyExamples": [
+      "Rasa pegal dan kaku pada otot betis setelah berlari cepat terjadi akibat penumpukan asam laktat dari fermentasi anaerob saat suplai oksigen otot tidak mencukupi.",
+      "Pengembangan adonan roti menggunakan ragi Saccharomyces cerevisiae memanfaatkan gas CO₂ hasil fermentasi alkohol agar roti mengembang berpori.",
+      "Penyimpanan sayur dan daging di lemari es (suhu 4°C) memperlambat kerja enzim pembusuk secara reversibel tanpa merusak struktur proteinnya."
+    ],
+    "solvingSteps": [
+      "Langkah 1: Ingat jembatan keledai respirasi: \"Gli-Si → DO-Mat → Krebs-Mat → STE-Krista\" untuk lokasi masing-masing tahap.",
+      "Langkah 2: Perhatikan sumber gas O₂ pada fotosintesis: berasal dari fotolisis H₂O pada reaksi terang, BUKAN dari pemecahan CO₂.",
+      "Langkah 3: Pada grafik enzim, bedakan kurva suhu rendah (inaktif sementara, masih bisa aktif jika dihangatkan) vs suhu tinggi >60°C (denaturasi permanen)."
+    ],
+    "workedExample": {
+      "question": "Seorang peneliti memberikan tanaman air Hydrilla sumber CO₂ yang atom oksigennya diberi label radioaktif (C¹⁸O₂). Di manakah atom radioaktif ¹⁸O akan ditemukan setelah proses fotosintesis berlangsung?",
+      "solution": "Atom oksigen dari CO₂ akan difiksasi dalam Siklus Calvin di stroma dan masuk ke dalam molekul glukosa (C₆H₁₂¹⁸O₆) serta sebagian air hasil kondensasi, sedangkan gas O₂ bebas yang dilepaskan berasal seluruhnya dari fotolisis H₂O."
+    },
+    "commonMistakes": [
+      "Mengira gas O₂ yang dihasilkan tumbuhan saat fotosintesis berasal dari CO₂ — padahal O₂ berasal dari fotolisis H₂O di Fotosistem II.",
+      "Mengira fermentasi asam laktat menghasilkan gelembung gas CO₂ — fermentasi asam laktat TIDAK menghasilkan CO₂ (berbeda dengan fermentasi alkohol)."
+    ],
+    "interactiveQuiz": [
+      {
+        "q": "Akseptor elektron terakhir pada rantai transpor elektron di krista mitokondria yang kemudian bergabung dengan ion H⁺ membentuk air adalah...",
+        "options": [
+          "CO₂",
+          "O₂",
+          "NAD⁺",
+          "Asam piruvat"
+        ],
+        "answer": 1,
+        "explanation": "Oksigen (O₂) berfungsi sebagai akseptor elektron terakhir pada sistem transpor elektron dan bereaksi dengan ion H⁺ membentuk H₂O."
+      },
+      {
+        "q": "Fase pada Siklus Calvin di mana enzim RuBisCO menggabungkan CO₂ dengan senyawa berkarbon lima RuBP disebut...",
+        "options": [
+          "Fotolisis",
+          "Fiksasi karbon",
+          "Reduksi",
+          "Regenerasi"
+        ],
+        "answer": 1,
+        "explanation": "Fiksasi karbon adalah tahap pertama Siklus Calvin yang dikatalisis oleh enzim RuBisCO."
+      }
+    ],
+    "summary": [
+      "Enzim menurunkan energi aktivasi; inhibitor kompetitif bersaing di sisi aktif, sedangkan nonkompetitif menempel di sisi alosterik.",
+      "Respirasi aerob menghasilkan 36–38 ATP per glukosa melalui glikolisis, DO, siklus Krebs, dan STE.",
+      "Reaksi terang (tilakoid) menghasilkan ATP, NADPH, dan O₂; Siklus Calvin (stroma) memfiksasi CO₂ menjadi glukosa."
+    ],
+    "reflectionPrompts": [
+      "Saya dapat menyebutkan lokasi, bahan, dan produk setiap tahap respirasi aerob.",
+      "Saya dapat membedakan inhibitor kompetitif dan nonkompetitif pada grafik laju reaksi enzim.",
+      "Saya memahami keterkaitan produk reaksi terang (ATP & NADPH) dengan Siklus Calvin."
+    ]
+  },
+  {
+    "id": 5,
+    "elementId": "EL3",
+    "title": "Modul 5: Transport dan Pertukaran Zat pada Manusia (Sirkulasi, Respirasi & Ekskresi)",
+    "subtitle": "Integrasi Sistem Peredaran Darah, Pernapasan & Pembentukan Urin Ginjal dalam Menjaga Homeostasis",
+    "duration": "60 Menit",
+    "indicators": [
+      "IND-15",
+      "IND-16",
+      "IND-17",
+      "IND-18",
+      "IND-19",
+      "IND-20"
+    ],
+    "objectives": [
+      "Menganalisis komponen darah, kaskade pembekuan darah, serta kecocokan transfusi golongan darah ABO dan Rhesus.",
+      "Menjelaskan jalur peredaran darah pulmonalis dan sistemik serta menganalisis kelainan kardiovaskular.",
+      "Menganalisis mekanisme inspirasi-ekspirasi, volume paru-paru, dan pengangkutan gas O₂ serta CO₂ (ion bikarbonat).",
+      "Menganalisis tiga tahap pembentukan urin di nefron ginjal, regulasi hormon ADH & aldosteron, serta diagnosis uji urin."
+    ],
+    "explanation": [
+      {
+        "heading": "A. Sistem Sirkulasi: Darah, Jantung & Pembuluh Darah",
+        "body": "Darah tersusun atas 55% plasma darah dan 45% sel darah: eritrosit (mengandung hemoglobin untuk mengangkut O₂), leukosit (pertahanan tubuh), dan trombosit (pembekuan darah). Saat luka, trombosit pecah melepas trombokinase yang bersama ion Ca²⁺ dan vitamin K mengubah protrombin menjadi trombin, lalu trombin mengubah fibrinogen larut menjadi benang-benang fibrin. Pada sistem golongan darah ABO, aglutinogen (antigen) berada di permukaan eritrosit sedangkan aglutinin (antibodi) berada di plasma. Aglutinasi terjadi jika antibodi resipien menyerang antigen eritrosit donor. Peredaran darah manusia bersifat tertutup dan ganda: peredaran kecil/pulmonalis (Bilik kanan → arteri pulmonalis → paru-paru → vena pulmonalis → serambi kiri) dan peredaran besar/sistemik (Bilik kiri → aorta → seluruh tubuh → vena kava → serambi kanan)."
+      },
+      {
+        "heading": "B. Sistem Respirasi: Mekanisme Napas & Transpor Gas",
+        "body": "Inspirasi terjadi saat otot antartulang rusuk luar dan diafragma berkontraksi sehingga rongga dada membesar, tekanan intrapulmoner turun lebih rendah dari tekanan atmosfer, dan udara masuk. Ekspirasi pasif terjadi saat otot berelaksasi dan tekanan paru meningkat. Di alveolus, O₂ berdifusi masuk ke kapiler darah dan 97% diikat hemoglobin menjadi oksihemoglobin (HbO₂). Sebaliknya, 70% CO₂ diangkut dalam bentuk ion bikarbonat (HCO₃⁻) di plasma melalui enzim karbonat anhidrase, 23% sebagai karbaminohemoglobin, dan 7% larut dalam plasma. Peningkatan kadar CO₂ menurunkan pH darah dan merangsang kemoreseptor medula oblongata untuk mempercepat frekuensi napas."
+      },
+      {
+        "heading": "C. Sistem Ekskresi: Nefron Ginjal & Regulasi Homeostasis",
+        "body": "Ginjal menyaring darah melalui ±1 juta nefron dalam tiga tahap: (1) Filtrasi di glomerulus (kapsula Bowman) menghasilkan urin primer yang masih mengandung air, glukosa, asam amino, urea, dan garam, tetapi bebas protein besar dan sel darah; (2) Reabsorpsi di tubulus kontortus proksimal (TKP) menyerap kembali 100% glukosa dan asam amino serta sebagian besar air dan ion Na⁺ sehingga terbentuk urin sekunder; (3) Augmentasi di tubulus kontortus distal (TKD) menambahkan zat sisa seperti ion H⁺, K⁺, kreatinin, dan obat-obatan sehingga terbentuk urin sesungguhnya menuju tubulus kolektivus. Hormon ADH (antidiuretik) meningkatkan permeabilitas tubulus kolektivus terhadap air saat tubuh dehidrasi sehingga urin menjadi sedikit dan pekat."
+      }
+    ],
+    "table": {
+      "headers": [
+        "Tahap Pembentukan Urin",
+        "Lokasi Utama di Nefron",
+        "Proses Kunci",
+        "Hasil / Kandungan"
+      ],
+      "rows": [
+        [
+          "1. Filtrasi",
+          "Glomerulus → Kapsula Bowman",
+          "Penyaringan tekanan tinggi berdasarkan ukuran molekul",
+          "Urin primer (air, glukosa, urea, ion; TANPA protein/eritrosit)"
+        ],
+        [
+          "2. Reabsorpsi",
+          "Tubulus Kontortus Proksimal (TKP) & Lengkung Henle",
+          "Penyerapan kembali zat berguna (100% glukosa, asam amino, Na⁺, H₂O)",
+          "Urin sekunder (bebas glukosa & asam amino)"
+        ],
+        [
+          "3. Augmentasi",
+          "Tubulus Kontortus Distal (TKD) & Kolektivus",
+          "Sekresi aktif ion H⁺, K⁺, amonia, kreatinin, serta pengaturan air oleh ADH",
+          "Urin sesungguhnya (air, urea, garam mineral, urobilin)"
+        ]
+      ]
+    },
+    "dailyExamples": [
+      "Pendaki gunung yang naik terlalu cepat ke ketinggian >3.500 mdpl mengalami hipoksia akibat tekanan parsial O₂ rendah sehingga tubuh merespons dengan napas cepat dan peningkatan produksi eritrosit (hormon eritropoietin).",
+      "Saat berpuasa atau kurang minum air putih, hipofisis posterior mensekresikan lebih banyak hormon ADH sehingga volume urin berkurang dan warnanya menjadi kuning pekat.",
+      "Pemeriksaan laboratorium menemukan glukosa pada urin pasien (glukosuria) mengindikasikan penyakit diabetes melitus atau kerusakan reabsorpsi di tubulus kontortus proksimal."
+    ],
+    "solvingSteps": [
+      "Langkah 1: Pada soal uji urin, ingat kunci diagnostik: ada Protein = albuminuria (kerusakan glomerulus); ada Glukosa = diabetes melitus/kerusakan TKP.",
+      "Langkah 2: Pada sistem sirkulasi, ingat bahwa arteri pulmonalis membawa darah kaya CO₂ (dari bilik kanan ke paru-paru), sedangkan vena pulmonalis membawa darah kaya O₂.",
+      "Langkah 3: Kapasitas Vital (KV) = Volume Tidal (VT) + Volume Cadangan Inspirasi (VCI) + Volume Cadangan Ekspirasi (VCE)."
+    ],
+    "workedExample": {
+      "question": "Hasil uji laboratorium sampel urin seorang pasien menunjukkan endapan merah bata setelah dipanaskan dengan reagen Benedict, namun tetap berwarna biru jernih saat diuji dengan reagen Biuret. Bagian nefron manakah yang gagal menjalankan fungsinya atau mengalami kelebihan ambang batas?",
+      "solution": "Endapan merah bata pada uji Benedict membuktikan adanya glukosa dalam urin (glukosuria), sedangkan hasil negatif pada Biuret berarti tidak ada protein (glomerulus normal). Glukosa seharusnya diserap kembali 100% pada tahap reabsorpsi di Tubulus Kontortus Proksimal (TKP)."
+    },
+    "commonMistakes": [
+      "Mengira semua arteri membawa darah kaya O₂ — arteri pulmonalis justru membawa darah kaya CO₂ menuju paru-paru.",
+      "Mengira sebagian besar CO₂ diangkut oleh hemoglobin — faktanya sekitar 70% CO₂ diangkut dalam bentuk ion bikarbonat (HCO₃⁻) di plasma darah."
+    ],
+    "interactiveQuiz": [
+      {
+        "q": "Sebagian besar karbon dioksida (sekitar 70%) diangkut dalam darah dari jaringan menuju paru-paru dalam bentuk...",
+        "options": [
+          "Karbaminohemoglobin di eritrosit",
+          "Ion bikarbonat (HCO₃⁻) di plasma darah",
+          "Gas CO₂ bebas terlarut",
+          "Oksihemoglobin"
+        ],
+        "answer": 1,
+        "explanation": "Sekitar 70% CO₂ bereaksi dengan air membentuk asam karbonat lalu terdisosiasi menjadi ion bikarbonat (HCO₃⁻) di plasma."
+      },
+      {
+        "q": "Jika seseorang mengalami dehidrasi berat akibat berkeringat banyak, respons fisiologis yang tepat adalah...",
+        "options": [
+          "Sekresi ADH menurun dan urin menjadi encer",
+          "Sekresi ADH meningkat sehingga reabsorpsi air di tubulus kolektivus naik dan urin pekat",
+          "Filtrasi glomerulus meningkat tajam",
+          "Tubulus proksimal membuang glukosa ke urin"
+        ],
+        "answer": 1,
+        "explanation": "Osmoreseptor hipotalamus merangsang hipofisis posterior melepas ADH agar air diserap kembali lebih banyak oleh ginjal."
+      }
+    ],
+    "summary": [
+      "Pembekuan darah melibatkan trombokinase, Ca²⁺, vitamin K, protrombin → trombin, dan fibrinogen → fibrin.",
+      "Inspirasi melibatkan kontraksi otot antartulang rusuk luar & diafragma sehingga volume dada membesar dan tekanan paru turun.",
+      "Pembentukan urin meliputi filtrasi (glomerulus), reabsorpsi (TKP), dan augmentasi (TKD)."
+    ],
+    "reflectionPrompts": [
+      "Saya dapat menelusuri jalur peredaran darah kecil dan besar beserta kandungan gasnya.",
+      "Saya dapat menghitung kapasitas vital dan kapasitas total paru-paru.",
+      "Saya dapat mendiagnosis kelainan ginjal berdasarkan hasil uji Benedict dan Biuret pada urin."
+    ]
+  },
+  {
+    "id": 6,
+    "elementId": "EL3",
+    "title": "Modul 6: Sistem Koordinasi (Sistem Saraf dan Sistem Endokrin)",
+    "subtitle": "Potensial Aksi Neuron, Transmisi Sinapsis, Lengkung Refleks & Keseimbangan Hormon Homeostasis",
+    "duration": "50 Menit",
+    "indicators": [
+      "IND-21",
+      "IND-22"
+    ],
+    "objectives": [
+      "Mengidentifikasi struktur neuron (dendrit, badan sel, akson, selubung mielin, nodus Ranvier) beserta fungsinya.",
+      "Menjelaskan mekanisme penghantaran impuls saraf melalui depolarisasi-repolarisasi membran serta transmisi kimiawi di sinapsis.",
+      "Membedakan jalur impuls gerak sadar (melalui otak) dan gerak refleks (melalui sumsum tulang belakang).",
+      "Menganalisis kerja kelenjar endokrin utama dan mekanisme umpan balik negatif dalam pengaturan kadar glukosa darah dan kalsium."
+    ],
+    "explanation": [
+      {
+        "heading": "A. Penghantaran Impuls Saraf dan Sinapsis",
+        "body": "Sistem saraf tersusun atas sel saraf (neuron) yang menghantarkan impuls listrik-kimiawi. Dendrit menerima rangsang menuju badan sel, lalu akson meneruskan impuls ke neuron berikutnya atau efektor. Pada akson bermielin, impuls meloncat dari satu Nodus Ranvier ke Nodus Ranvier berikutnya (konduksi saltatori) sehingga kecepatannya jauh lebih tinggi. Saat istirahat (polarisasi, -70 mV), bagian dalam akson lebih negatif daripada luar. Ketika rangsang melampaui ambang batas, saluran Na⁺ terbuka sehingga ion Na⁺ masuk deras (depolarisasi, +30 mV), diikuti pembukaan saluran K⁺ sehingga ion K⁺ keluar (repolarisasi). Di celah sinapsis, impuls memicu masuknya ion Ca²⁺ ke tombol sinapsis sehingga vesikel melepaskan neurotransmiter (seperti asetilkolin, dopamin, serotonin) ke reseptor membran pascasinapsis."
+      },
+      {
+        "heading": "B. Gerak Sadar, Gerak Refleks & Sistem Saraf Otonom",
+        "body": "Jalur gerak sadar: Reseptor → Neuron Sensorik → Otak (Korteks Serebrum) → Neuron Motorik → Efektor. Jalur gerak refleks (misal menarik tangan saat menyentuh benda panas): Reseptor → Neuron Sensorik → Interneuron di Sumsum Tulang Belakang (Medula Spinalis) → Neuron Motorik → Efektor. Sistem saraf otonom mengatur organ tak sadar secara antagonis: saraf simpatik bekerja pada kondisi siaga/darurat (\"fight or flight\": mempercepat detak jantung, melebarkan pupil dan bronkus, menghambat pencernaan), sedangkan saraf parasimpatik bekerja saat istirahat (\"rest and digest\": memperlambat detak jantung, menyempitkan pupil, merangsang peristaltik pencernaan)."
+      },
+      {
+        "heading": "C. Sistem Endokrin dan Umpan Balik Negatif",
+        "body": "Hormon adalah pembawa pesan kimiawi yang disekresikan kelenjar buntu (endokrin) langsung ke aliran darah menuju organ target spesifik. Kelenjar hipofisis (pituitari) disebut master of glands karena mengatur kelenjar lain di bawah kendali hipotalamus. Contoh umpan balik negatif: (1) Regulasi glukosa darah oleh pankreas (pulau Langerhans): saat gula darah tinggi setelah makan, sel beta pankreas melepas insulin yang merangsang sel hati/otot menyerap glukosa dan menyimpannya sebagai glikogen; saat gula darah turun saat puasa, sel alfa pankreas melepas glukagon yang memecah glikogen menjadi glukosa. (2) Regulasi kalsium darah: kalsitonin (tiroid) menurunkan Ca²⁺ darah dengan menyimpannya di tulang, sedangkan parathormon/PTH (paratiroid) meningkatkan Ca²⁺ darah."
+      }
+    ],
+    "table": {
+      "headers": [
+        "Aspek Pembanding",
+        "Sistem Saraf",
+        "Sistem Endokrin (Hormon)"
+      ],
+      "rows": [
+        [
+          "Media Penghantar",
+          "Impuls listrik sepanjang akson & neurotransmiter di sinapsis",
+          "Senyawa kimia (hormon) melalui aliran darah"
+        ],
+        [
+          "Kecepatan Respons",
+          "Sangat cepat (milidetik)",
+          "Relatif lebih lambat (detik hingga jam/hari)"
+        ],
+        [
+          "Durasi Efek",
+          "Singkat dan segera berhenti saat rangsang hilang",
+          "Lebih lama dan berkelanjutan"
+        ],
+        [
+          "Contoh Koordinasi",
+          "Refleks menarik tangan dari api, kontraksi otot rangka",
+          "Pengaturan kadar gula darah (insulin-glukagon), metabolisme (tiroksin)"
+        ]
+      ]
+    },
+    "dailyExamples": [
+      "Jantung berdebar kencang, telapak tangan berkeringat, dan napas meningkat sesaat sebelum presentasi di depan kelas akibat aktivasi saraf simpatik dan hormon adrenalin.",
+      "Kadar gula darah tetap stabil sekitar 80–100 mg/dL baik setelah makan nasi maupun saat berpuasa berkat kerja antagonis hormon insulin dan glukagon.",
+      "Penggunaan obat bius lokal (anestesi) di dokter gigi bekerja dengan memblokir sementara saluran ion Na⁺ pada akson saraf sensorik sehingga potensial aksi rasa nyeri tidak terbentuk."
+    ],
+    "solvingSteps": [
+      "Langkah 1: Bedakan urutan depolarisasi (Na⁺ masuk ke dalam akson) dan repolarisasi (K⁺ keluar dari akson).",
+      "Langkah 2: Cek pusat pengolahan impuls pada soal gerak: jika melalui otak = gerak sadar; jika langsung melalui medula spinalis/sumsum tulang belakang = gerak refleks.",
+      "Langkah 3: Pasangkan hormon antagonis dengan tepat: Insulin vs Glukagon (gula darah); Kalsitonin vs Parathormon (kalsium darah)."
+    ],
+    "workedExample": {
+      "question": "Seorang pasien mengalami kerusakan pada sel beta pulau Langerhans pankreas akibat reaksi autoimun (Diabetes Melitus Tipe 1). Bagaimanakah dampak fisiologis langsung yang terjadi setelah pasien tersebut mengonsumsi makanan kaya karbohidrat?",
+      "solution": "Sel beta pankreas gagal memproduksi hormon insulin, sehingga glukosa tidak dapat masuk secara efektif ke dalam sel otot maupun diubah menjadi glikogen di hati. Akibatnya, kadar glukosa darah tetap tinggi (hiperglikemia) dan sebagian glukosa keluar bersama urin (glukosuria)."
+    },
+    "commonMistakes": [
+      "Tertukar arah gerak ion saat potensial aksi: pada depolarisasi ion Na⁺ MASUK ke dalam sel, bukan keluar.",
+      "Mengira gerak refleks sama sekali tidak disadari otak — impuls tetap diteruskan ke otak sesaat setelah efektor bergerak, tetapi keputusan gerak cepatnya diproses langsung di sumsum tulang belakang."
+    ],
+    "interactiveQuiz": [
+      {
+        "q": "Peristiwa masuknya ion Na⁺ secara cepat melintasi membran akson sehingga bagian dalam menjadi bermuatan positif disebut...",
+        "options": [
+          "Polarisasi",
+          "Depolarisasi",
+          "Repolarisasi",
+          "Hiperpolarisasi"
+        ],
+        "answer": 1,
+        "explanation": "Depolarisasi terjadi ketika saluran Na⁺ terbuka dan ion Na⁺ berdifusi masuk ke dalam akson."
+      },
+      {
+        "q": "Pasangan hormon yang bekerja secara antagonis untuk menjaga homeostasis kadar kalsium (Ca²⁺) dalam darah adalah...",
+        "options": [
+          "Insulin dan glukagon",
+          "Kalsitonin dan parathormon (PTH)",
+          "Adrenalin dan noradrenalin",
+          "Estrogen dan progesteron"
+        ],
+        "answer": 1,
+        "explanation": "Kalsitonin menurunkan kadar Ca²⁺ darah, sedangkan parathormon meningkatkan kadar Ca²⁺ darah."
+      }
+    ],
+    "summary": [
+      "Potensial aksi terdiri atas depolarisasi (Na⁺ masuk) dan repolarisasi (K⁺ keluar), dilanjutkan transmisi kimiawi neurotransmiter di sinapsis.",
+      "Gerak refleks diproses cepat di sumsum tulang belakang tanpa menunggu keputusan korteks otak.",
+      "Sistem endokrin menjaga homeostasis melalui umpan balik negatif (contoh: insulin-glukagon, kalsitonin-PTH)."
+    ],
+    "reflectionPrompts": [
+      "Saya dapat menjelaskan mekanisme potensial aksi dan peran neurotransmiter di sinapsis.",
+      "Saya dapat membedakan efek saraf simpatik dan parasimpatik pada organ tubuh.",
+      "Saya dapat menjelaskan mekanisme umpan balik negatif insulin dan glukagon."
+    ]
+  },
+  {
+    "id": 7,
+    "elementId": "EL3",
+    "title": "Modul 7: Sistem Imun (Pertahanan Nonspesifik, Spesifik & Imunisasi)",
+    "subtitle": "Barier Bawaan, Fagositosis, Limfosit B & T, Antibodi, Vaksinasi & Gangguan Imunitas",
+    "duration": "45 Menit",
+    "indicators": [
+      "IND-23",
+      "IND-24"
+    ],
+    "objectives": [
+      "Membandingkan pertahanan tubuh nonspesifik eksternal-internal dengan pertahanan spesifik humoral dan seluler.",
+      "Menjelaskan peran makrofag, sel T helper (CD4⁺), sel T sitotoksik (CD8⁺), sel B plasma, dan sel B memori.",
+      "Membedakan kekebalan aktif alami, aktif buatan (vaksin), pasif alami, dan pasif buatan (serum) beserta kurva respons primer dan sekunder.",
+      "Menganalisis mekanisme kelainan sistem imun seperti alergi (hipersensitivitas), penyakit autoimun, dan imunodefisiensi (HIV/AIDS)."
+    ],
+    "explanation": [
+      {
+        "heading": "A. Pertahanan Tubuh Nonspesifik (Bawaan / Innate)",
+        "body": "Pertahanan nonspesifik bekerja cepat sejak lahir tanpa membedakan jenis patogen. Lini pertama meliputi barier fisik dan kimiawi: kulit utuh yang berlapis keratin, membran mukosa saluran napas dan pencernaan, silia trakea, enzim lisozim pada air mata dan ludah, serta asam lambung (HCl, pH 1,5–2). Jika patogen menembus kulit, lini kedua aktif: (1) Fagositosis oleh neutrofil dan makrofag; (2) Respons inflamasi (peradangan) akibat pelepasan histamin oleh sel mast yang menyebabkan vasodilatasi dan peningkatan permeabilitas kapiler (ditandai kemerahan, bengkak, panas, nyeri); (3) Protein antimikroba seperti interferon (dihasilkan sel terinfeksi virus untuk melindungi sel sehat di sekitarnya) dan sistem komplemen; serta (4) Sel Natural Killer (NK) yang melisiskan sel terinfeksi virus atau sel tumor."
+      },
+      {
+        "heading": "B. Pertahanan Spesifik (Adaptif): Imunitas Humoral & Seluler",
+        "body": "Pertahanan spesifik mengenali antigen tertentu secara presisi dan membentuk memori imunologis: (1) Imunitas Humoral diperantarai oleh Limfosit B. Setelah diaktivasi oleh antigen dan sitokin dari Sel T Helper (CD4⁺), Limfosit B berproliferasi menjadi Sel Plasma yang mensekresikan Antibodi (Imunoglobulin: IgG, IgA, IgM, IgE, IgD) untuk menetralkan toksin, menggumpalkan antigen (aglutinasi), mengendapkan antigen (presipitasi), dan mempermudah fagositosis (opsonisasi), serta sebagian menjadi Sel B Memori. (2) Imunitas Seluler diperantarai oleh Limfosit T: Sel T Helper (CD4⁺) berperan sebagai koordinator utama seluruh respons imun spesifik, sedangkan Sel T Sitotoksik (CD8⁺) membunuh langsung sel tubuh yang terinfeksi virus atau sel kanker."
+      },
+      {
+        "heading": "C. Jenis Kekebalan, Vaksinasi & Gangguan Sistem Imun",
+        "body": "Berdasarkan cara memperolehnya: (1) Aktif Alami: tubuh membuat antibodi sendiri setelah sembuh dari infeksi (misal cacar air); (2) Aktif Buatan: tubuh membentuk antibodi dan sel memori setelah pemberian vaksin (antigen yang dilemahkan/dimatikan/mRNA); (3) Pasif Alami: bayi menerima antibodi jadi dari ibu melalui plasenta (IgG) dan ASI kolostrum (IgA); (4) Pasif Buatan: penyuntikan serum antibodi siap pakai (misal serum antibisa ular atau ATS antitetanus) yang bekerja cepat tetapi bersifat sementara karena tidak membentuk sel memori. Pada vaksinasi, dosis booster memicu respons imun sekunder yang jauh lebih cepat dan menghasilkan kadar antibodi IgG jauh lebih tinggi dibandingkan respons primer karena aktivasi cepat sel memori. Gangguan imun meliputi alergi (pelepasan histamin berlebih yang diperantarai antibodi IgE), autoimun (antibodi/sel T menyerang jaringan tubuh sendiri, seperti Lupus/SLE dan Rheumatoid Arthritis), serta HIV/AIDS di mana virus HIV menghancurkan Sel T Helper (CD4⁺) sehingga melumpuhkan sistem imun."
+      }
+    ],
+    "table": {
+      "headers": [
+        "Jenis Kekebalan",
+        "Cara Perolehan",
+        "Pembentukan Sel Memori",
+        "Kecepatan & Lama Perlindungan"
+      ],
+      "rows": [
+        [
+          "Aktif Alami",
+          "Terinfeksi patogen secara alami dan sembuh",
+          "Ya (perlindungan jangka panjang)",
+          "Lambat saat paparan pertama, bertahan lama"
+        ],
+        [
+          "Aktif Buatan",
+          "Pemberian vaksin (imunisasi)",
+          "Ya (memicu respons sekunder cepat saat booster)",
+          "Membutuhkan 1–2 minggu, bertahan lama"
+        ],
+        [
+          "Pasif Alami",
+          "Transfer antibodi ibu lewat plasenta (IgG) & ASI (IgA)",
+          "Tidak membentuk sel memori bayi",
+          "Segera aktif, bertahan beberapa bulan"
+        ],
+        [
+          "Pasif Buatan",
+          "Penyuntikan serum antibodi siap pakai (antitoksin/antibisa)",
+          "Tidak membentuk sel memori",
+          "Sangat cepat (darurat), bertahan beberapa minggu"
+        ]
+      ]
+    },
+    "dailyExamples": [
+      "Pemberian Air Susu Ibu (ASI) pertama (kolostrum) yang kaya antibodi IgA melindungi saluran pencernaan bayi baru lahir dari infeksi diare (kekebalan pasif alami).",
+      "Suntikan serum antibisa ular (SABU) pada korban gigitan ular berbisa memberikan antibodi siap pakai untuk segera menetralkan racun (kekebalan pasif buatan).",
+      "Pemberian dosis kedua/booster vaksin menghasilkan lonjakan antibodi IgG dalam beberapa hari karena sel B memori langsung berdiferensiasi menjadi sel plasma."
+    ],
+    "solvingSteps": [
+      "Langkah 1: Bedakan kekebalan aktif (tubuh membuat antibodi sendiri + ada sel memori) vs pasif (menerima antibodi jadi + tanpa sel memori).",
+      "Langkah 2: Ingat target utama virus HIV adalah Sel T Helper (limfosit CD4⁺), sehingga baik imunitas humoral maupun seluler ikut lumpuh.",
+      "Langkah 3: Pada respons inflamasi, hubungkan degranulasi sel mast → histamin → pelebaran pembuluh darah (vasodilatasi) → kemerahan & bengkak."
+    ],
+    "workedExample": {
+      "question": "Mengapa pada pasien penderita AIDS stadium lanjut yang jumlah sel limfosit T Helper (CD4⁺)-nya turun di bawah 200 sel/mm³, tubuh menjadi sangat rentan terhadap infeksi oportunistik bahkan oleh jamur atau bakteri yang biasanya tidak berbahaya?",
+      "solution": "Sel T Helper (CD4⁺) merupakan koordinator pusat sistem imun spesifik yang melepaskan sitokin untuk mengaktifkan Limfosit B (penghasil antibodi) sekaligus Sel T Sitotoksik (CD8⁺). Kerusakan sel CD4⁺ oleh virus HIV melumpuhkan kedua jalur pertahanan spesifik tersebut."
+    },
+    "commonMistakes": [
+      "Menganggap vaksin dan serum adalah hal yang sama — vaksin berisi antigen yang merangsang tubuh membuat antibodi sendiri (aktif), sedangkan serum berisi antibodi jadi (pasif).",
+      "Mengira inflamasi/demam ringan selalu merugikan — inflamasi dan demam sedang justru mekanisme pertahanan nonspesifik untuk mempercepat migrasi leukosit dan menghambat replikasi patogen."
+    ],
+    "interactiveQuiz": [
+      {
+        "q": "Pemberian serum antibisa ular kepada pasien yang baru digigit ular kobra termasuk jenis kekebalan...",
+        "options": [
+          "Aktif alami",
+          "Aktif buatan",
+          "Pasif alami",
+          "Pasif buatan"
+        ],
+        "answer": 3,
+        "explanation": "Serum mengandung antibodi siap pakai dari luar tubuh sehingga bekerja cepat tetapi tidak membentuk sel memori (pasif buatan)."
+      },
+      {
+        "q": "Komponen sistem imun spesifik yang berfungsi langsung membunuh sel tubuh yang telah terinfeksi virus adalah...",
+        "options": [
+          "Sel T Sitotoksik (CD8⁺)",
+          "Sel B Plasma",
+          "Sel Mast",
+          "Eritrosit"
+        ],
+        "answer": 0,
+        "explanation": "Sel T Sitotoksik (CD8⁺) mengenali antigen virus pada permukaan sel terinfeksi dan melepaskan perforin/granzim untuk melisiskannya."
+      }
+    ],
+    "summary": [
+      "Pertahanan nonspesifik meliputi kulit/mukosa/lisozim/HCl (lini 1) serta fagosit, inflamasi, interferon, dan sel NK (lini 2).",
+      "Pertahanan spesifik meliputi imunitas humoral (Limfosit B → antibodi) dan imunitas seluler (Limfosit T).",
+      "Vaksin membentuk sel memori sehingga respons sekunder saat paparan ulang berlangsung jauh lebih cepat dan tinggi."
+    ],
+    "reflectionPrompts": [
+      "Saya dapat membedakan pertahanan nonspesifik dan spesifik beserta komponen selnya.",
+      "Saya dapat membedakan kekebalan aktif-pasif alami maupun buatan.",
+      "Saya mampu menjelaskan mengapa respons imun sekunder jauh lebih cepat daripada respons primer."
+    ]
+  },
+  {
+    "id": 8,
+    "elementId": "EL3",
+    "title": "Modul 8: Sistem Reproduksi (Sistem Reproduksi Pria dan Wanita)",
+    "subtitle": "Anatomi Organ Reproduksi, Spermatogenesis vs Oogenesis, Regulasi Hormon Siklus Menstruasi & Fertilisasi",
+    "duration": "50 Menit",
+    "indicators": [
+      "IND-25"
+    ],
+    "objectives": [
+      "Mengidentifikasi struktur dan fungsi organ reproduksi pria (testis, epididimis, vas deferens, kelenjar aksesori) dan wanita (ovarium, tuba fallopi, uterus, serviks, vagina).",
+      "Membandingkan proses spermatogenesis dan oogenesis ditinjau dari waktu berlangsung, pembelahan meiosis, dan jumlah sel fungsional yang dihasilkan.",
+      "Menganalisis dinamika empat hormon utama (FSH, LH, Estrogen, Progesteron) pada empat fase siklus menstruasi.",
+      "Menjelaskan proses fertilisasi di tuba fallopi, implantasi blastokista di endometrium, dan kelainan kesehatan reproduksi."
+    ],
+    "explanation": [
+      {
+        "heading": "A. Organ Reproduksi Pria dan Spermatogenesis",
+        "body": "Pada pria, testis di dalam skrotum menghasilkan sperma di tubulus seminiferus dan hormon testosteron oleh sel Leydig, sementara sel Sertoli memberi nutrisi bagi calon sperma. Sperma dimatangkan dan disimpan sementara di epididimis, disalurkan melalui vas deferens, lalu bercampur dengan cairan nutrisi kaya fruktosa dari vesikula seminalis, cairan basa dari kelenjar prostat, serta pelumas dari kelenjar bulbouretra (Cowper) membentuk semen. Spermatogenesis dimulai sejak pubertas secara terus-menerus: 1 spermatogonium (2n) tumbuh menjadi spermatosit primer (2n) → Meiosis I menghasilkan 2 spermatosit sekunder (n) → Meiosis II menghasilkan 4 spermatid (n) → spermiogenesis menjadi 4 spermatozoa fungsional."
+      },
+      {
+        "heading": "B. Organ Reproduksi Wanita, Oogenesis & Siklus Menstruasi",
+        "body": "Pada wanita, ovarium menghasilkan ovum dan hormon estrogen serta progesteron. Oogenesis sudah dimulai sejak masa janin (terhenti di profase I sebagai oosit primer hingga pubertas): setiap siklus, 1 oosit primer (2n) menyelesaikan Meiosis I menghasilkan 1 oosit sekunder (n) besar dan 1 badan polar pertama (n) kecil. Oosit sekunder diovulasikan pada tahap metafase II dan baru menyelesaikan Meiosis II menjadi 1 ootid/ovum fungsional jika dibuahi sperma. Siklus menstruasi (±28 hari) diatur sumbu hipotalamus-hipofisis-ovarium: (1) Fase Menstruasi (hari 1–5): estrogen dan progesteron turun drastis sehingga endometrium luruh; (2) Fase Proliferasi/Folikuler (hari 6–13): FSH merangsang pematangan folikel de Graaf yang mensekresikan estrogen untuk menebalkan kembali endometrium; (3) Fase Ovulasi (sekitar hari ke-14): lonjakan estrogen memicu lonjakan LH (LH surge) yang memecahkan folikel dan melepaskan oosit sekunder ke tuba fallopi; (4) Fase Sekretori/Luteal (hari 15–28): bekas folikel menjadi korpus luteum yang mensekresikan progesteron dan estrogen untuk mempertahankan ketebalan endometrium. Jika tidak terjadi fertilisasi, korpus luteum berdegenerasi menjadi korpus albikans, progesteron turun, dan menstruasi berikutnya dimulai."
+      },
+      {
+        "heading": "C. Fertilisasi, Implantasi, dan Kesehatan Reproduksi",
+        "body": "Fertilisasi (peleburan inti sperma dan ovum membentuk zigot diploid) umumnya berlangsung di ampula tuba fallopi (oviduk). Reaksi akrosom sperma menembus zona pelusida ovum, diikuti reaksi kortikal yang mencegah masuknya sperma lain (polispermi). Zigot membelah secara mitosis (morula → blastula/blastokista) sambil bergerak menuju uterus dan melakukan implantasi di endometrium sekitar hari ke-6 hingga ke-7 pascafertilisasi. Gangguan sistem reproduksi meliputi endometriosis, kista ovarium, infeksi menular seksual (sifilis, gonore, klamidia), serta infertilitas."
+      }
+    ],
+    "table": {
+      "headers": [
+        "Aspek Pembanding",
+        "Spermatogenesis (Pria)",
+        "Oogenesis (Wanita)"
+      ],
+      "rows": [
+        [
+          "Tempat Terjadi",
+          "Tubulus seminiferus di dalam testis",
+          "Folikel di dalam ovarium (tuntas di tuba fallopi jika fertilisasi)"
+        ],
+        [
+          "Waktu Mulai & Berlangsung",
+          "Dimulai saat pubertas, berlangsung terus-menerus",
+          "Dimulai sejak masa janin, berhenti saat menopause"
+        ],
+        [
+          "Pembagian Sitoplasma",
+          "Simetris (sama besar) pada Meiosis I & II",
+          "Asimetris (menghasilkan badan polar kecil & oosit besar)"
+        ],
+        [
+          "Hasil Akhir per 1 Sel Induk",
+          "4 sel spermatozoa fungsional (haploid, n)",
+          "1 ovum fungsional (haploid, n) dan 2–3 badan polar"
+        ]
+      ]
+    },
+    "dailyExamples": [
+      "Pemahaman masa subur wanita (sekitar 2–3 hari sebelum hingga 1 hari setelah ovulasi pada hari ke-14 siklus 28 hari) untuk perencanaan keluarga maupun diagnosis kesuburan.",
+      "Pemeriksaan kadar hormon hCG (Human Chorionic Gonadotropin) pada alat uji kehamilan yang dihasilkan oleh trofoblas embrio setelah implantasi untuk mempertahankan korpus luteum.",
+      "Menjaga suhu skrotum tetap 2–3°C lebih rendah dari suhu inti tubuh agar proses spermatogenesis berjalan optimal."
+    ],
+    "solvingSteps": [
+      "Langkah 1: Pada grafik siklus menstruasi, identifikasi puncak hormon LH (LH surge) tepat di pertengahan siklus (hari ke-14) sebagai pemicu ovulasi.",
+      "Langkah 2: Ingat peran utama hormon: Estrogen = penebalan awal endometrium (fase proliferasi); Progesteron = pemeliharaan dan vaskularisasi endometrium siap implantasi (fase luteal).",
+      "Langkah 3: Bedakan tempat fertilisasi (tuba fallopi/oviduk) dengan tempat implantasi dan perkembangan janin (endometrium uterus)."
+    ],
+    "workedExample": {
+      "question": "Pada grafik siklus menstruasi 28 hari, seorang siswi mengamati peningkatan tajam hormon progesteron pada hari ke-16 hingga ke-25 disertai penebalan dinding endometrium. Struktur apakah di ovarium yang bertanggung jawab menyekresikan hormon tersebut pada rentang hari tersebut?",
+      "solution": "Korpus luteum (badan kuning) yang terbentuk dari sisa folikel de Graaf setelah peristiwa ovulasi pada hari ke-14 menyekresikan hormon progesteron dan estrogen untuk mempertahankan ketebalan serta suplai pembuluh darah endometrium."
+    },
+    "commonMistakes": [
+      "Mengira sel yang diovulasikan ovarium sudah berupa ovum matang penuh — secara meiosis, sel yang dilepas saat ovulasi masih berupa oosit sekunder pada tahap metafase II.",
+      "Tertukar antara lokasi fertilisasi (tuba fallopi) dan lokasi implantasi (uterus)."
+    ],
+    "interactiveQuiz": [
+      {
+        "q": "Lonjakan tajam hormon yang secara langsung memicu peristiwa ovulasi pada sekitar hari ke-14 siklus menstruasi adalah...",
+        "options": [
+          "FSH",
+          "LH (Luteinizing Hormone)",
+          "Progesteron",
+          "Oksitosin"
+        ],
+        "answer": 1,
+        "explanation": "LH surge (lonjakan LH) memicu pemecahan folikel de Graaf matang sehingga oosit sekunder dilepaskan dari ovarium."
+      },
+      {
+        "q": "Peleburan inti sel sperma dengan inti ovum membentuk zigot secara normal berlangsung di bagian...",
+        "options": [
+          "Ovarium",
+          "Tuba fallopi (oviduk)",
+          "Endometrium uterus",
+          "Serviks"
+        ],
+        "answer": 1,
+        "explanation": "Fertilisasi normal terjadi di sepertiga atas (ampula) tuba fallopi."
+      }
+    ],
+    "summary": [
+      "Spermatogenesis menghasilkan 4 sperma fungsional secara kontinu sejak pubertas; oogenesis menghasilkan 1 ovum fungsional secara siklik.",
+      "FSH memacu folikel (estrogen naik); LH surge memicu ovulasi; korpus luteum melepas progesteron menjaga endometrium.",
+      "Fertilisasi terjadi di tuba fallopi, sedangkan implantasi blastokista berlangsung di endometrium uterus."
+    ],
+    "reflectionPrompts": [
+      "Saya dapat membandingkan spermatogenesis dan oogenesis secara lengkap.",
+      "Saya dapat membaca grafik perubahan FSH, LH, estrogen, dan progesteron selama 28 hari siklus menstruasi.",
+      "Saya dapat membedakan proses dan lokasi fertilisasi serta implantasi."
+    ]
+  }
+]

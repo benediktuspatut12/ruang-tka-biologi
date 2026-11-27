@@ -1,0 +1,4097 @@
+[
+  {
+    "id": "Q001",
+    "indicatorId": "IND-01",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Prinsip dasar klasifikasi makhluk hidup dan aturan binomial nomenklatur",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Dalam sistem tata nama ganda (binomial nomenklatur) yang dirumuskan oleh Carolus Linnaeus, setiap spesies makhluk hidup diberi dua kata nama ilmiah berbahasa Latin.",
+    "question": "Penulisan nama ilmiah tanaman padi yang paling sesuai dengan kaidah internasional adalah...",
+    "options": [
+      "Oryza sativa (dicetak miring)",
+      "Oryza Sativa (dicetak miring)",
+      "oryza sativa (dicetak miring)",
+      "ORYZA SATIVA",
+      "Oryza-sativa"
+    ],
+    "answer": 0,
+    "explanation": "Kata pertama menunjukkan Genus (diawali huruf kapital), kata kedua menunjukkan penunjuk spesies (huruf kecil semua), dan seluruhnya dicetak miring atau digarisbawahi terpisah.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q002",
+    "indicatorId": "IND-01",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Prinsip dasar klasifikasi makhluk hidup dan aturan binomial nomenklatur",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Empat jenis tumbuhan memiliki nama ilmiah: (1) Hibiscus rosa-sinensis, (2) Hibiscus tiliaceus, (3) Gossypium hirsutum, dan (4) Tamarindus indica. Diketahui nomor 1, 2, dan 3 termasuk famili Malvaceae.",
+    "question": "Pasangan tumbuhan yang memiliki hubungan kekerabatan taksonomi PALING DEKAT adalah...",
+    "options": [
+      "(1) dan (2) karena berada pada tingkat Genus yang sama",
+      "(1) dan (3) karena berada pada spesies yang sama",
+      "(2) dan (4) karena sama-sama tumbuhan berkayu",
+      "(3) dan (4) karena memiliki akhiran kata yang mirip",
+      "(1) dan (4) karena sama-sama berbunga mencolok"
+    ],
+    "answer": 0,
+    "explanation": "Hibiscus rosa-sinensis dan Hibiscus tiliaceus memiliki kata pertama (Genus) yang sama yaitu Hibiscus, sehingga tingkatan takson terendah yang sama lebih rendah (Genus) dibanding famili.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q003",
+    "indicatorId": "IND-01",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Prinsip dasar klasifikasi makhluk hidup dan aturan binomial nomenklatur",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Seorang siswa mempelajari hierarki tingkatan takson dari Kingdom hingga Spesies pada hewan dan tumbuhan.",
+    "question": "Pilih SEMUA pernyataan yang BENAR mengenai prinsip hierarki takson dalam klasifikasi makhluk hidup!",
+    "options": [
+      "Semakin rendah tingkat takson, jumlah anggota anggotanya semakin sedikit tetapi persamaan cirinya semakin banyak",
+      "Dua organisme dalam satu Ordo pasti berada dalam Kelas dan Filum/Divisio yang sama",
+      "Pada klasifikasi tumbuhan digunakan istilah Divisio, sedangkan pada hewan digunakan Filum",
+      "Dua organisme yang berbeda Famili masih mungkin berada dalam Genus yang sama",
+      "Klasifikasi filogenetik mengelompokkan makhluk hidup berdasarkan sejarah hubungan evolusionernya"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Hierarki takson bersifat inklusif dari atas ke bawah: satu Ordo pasti sama Kelas dan Filum/Divisio, namun dua organisme yang berbeda Famili tidak mungkin memiliki Genus yang sama.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q004",
+    "indicatorId": "IND-01",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Prinsip dasar klasifikasi makhluk hidup dan aturan binomial nomenklatur",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Perhatikan data taksonomi berikut: Panthera tigris (harimau), Panthera pardus (macan tutul), Felis catus (kucing domestik), dan Canis lupus (serigala). Ketiga spesies pertama termasuk famili Felidae, sedangkan serigala termasuk Canidae.",
+    "question": "Manakah kesimpulan yang TEPAT berdasarkan data taksonomi tersebut?",
+    "options": [
+      "Panthera tigris dan Panthera pardus dapat menghasilkan keturunan fertil secara alami karena satu genus",
+      "Kekerabatan antara Panthera tigris dan Felis catus lebih dekat dibandingkan dengan Canis lupus",
+      "Keempat spesies tersebut berada dalam Ordo yang sama yaitu Carnivora",
+      "Kata \"tigris\" pada Panthera tigris berkedudukan sebagai nama genus",
+      "Persamaan ciri anatomi antara Panthera tigris dan Panthera pardus lebih banyak dibanding dengan Felis catus"
+    ],
+    "answer": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Satu genus bukan berarti satu spesies sehingga persilangan Panthera tigris dan P. pardus tidak menghasilkan keturunan fertil alami; kata \"tigris\" adalah penunjuk spesies.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q005",
+    "indicatorId": "IND-01",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Prinsip dasar klasifikasi makhluk hidup dan aturan binomial nomenklatur",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Dalam praktikum taksonomi, siswa membandingkan klasifikasi sistem artifisial (buatan), sistem alami, dan sistem filogenetik.",
+    "question": "Tentukan apakah pernyataan berikut Benar atau Salah terkait sistem klasifikasi!",
+    "options": [
+      "Sistem klasifikasi artifisial mengelompokkan organisme berdasarkan satu atau beberapa ciri praktis yang mudah diamati seperti habitat atau manfaatnya",
+      "Sistem klasifikasi filogenetik modern memanfaatkan perbandingan sekuens DNA dan protein untuk menyusun kladogram kekerabatan",
+      "Semakin banyak persamaan urutan basa DNA antara dua spesies, semakin jauh hubungan evolusionernya"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Sistem artifisial berbasis ciri praktis/morfologi sederhana, sistem filogenetik memakai bukti molekuler DNA/protein, dan kesamaan DNA tinggi justru menandakan kekerabatan sangat dekat.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q006",
+    "indicatorId": "IND-02",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Pengelompokan makhluk hidup berdasarkan ciri morfologi, anatomi, fisiologi, dan filogenetik",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Seorang siswa mengamati suatu organisme eukariotik multiseluler di bawah mikroskop. Sel-selnya memiliki dinding sel dari kitin, tidak berklorofil, tersusun atas benang-benang hifa, dan menyerap nutrisi organik dari kayu lapuk.",
+    "question": "Berdasarkan ciri-ciri tersebut, organisme itu dikelompokkan ke dalam Kingdom...",
+    "options": [
+      "Fungi",
+      "Plantae",
+      "Protista",
+      "Monera",
+      "Animalia"
+    ],
+    "answer": 0,
+    "explanation": "Eukariotik, berdinding sel kitin, tidak berklorofil, berhifa, dan bersifat heterotrof absorptif (saprofit) adalah ciri khas Kingdom Fungi.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q007",
+    "indicatorId": "IND-02",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Pengelompokan makhluk hidup berdasarkan ciri morfologi, anatomi, fisiologi, dan filogenetik",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Perhatikan kunci determinasi sederhana berikut:\n1a. Tidak memiliki tulang belakang .................... 2\n1b. Memiliki tulang belakang .......................... 3\n2a. Tubuh beruas-ruas dan kaki berbuku-buku ... Arthropoda\n2b. Tubuh lunak dilindungi cangkang kapur ...... Mollusca\n3a. Bernapas dengan insang, bersisik, berdarah dingin ... Pisces\n3b. Bernapas dengan paru-paru, berambut, menyusui ..... Mammalia",
+    "question": "Urutan nomor identifikasi yang tepat untuk bekicot (Achatina fulica) adalah...",
+    "options": [
+      "1a – 2b",
+      "1a – 2a",
+      "1b – 3a",
+      "1b – 3b",
+      "1a – 3b"
+    ],
+    "answer": 0,
+    "explanation": "Bekicot adalah hewan avertebrata (1a) bertubuh lunak dan bercangkang kapur yang termasuk filum Mollusca (2b).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q008",
+    "indicatorId": "IND-02",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Pengelompokan makhluk hidup berdasarkan ciri morfologi, anatomi, fisiologi, dan filogenetik",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Ditemukan empat organisme di ekosistem rawa: (P) bersel satu tanpa membran inti dan dinding sel mengandung peptidoglikan; (Q) eukariotik uniseluler bergerak dengan silia; (R) multiseluler berdinding sel selulosa dan berfotosintesis; (S) multiseluler tanpa dinding sel dan heterotrof ingestif.",
+    "question": "Pilih SEMUA pernyataan pengelompokan yang BENAR untuk keempat organisme tersebut!",
+    "options": [
+      "Organisme P termasuk kelompok prokariotik (Domain Bacteria / Kingdom Monera)",
+      "Organisme Q dikelompokkan ke dalam Kingdom Protista mirip hewan (Protozoa)",
+      "Organisme R termasuk Kingdom Plantae karena berdinding selulosa dan autotrof fotosintetik",
+      "Organisme S termasuk Kingdom Fungi karena bersifat heterotrof",
+      "Organisme Q, R, dan S sama-sama memiliki membran inti sel (eukariotik)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Organisme S tidak memiliki dinding sel dan bersifat heterotrof ingestif sehingga termasuk Kingdom Animalia, bukan Fungi.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q009",
+    "indicatorId": "IND-02",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Pengelompokan makhluk hidup berdasarkan ciri morfologi, anatomi, fisiologi, dan filogenetik",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Seorang peneliti menemukan tumbuhan dengan ciri: memiliki akar, batang, dan daun sejati; memiliki berkas pembuluh xilem dan floem; berkembang biak dengan spora; daun muda menggulung; serta fase sporofit lebih dominan daripada gametofit.",
+    "question": "Manakah kesimpulan yang TEPAT mengenai kelompok tumbuhan tersebut?",
+    "options": [
+      "Tumbuhan tersebut termasuk kelompok Pteridophyta (tumbuhan paku)",
+      "Spora yang jatuh di tempat lembap akan tumbuh menjadi protalium (fase gametofit)",
+      "Tumbuhan ini sudah menghasilkan biji tertutup di dalam bakal buah",
+      "Keberadaan xilem dan floem membedakannya dari kelompok Bryophyta (lumut)",
+      "Daun yang menghasilkan kotak spora (sorus) disebut sporofil"
+    ],
+    "answer": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explanation": "Ciri ber pembuluh, berspora, daun muda menggulung, dan sporofit dominan adalah Pteridophyta; tumbuhan paku belum menghasilkan biji.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q010",
+    "indicatorId": "IND-02",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Pengelompokan makhluk hidup berdasarkan ciri morfologi, anatomi, fisiologi, dan filogenetik",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Dalam sistem klasifikasi tiga domain oleh Carl Woese, makhluk hidup dibagi menjadi Domain Bacteria, Archaea, dan Eukarya.",
+    "question": "Tentukan apakah pernyataan perbandingan tiga domain berikut Benar atau Salah!",
+    "options": [
+      "Bacteria dan Archaea sama-sama bersifat prokariotik karena tidak memiliki selubung inti sel",
+      "Archaea banyak ditemukan hidup di lingkungan ekstrem seperti sumber air panas bersuhu tinggi atau kawah asam",
+      "Dinding sel Archaea tersusun atas lapisan peptidoglikan tebal yang identik dengan bakteri Gram positif"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Archaea tidak memiliki peptidoglikan pada dinding selnya (melainkan pseudopeptidoglikan/protein S-layer), sehingga pernyataan ketiga salah.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q011",
+    "indicatorId": "IND-03",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Tingkat keanekaragaman hayati (gen, jenis, ekosistem) dan biogeografi Indonesia (Wallace-Weber)",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Di sebuah kebun koleksi buah terdapat varietas mangga arumanis, mangga gedong gincu, mangga manalagi, dan mangga apel. Keempatnya dapat saling disilangkan menghasilkan keturunan yang fertil.",
+    "question": "Fenomena variasi pada koleksi buah mangga tersebut menunjukkan adanya keanekaragaman hayati tingkat...",
+    "options": [
+      "Gen",
+      "Jenis",
+      "Ekosistem",
+      "Komunitas",
+      "Bioma"
+    ],
+    "answer": 0,
+    "explanation": "Variasi sifat di dalam satu spesies yang sama (Mangifera indica) akibat perbedaan susunan gen/alel disebut keanekaragaman tingkat gen.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q012",
+    "indicatorId": "IND-03",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Tingkat keanekaragaman hayati (gen, jenis, ekosistem) dan biogeografi Indonesia (Wallace-Weber)",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Garis Wallace dan Garis Weber membagi persebaran fauna di Indonesia menjadi tiga wilayah biogeografi utama yang memiliki karakteristik fauna khas masing-masing.",
+    "question": "Kelompok fauna endemik yang seluruhnya merupakan penghuni alami Zona Peralihan (Wallacea) adalah...",
+    "options": [
+      "Anoa, babirusa, komodo, dan burung maleo",
+      "Orangutan, gajah sumatra, badak bercula satu, dan harimau",
+      "Cenderawasih, kasuari, walabi, dan kanguru pohon",
+      "Bekantan, tarsius, kanguru pohon, dan jalak bali",
+      "Tapir, siamang, kuskus, dan kasuari"
+    ],
+    "answer": 0,
+    "explanation": "Anoa, babirusa, komodo, dan maleo adalah fauna endemik Zona Peralihan (Sulawesi dan Nusa Tenggara) di antara Garis Wallace dan Garis Weber.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q013",
+    "indicatorId": "IND-03",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Tingkat keanekaragaman hayati (gen, jenis, ekosistem) dan biogeografi Indonesia (Wallace-Weber)",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Perhatikan daftar ekosistem pesisir dan daratan di Indonesia: hutan bakau (mangrove) di pesisir Kalimantan, padang lamun di perairan dangkal Bali, hutan hujan tropis di Sumatra, dan sabana di Nusa Tenggara Timur.",
+    "question": "Pilih SEMUA pernyataan yang TEPAT mengenai faktor penyebab dan ciri keanekaragaman tingkat ekosistem tersebut!",
+    "options": [
+      "Keanekaragaman ekosistem muncul akibat interaksi antara variasi komponen abiotik (iklim, salinitas, tanah) dengan komunitas biotik",
+      "Ekosistem mangrove didominasi tumbuhan berakar napas seperti Rhizophora dan Avicennia yang toleran terhadap kadar garam tinggi",
+      "Sabana di Nusa Tenggara Timur terbentuk karena curah hujan tahunan relatif rendah dengan musim kemarau panjang",
+      "Seluruh ekosistem di atas memiliki komposisi spesies produsen dan konsumen yang identik",
+      "Hilangnya satu jenis ekosistem seperti mangrove dapat mengganggu fungsi ekologis ekosistem terumbu karang di dekatnya"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Setiap tipe ekosistem memiliki komposisi biotik dan abiotik yang khas dan saling terhubung secara ekologis.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q014",
+    "indicatorId": "IND-03",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Tingkat keanekaragaman hayati (gen, jenis, ekosistem) dan biogeografi Indonesia (Wallace-Weber)",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Tipe vegetasi di Indonesia bagian barat didominasi hutan hujan tropis dengan pohon-pohon tinggi dari famili Dipterocarpaceae (meranti, keruing), sedangkan di Indonesia bagian timur (Papua) banyak ditemukan jenis Eucalyptus dan matoa.",
+    "question": "Analisis manakah yang BENAR menjelaskan pola biogeografi flora dan fauna Indonesia tersebut?",
+    "options": [
+      "Pada zaman es (Pleistosen), paparan Sunda menyatukan Sumatra, Jawa, dan Kalimantan dengan benua Asia sehingga terjadi migrasi flora-fauna Asiatis",
+      "Paparan Sahul menghubungkan Pulau Papua dengan benua Australia sehingga memiliki kemiripan fauna berkantung (marsupialia)",
+      "Isolasi geografis pulau-pulau di wilayah Wallacea mendorong terbentuknya banyak spesies endemik unik",
+      "Garis Wallace membentang memisahkan Pulau Sulawesi dari Pulau Papua di sebelah timur",
+      "Keanekaragaman hayati Indonesia tinggi karena terletak di daerah tropis yang stabil cahaya matahari dan curah hujannya sepanjang tahun"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Garis Wallace terletak di sebelah BARAT Sulawesi (Selat Makassar dan Selat Lombok), sedangkan yang memisahkan Maluku/Sulawesi dengan Papua adalah Garis Weber/Lydekker.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q015",
+    "indicatorId": "IND-03",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Tingkat keanekaragaman hayati (gen, jenis, ekosistem) dan biogeografi Indonesia (Wallace-Weber)",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Siswa mengamati dua kelompok tumbuhan: Kelompok X terdiri atas kelapa (Cocos nucifera), aren (Arenga pinnata), dan palem raja (Roystonea regia); Kelompok Y terdiri atas mawar merah, mawar putih, dan mawar kuning (Rosa hybrida).",
+    "question": "Tentukan apakah pernyataan perbandingan keanekaragaman berikut Benar atau Salah!",
+    "options": [
+      "Kelompok X menunjukkan keanekaragaman tingkat jenis karena terdiri atas spesies berbeda dalam satu famili Arecaceae",
+      "Kelompok Y menunjukkan keanekaragaman tingkat gen karena merupakan variasi warna dalam satu spesies",
+      "Kelompok X memiliki hubungan kekerabatan genetik lebih dekat satu sama lain dibandingkan antarindividu di Kelompok Y"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Individu dalam satu spesies (Kelompok Y) memiliki kekerabatan genetik jauh lebih dekat dibanding antarspesies berbeda (Kelompok X).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q016",
+    "indicatorId": "IND-04",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Ancaman keanekaragaman hayati serta upaya pelestarian insitu dan eksitu",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Badak bercula satu (Rhinoceros sondaicus) memiliki populasi sangat kecil dan hanya bertahan secara alami di kawasan hutan dataran rendah Ujung Kulon, Banten.",
+    "question": "Upaya pelestarian badak bercula satu langsung di dalam kawasan Taman Nasional Ujung Kulon termasuk metode konservasi...",
+    "options": [
+      "Insitu",
+      "Eksitu",
+      "Domestikasi",
+      "Reboisasi komersial",
+      "Introduksi spesies"
+    ],
+    "answer": 0,
+    "explanation": "Konservasi insitu adalah pelestarian makhluk hidup langka langsung di dalam habitat aslinya (seperti Taman Nasional dan Cagar Alam).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q017",
+    "indicatorId": "IND-04",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Ancaman keanekaragaman hayati serta upaya pelestarian insitu dan eksitu",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Sebuah danau alami mengalami penurunan drastis populasi ikan endemik setelah warga melepaskan ikan predator asing (ikan aligator/Lepisosteus) ke perairan tersebut.",
+    "question": "Faktor utama penyebab hilangnya keanekaragaman hayati pada kasus tersebut adalah...",
+    "options": [
+      "Introduksi spesies invasif yang memangsa dan mengalahkan spesies asli",
+      "Mutasi genetik spontan pada ikan endemik",
+      "Perubahan garis lintang geografis danau",
+      "Suksesi primer akibat letusan gunung berapi",
+      "Konservasi eksitu yang berlebihan"
+    ],
+    "answer": 0,
+    "explanation": "Masuknya spesies asing invasif yang tidak memiliki predator alami di habitat baru dapat menekan hingga memunahkan spesies lokal.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q018",
+    "indicatorId": "IND-04",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Ancaman keanekaragaman hayati serta upaya pelestarian insitu dan eksitu",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Untuk menyelamatkan berbagai spesies anggrek hutan dan tumbuhan langka dari ancaman kebakaran hutan serta penebangan liar, pemerintah mendirikan Kebun Raya Bogor dan Kebun Raya Cibodas.",
+    "question": "Pilih SEMUA pernyataan yang TEPAT mengenai upaya pelestarian eksitu seperti Kebun Raya tersebut!",
+    "options": [
+      "Konservasi eksitu dilakukan di luar habitat asli organisme dengan membuat lingkungan buatan yang sesuai",
+      "Kebun raya berfungsi sebagai tempat koleksi hidup, penelitian, pendidikan, dan perbanyakan bibit sebelum reintroduksi ke alam",
+      "Konservasi eksitu sebaiknya menggantikan seluruh kawasan taman nasional karena lebih mudah diawasi",
+      "Bank biji (seed bank) dan kultur jaringan juga merupakan bentuk konservasi eksitu modern untuk tumbuhan langka",
+      "Konservasi eksitu sangat penting sebagai cadangan penyelamatan apabila habitat alami mengalami bencana"
+    ],
+    "answer": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explanation": "Konservasi eksitu melengkapi konservasi insitu (bukan menggantikan taman nasional) sebagai penyelamatan cadangan dan perbanyakan plasma nutfah.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q019",
+    "indicatorId": "IND-04",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Ancaman keanekaragaman hayati serta upaya pelestarian insitu dan eksitu",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Pembangunan jalan tol yang membelah kawasan hutan lindung menjadi dua bagian terpisah menyebabkan populasi orangutan terisolasi dalam kelompok-kelompok kecil tanpa jalur penghubung.",
+    "question": "Dampak ekologis jangka panjang dari fragmentasi habitat tersebut adalah...",
+    "options": [
+      "Meningkatnya perkawinan sekerabat (inbreeding) yang menurunkan variasi genetik populasi",
+      "Meningkatnya risiko kepunahan lokal akibat terbatasnya wilayah jelajah dan sumber pakan",
+      "Meningkatnya kerentanan populasi terhadap wabah penyakit karena keseragaman genetik",
+      "Terbentuknya ekosistem hutan hujan tropis yang jauh lebih stabil dan produktif",
+      "Pembangunan koridor satwa (jembatan kanopi) diperlukan untuk memulihkan aliran gen antarpopulasi"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Fragmentasi habitat memicu inbreeding, erosi genetik, dan risiko kepunahan lokal; pembangunan koridor satwa memulihkan konektivitas dan aliran gen.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q020",
+    "indicatorId": "IND-04",
+    "elementId": "EL1",
+    "subElement": "Klasifikasi & Keanekaragaman",
+    "indicatorLabel": "Ancaman keanekaragaman hayati serta upaya pelestarian insitu dan eksitu",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Berikut adalah berbagai tindakan pelestarian sumber daya hayati di Indonesia.",
+    "question": "Tentukan apakah tindakan berikut termasuk Konservasi Insitu atau Konservasi Eksitu!",
+    "options": [
+      "Penetapan kawasan Cagar Alam Rafflesia di Bengkulu untuk melindungi bunga Rafflesia arnoldii di habitat aslinya",
+      "Pemeliharaan dan penangkaran jalak bali di Taman Safari Indonesia sebelum dilepasliarkan ke alam",
+      "Penyimpanan plasma nutfah padi lokal dalam ruang bersuhu dingin di Balai Besar Penelitian Padi"
+    ],
+    "answer": [
+      0,
+      1,
+      1
+    ],
+    "explanation": "Cagar alam di habitat asli adalah Insitu, sedangkan penangkaran di Taman Safari dan penyimpanan di bank plasma nutfah adalah Eksitu.",
+    "categories": [
+      "Konservasi Insitu",
+      "Konservasi Eksitu"
+    ]
+  },
+  {
+    "id": "Q021",
+    "indicatorId": "IND-05",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Perbandingan struktur bakteri Gram positif dan Gram negatif serta pewarnaan Gram",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Dalam praktikum mikrobiologi, dua biakan bakteri diwarnai menggunakan prosedur pewarnaan Gram (kristal violet, larutan iodin, alkohol 95%, dan safranin). Biakan A tampak berwarna ungu, sedangkan biakan B tampak berwarna merah muda.",
+    "question": "Perbedaan warna tersebut terutama disebabkan oleh perbedaan struktur...",
+    "options": [
+      "Ketebalan lapisan peptidoglikan dan keberadaan membran luar lipopolisakarida pada dinding sel",
+      "Jumlah mitokondria dan kloroplas di dalam sitoplasma",
+      "Keberadaan membran inti sel prokariotik",
+      "Ukuran ribosom 80S vs 70S",
+      "Kandungan selulosa dan kitin pada kapsul"
+    ],
+    "answer": 0,
+    "explanation": "Bakteri Gram positif (ungu) memiliki peptidoglikan tebal tanpa membran luar sehingga menahan kristal violet; Gram negatif (merah) memiliki peptidoglikan tipis dan membran luar LPS.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q022",
+    "indicatorId": "IND-05",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Perbandingan struktur bakteri Gram positif dan Gram negatif serta pewarnaan Gram",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Antibiotik penisilin bekerja dengan cara menghambat enzim transpeptidase yang membentuk ikatan silang rantai peptidoglikan dinding sel bakteri. Pada uji sensitivitas, bakteri X mati pada konsentrasi penisilin rendah, sedangkan bakteri Y tetap hidup kecuali diberi kombinasi antibiotik lain.",
+    "question": "Penjelasan paling tepat mengenai perbedaan respons kedua bakteri tersebut adalah...",
+    "options": [
+      "Bakteri X adalah Gram positif dengan peptidoglikan tebal terbuka, sedangkan bakteri Y adalah Gram negatif yang dilindungi membran luar LPS",
+      "Bakteri X tidak memiliki dinding sel sama sekali, sedangkan bakteri Y berdinding selulosa",
+      "Bakteri Y memiliki membran inti ganda yang mencegah masuknya penisilin",
+      "Penisilin hanya bekerja pada bakteri yang memiliki flagela peritrik",
+      "Bakteri X termasuk domain Eukarya sedangkan bakteri Y termasuk Archaea"
+    ],
+    "answer": 0,
+    "explanation": "Membran luar lipopolisakarida (LPS) pada bakteri Gram negatif menjadi barier fisik yang membatasi penetrasi penisilin menuju lapisan peptidoglikan tipis di bawahnya.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q023",
+    "indicatorId": "IND-05",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Perbandingan struktur bakteri Gram positif dan Gram negatif serta pewarnaan Gram",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Seorang analis laboratorium mengamati karakteristik struktural sel bakteri Gram negatif seperti Escherichia coli dan Salmonella typhi.",
+    "question": "Pilih SEMUA ciri struktural yang DIMILIKI oleh bakteri Gram negatif!",
+    "options": [
+      "Lapisan peptidoglikan tipis yang terletak di ruang periplasma",
+      "Membran luar yang mengandung lipopolisakarida (LPS) yang dapat bertindak sebagai endotoksin",
+      "Asam teikoat tebal yang menonjol keluar dari permukaan peptidoglikan",
+      "Ribosom tipe 70S dan materi genetik berupa DNA sirkuler di daerah nukleoid",
+      "Menyerap pewarna tandingan safranin sehingga tampak merah muda pada pewarnaan Gram"
+    ],
+    "answer": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explanation": "Asam teikoat hanya ditemukan pada bakteri Gram positif, bukan Gram negatif.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q024",
+    "indicatorId": "IND-05",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Perbandingan struktur bakteri Gram positif dan Gram negatif serta pewarnaan Gram",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Ketika pasien terinfeksi bakteri Gram negatif dalam jumlah besar di aliran darah (sepsis), pemberian antibiotik bakterisidal secara tiba-tiba terkadang memicu demam tinggi mendadak dan penurunan tekanan darah (syok endotoksin).",
+    "question": "Manakah penjelasan biologis yang TEPAT terkait fenomena tersebut?",
+    "options": [
+      "Lisisnya sel bakteri Gram negatif melepaskan molekul lipopolisakarida (LPS) dari membran luar ke sirkulasi darah",
+      "Lipid A pada LPS memicu pelepasan sitokin inflamasi berlebihan oleh makrofag inang",
+      "Fenomena ini tidak terjadi pada bakteri Gram positif karena Gram positif tidak memiliki membran luar LPS",
+      "Endotoksin LPS hanya dilepaskan saat bakteri Gram negatif membelah secara aktif, bukan saat selnya pecah",
+      "Struktur membran luar LPS merupakan ciri khas dinding sel bakteri Gram negatif"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Endotoksin merupakan komponen integral membran luar bakteri Gram negatif (lipid A dari LPS) yang terlepas saat sel bakteri lisis/pecah.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q025",
+    "indicatorId": "IND-05",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Perbandingan struktur bakteri Gram positif dan Gram negatif serta pewarnaan Gram",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Perhatikan komponen sel bakteri berikut: (1) Peptidoglikan tebal berlapis-lapis, (2) Membran luar mengandung LPS, (3) Asam teikoat.",
+    "question": "Tentukan apakah komponen berikut dimiliki oleh Bakteri Gram Positif atau Bakteri Gram Negatif!",
+    "options": [
+      "Lapisan peptidoglikan sangat tebal (20–80 nm) tanpa membran luar",
+      "Membran luar lipopolisakarida (LPS) yang menutupi lapisan peptidoglikan tipis",
+      "Kandungan asam teikoat yang terikat pada peptidoglikan dinding sel"
+    ],
+    "answer": [
+      0,
+      1,
+      0
+    ],
+    "explanation": "Peptidoglikan tebal dan asam teikoat dimiliki Gram Positif; membran luar LPS dimiliki Gram Negatif.",
+    "categories": [
+      "Bakteri Gram Positif",
+      "Bakteri Gram Negatif"
+    ]
+  },
+  {
+    "id": "Q026",
+    "indicatorId": "IND-06",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Reproduksi aseksual dan rekombinasi genetik bakteri (transformasi, transduksi, konjugasi)",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Bakteri tidak melakukan reproduksi seksual melalui peleburan gamet, tetapi mampu memperoleh kombinasi gen baru dari sel bakteri lain melalui beberapa mekanisme paraseksual.",
+    "question": "Proses perpindahan materi genetik dari satu bakteri ke bakteri lain melalui perantara virus bakteriofage disebut...",
+    "options": [
+      "Transduksi",
+      "Transformasi",
+      "Konjugasi",
+      "Fragmentasi",
+      "Amitosis"
+    ],
+    "answer": 0,
+    "explanation": "Transduksi adalah transfer segmen DNA bakteri dari sel donor ke sel resipien menggunakan vektor virus bakteriofage.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q027",
+    "indicatorId": "IND-06",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Reproduksi aseksual dan rekombinasi genetik bakteri (transformasi, transduksi, konjugasi)",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Dalam eksperimen klasik Frederick Griffith (1928), bakteri Streptococcus pneumoniae galur R (tidak berkapsul, tidak virulen) dicampur dengan galur S (berkapsul, virulen) yang telah dimatikan dengan pemanasan. Setelah disuntikkan ke tikus, ditemukan bakteri galur S hidup dalam darah tikus.",
+    "question": "Mekanisme rekombinasi genetik yang mengubah bakteri galur R menjadi galur S virulen pada percobaan tersebut adalah...",
+    "options": [
+      "Transformasi karena bakteri R menyerap fragmen DNA penyandi kapsul dari sel S yang mati",
+      "Konjugasi melalui jembatan pilus seks antara sel S mati dan sel R hidup",
+      "Transduksi melalui virus bakteriofage yang menginfeksi tikus",
+      "Mutasi spontan akibat suhu tubuh tikus yang tinggi",
+      "Pembelahan biner yang menggandakan jumlah kromosom bakteri R"
+    ],
+    "answer": 0,
+    "explanation": "Transformasi terjadi ketika sel bakteri kompeten mengambil potongan DNA bebas dari lingkungan (berasal dari sel S yang lisis) dan mengintegrasikannya ke kromosomnya.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q028",
+    "indicatorId": "IND-06",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Reproduksi aseksual dan rekombinasi genetik bakteri (transformasi, transduksi, konjugasi)",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Sebuah sel Escherichia coli yang membawa plasmid F⁺ dan plasmid R (pembawa gen ketahanan terhadap ampisilin) bertemu dengan sel E. coli resipien F⁻ yang sensitif terhadap ampisilin.",
+    "question": "Pilih SEMUA peristiwa yang akan terjadi selama proses konjugasi di antara kedua sel bakteri tersebut!",
+    "options": [
+      "Sel donor membentuk pilus seks untuk menarik dan menempel pada sel resipien",
+      "Terjadi transfer salinan untai tunggal DNA plasmid melalui jembatan konjugasi ke sel resipien",
+      "Sel resipien berubah menjadi sel yang memiliki sifat resisten terhadap ampisilin",
+      "Konjugasi menghasilkan pertambahan jumlah individu bakteri dari dua sel menjadi empat sel",
+      "Setelah konjugasi selesai, kedua sel memiliki salinan plasmid yang lengkap"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Konjugasi adalah transfer materi genetik antar dua sel yang sudah ada tanpa menambah jumlah individu sel (pertambahan jumlah sel terjadi lewat pembelahan biner).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q029",
+    "indicatorId": "IND-06",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Reproduksi aseksual dan rekombinasi genetik bakteri (transformasi, transduksi, konjugasi)",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Pada kondisi nutrien melimpah dan suhu 37°C, satu sel bakteri memiliki waktu generasi 20 menit untuk melakukan pembelahan biner.",
+    "question": "Manakah pernyataan yang BENAR mengenai pertumbuhan populasi bakteri tersebut?",
+    "options": [
+      "Dalam waktu 2 jam (120 menit), 1 sel bakteri akan berkembang menjadi 64 sel (2⁶)",
+      "Pembelahan biner diawali dengan replikasi DNA sirkuler yang menempel pada membran plasma",
+      "Pertumbuhan eksponensial tidak berlangsung selamanya karena terbatasnya nutrien dan akumulasi limbah metabolit",
+      "Pembelahan biner menghasilkan variasi genetik tinggi seperti meiosis pada eukariotik",
+      "Pada fase stasioner, laju pembelahan sel seimbang dengan laju kematian sel"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "120 menit / 20 menit = 6 generasi → 2⁶ = 64 sel. Pembelahan biner menghasilkan sel anakan klon yang identik secara genetik, bukan variasi seperti meiosis.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q030",
+    "indicatorId": "IND-06",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Reproduksi aseksual dan rekombinasi genetik bakteri (transformasi, transduksi, konjugasi)",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Perhatikan tiga cara rekombinasi genetik pada bakteri: (1) Pengambilan DNA bebas dari medium sekitar, (2) Pemindahan DNA melalui virus fage, (3) Transfer plasmid melalui pilus seks.",
+    "question": "Tentukan apakah pernyataan berikut Benar atau Salah!",
+    "options": [
+      "Mekanisme (1) disebut transformasi dan tidak memerlukan kontak langsung antarsel bakteri",
+      "Mekanisme (2) disebut transduksi karena melibatkan virus bakteriofage sebagai pembawa gen",
+      "Mekanisme (3) disebut konjugasi dan menjadi jalur utama penyebaran cepat gen resistensi antibiotik antarspesies bakteri"
+    ],
+    "answer": [
+      0,
+      0,
+      0
+    ],
+    "explanation": "Ketiga pernyataan tepat mendefinisikan transformasi, transduksi, dan konjugasi pada bakteri.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q031",
+    "indicatorId": "IND-07",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Peranan bakteri yang menguntungkan bagi manusia di berbagai bidang",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Dalam industri bioteknologi pangan tradisional Indonesia, air kelapa difermentasi menggunakan bakteri tertentu sehingga membentuk lapisan gel selulosa kenyal yang dikenal sebagai nata de coco.",
+    "question": "Spesies bakteri yang berperan dalam pembuatan produk pangan tersebut adalah...",
+    "options": [
+      "Acetobacter xylinum",
+      "Lactobacillus casei",
+      "Nitrosomonas europaea",
+      "Clostridium botulinum",
+      "Treponema pallidum"
+    ],
+    "answer": 0,
+    "explanation": "Acetobacter xylinum mengubah gula dalam air kelapa menjadi serat selulosa ekstraseluler membentuk nata de coco.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q032",
+    "indicatorId": "IND-07",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Peranan bakteri yang menguntungkan bagi manusia di berbagai bidang",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Di daerah bekas tumpahan minyak bumi di pesisir pantai, para ahli lingkungan menaburkan konsorsium bakteri tertentu yang mampu menguraikan senyawa hidrokarbon minyak menjadi CO₂ dan H₂O yang tidak berbahaya.",
+    "question": "Pemanfaatan bakteri untuk memulihkan lingkungan tercemar tersebut disebut bioremediasi dan melibatkan bakteri...",
+    "options": [
+      "Pseudomonas putida",
+      "Mycobacterium tuberculosis",
+      "Vibrio cholerae",
+      "Salmonella typhi",
+      "Bacillus anthracis"
+    ],
+    "answer": 0,
+    "explanation": "Pseudomonas putida memiliki enzim pemecah senyawa hidrokarbon aromatik sehingga banyak digunakan dalam bioremediasi tumpahan minyak.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q033",
+    "indicatorId": "IND-07",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Peranan bakteri yang menguntungkan bagi manusia di berbagai bidang",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Bakteri memiliki peranan sangat penting dalam menjaga kesuburan tanah pertanian melalui siklus nitrogen maupun penyediaan unsur hara.",
+    "question": "Pilih SEMUA spesies bakteri yang MENGUNTUNGKAN dalam bidang pertanian!",
+    "options": [
+      "Rhizobium leguminosarum yang bersimbiosis pada bintil akar kacang-kacangan untuk fiksasi N₂",
+      "Azotobacter chroococcum yang hidup bebas di tanah dan mengikat nitrogen atmosfer",
+      "Nitrosomonas dan Nitrobacter yang mengoksidasi amonia menjadi nitrat yang siap diserap tumbuhan",
+      "Xanthomonas oryzae yang menyebabkan penyakit hawar daun pada tanaman padi",
+      "Bacillus thuringiensis yang menghasilkan protein kristal toksik sebagai bioinsektisida alami"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Xanthomonas oryzae adalah bakteri patogen tanaman padi (merugikan), sedangkan keempat lainnya sangat menguntungkan pertanian.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q034",
+    "indicatorId": "IND-07",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Peranan bakteri yang menguntungkan bagi manusia di berbagai bidang",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Dalam teknologi DNA rekombinan modern, gen penyandi hormon insulin manusia disisipkan ke dalam plasmid bakteri Escherichia coli untuk diproduksi dalam tangki fermentor skala industri.",
+    "question": "Mengapa bakteri Escherichia coli dipilih sebagai organisme inang dalam produksi insulin manusia tersebut?",
+    "options": [
+      "Waktu generasinya sangat singkat sehingga mampu memproduksi protein dalam jumlah besar secara cepat",
+      "Memiliki plasmid DNA sirkuler di luar kromosom utama yang mudah dimodifikasi sebagai vektor gen",
+      "Kode genetik bersifat universal sehingga ribosom bakteri mampu menerjemahkan gen insulin manusia",
+      "E. coli memiliki organel badan Golgi kompleks untuk memodifikasi glikoprotein eukariotik secara langsung",
+      "Biaya pemeliharaan media kultur bakteri jauh lebih ekonomis dibandingkan kultur sel mamalia"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Bakteri prokariotik tidak memiliki badan Golgi maupun retikulum endoplasma; rantai A dan B insulin diproduksi terpisah lalu digabungkan secara kimiawi.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q035",
+    "indicatorId": "IND-07",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Peranan bakteri yang menguntungkan bagi manusia di berbagai bidang",
+    "type": "KAT",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Berikut adalah beberapa spesies bakteri yang dimanfaatkan manusia dalam kehidupan sehari-hari.",
+    "question": "Tentukan apakah pasangan bakteri dan produk/perannya berikut Sesuai atau Tidak Sesuai!",
+    "options": [
+      "Lactobacillus bulgaricus — fermentasi susu menjadi yoghurt",
+      "Methanobacterium — pembentukan gas metana (biogas) dari limbah organik",
+      "Streptococcus thermophilus — penyebab penyakit tifus pada manusia"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Lactobacillus bulgaricus dan Streptococcus thermophilus keduanya digunakan dalam pembuatan yoghurt; penyebab tifus adalah Salmonella typhi.",
+    "categories": [
+      "Sesuai",
+      "Tidak Sesuai"
+    ]
+  },
+  {
+    "id": "Q036",
+    "indicatorId": "IND-08",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Patogenisitas bakteri merugikan serta mekanisme resistensi dan pengendaliannya",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Penyakit kolera ditandai dengan diare cair hebat menyerupai air cucian beras yang dapat menyebabkan dehidrasi fatal dalam hitungan jam jika tidak segera ditangani.",
+    "question": "Bakteri patogen penyebab penyakit kolera beserta mekanisme utama kerjanya adalah...",
+    "options": [
+      "Vibrio cholerae yang menghasilkan enterotoksin pemicu sekresi air dan elektrolit berlebih di usus halus",
+      "Mycobacterium tuberculosis yang merusak jaringan parenkim alveolus paru",
+      "Clostridium tetani yang menghambat pelepasan neurotransmiter penghambat di sinapsis",
+      "Treponema pallidum yang menyerang sistem saraf dan pembuluh darah",
+      "Bordetella pertussis yang merusak silia saluran pernapasan atas"
+    ],
+    "answer": 0,
+    "explanation": "Vibrio cholerae berbentuk koma dan melepaskan toksin kolera yang memicu sel epitel usus memompa ion Cl⁻ dan air keluar secara masif.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q037",
+    "indicatorId": "IND-08",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Patogenisitas bakteri merugikan serta mekanisme resistensi dan pengendaliannya",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Makanan kaleng yang kemasannya menggembung dan tidak dipanaskan sempurna berisiko tinggi mengandung bakteri anaerob obligat pembentuk endospora yang menghasilkan neurotoksin mematikan.",
+    "question": "Bakteri patogen berbahaya pada makanan kaleng yang rusak tersebut adalah...",
+    "options": [
+      "Clostridium botulinum",
+      "Lactobacillus acidophilus",
+      "Acetobacter aceti",
+      "Rhizobium meliloti",
+      "Spirulina platensis"
+    ],
+    "answer": 0,
+    "explanation": "Clostridium botulinum adalah bakteri anaerob pembentuk endospora tahan panas yang menghasilkan toksin botulinum penyebab kelumpuhan otot.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q038",
+    "indicatorId": "IND-08",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Patogenisitas bakteri merugikan serta mekanisme resistensi dan pengendaliannya",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Kasus infeksi bakteri yang kebal terhadap berbagai jenis antibiotik (Multidrug-Resistant Organisms / MDRO) semakin meningkat di rumah sakit.",
+    "question": "Pilih SEMUA perilaku yang mempercepat munculnya galur bakteri resisten antibiotik!",
+    "options": [
+      "Menghentikan konsumsi antibiotik sebelum dosis yang diresepkan dokter habis karena merasa tubuh sudah membaik",
+      "Membeli dan mengonsumsi antibiotik secara bebas untuk mengobati penyakit akibat infeksi virus seperti flu biasa",
+      "Menelesaikan seluruh resep antibiotik tepat waktu sesuai anjuran tenaga medis",
+      "Penggunaan antibiotik dosis rendah secara terus-menerus sebagai pemacu pertumbuhan ternak",
+      "Terjadinya transfer plasmid R antarspesies bakteri melalui mekanisme konjugasi"
+    ],
+    "answer": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explanation": "Menyelesaikan resep antibiotik tepat waktu justru mencegah resistensi, sedangkan menghentikan obat terlalu dini atau memakainya untuk infeksi virus menyeleksi mutan resisten.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q039",
+    "indicatorId": "IND-08",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Patogenisitas bakteri merugikan serta mekanisme resistensi dan pengendaliannya",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Mycobacterium tuberculosis merupakan bakteri penyebab tuberkulosis (TBC) yang sulit diberantas dan membutuhkan pengobatan kombinasi antibiotik selama minimal 6 bulan.",
+    "question": "Faktor biologis manakah yang menjelaskan tingginya ketahanan Mycobacterium tuberculosis di dalam tubuh penderita?",
+    "options": [
+      "Dinding selnya mengandung lapisan lilin asam mikolat yang tebal sehingga tahan terhadap fagositosis dan banyak zat kimia",
+      "Mampu bertahan hidup dan bermultiplikasi di dalam sel makrofag alveolus paru",
+      "Memiliki laju pembelahan sangat lambat sehingga antibiotik yang menargetkan pembelahan sel membutuhkan waktu lama",
+      "Bakteri ini termasuk golongan virus RNA yang bermutasi setiap 2 jam",
+      "Penghentian obat sebelum 6 bulan memicu munculnya galur MDR-TB (Multidrug-Resistant Tuberculosis)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Mycobacterium tuberculosis adalah bakteri (bukan virus) yang memiliki dinding kaya asam mikolat dan membelah lambat di dalam makrofag.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q040",
+    "indicatorId": "IND-08",
+    "elementId": "EL1",
+    "subElement": "Bakteri",
+    "indicatorLabel": "Patogenisitas bakteri merugikan serta mekanisme resistensi dan pengendaliannya",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Perhatikan tiga jenis bakteri patogen berikut: Clostridium tetani, Salmonella typhi, dan Neisseria gonorrhoeae.",
+    "question": "Tentukan apakah pernyataan mengenai bakteri patogen tersebut Benar atau Salah!",
+    "options": [
+      "Clostridium tetani masuk melalui luka dalam yang anaerob dan menghasilkan tetanospasmin penyebab kejang otot",
+      "Salmonella typhi menular melalui makanan atau air yang tercemar feses penderita demam tifoid",
+      "Neisseria gonorrhoeae merupakan bakteri penyebab penyakit menular seksual yang dapat dicegah dengan obat antivirus"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Neisseria gonorrhoeae adalah bakteri (bukan virus), sehingga pengobatannya menggunakan antibiotik yang sesuai, bukan obat antivirus.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q041",
+    "indicatorId": "IND-09",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Komponen ekosistem, interaksi antarspesies, aliran energi, dan piramida ekologi",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Di batang pohon mangga tumbuh tanaman anggrek bulan yang menempel pada kulit batang untuk mendapatkan cahaya matahari tanpa menyerap sari makanan dari pohon mangga maupun merugikannya.",
+    "question": "Pola interaksi antara anggrek bulan dan pohon mangga tersebut merupakan contoh...",
+    "options": [
+      "Komensalisme",
+      "Parasitisme",
+      "Mutualisme",
+      "Predasi",
+      "Alelopati"
+    ],
+    "answer": 0,
+    "explanation": "Anggrek memperoleh keuntungan tempat menempel untuk cahaya (+), sedangkan pohon mangga tidak diuntungkan maupun dirugikan (0) → komensalisme (+/0).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q042",
+    "indicatorId": "IND-09",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Komponen ekosistem, interaksi antarspesies, aliran energi, dan piramida ekologi",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Pada sebuah ekosistem padang rumput, produsen menghasilkan energi kimia sebesar 45.000 kkal. Rumput dimakan belalang, belalang dimakan katak, katak dimakan ular, dan ular dimakan elang.",
+    "question": "Jika efisiensi transfer energi antar tingkat trofik mengikuti Hukum 10%, berapakah energi yang tersedia bagi populasi ular?",
+    "options": [
+      "45 kkal",
+      "450 kkal",
+      "4.500 kkal",
+      "4,5 kkal",
+      "0,45 kkal"
+    ],
+    "answer": 0,
+    "explanation": "Rumput (produsen) = 45.000 kkal → Belalang (K-I) = 4.500 kkal → Katak (K-II) = 450 kkal → Ular (K-III) = 45 kkal.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q043",
+    "indicatorId": "IND-09",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Komponen ekosistem, interaksi antarspesies, aliran energi, dan piramida ekologi",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Perhatikan jaring-jaring makanan di ekosistem sawah: Padi dimakan oleh tikus, wereng, dan burung pipit. Tikus dimakan ular dan burung hantu. Wereng dimakan katak dan laba-laba. Katak dimakan ular.",
+    "question": "Pilih SEMUA prediksi ekologis yang TEPAT apabila terjadi perburuan ular secara besar-besaran oleh manusia!",
+    "options": [
+      "Populasi tikus dan katak berpotensi meningkat tajam karena berkurangnya predator utama",
+      "Hasil panen padi terancam menurun akibat ledakan populasi tikus",
+      "Populasi wereng berpotensi menurun karena meningkatnya populasi katak pemangsanya",
+      "Aliran energi dalam ekosistem sawah langsung berhenti total karena tidak ada lagi produsen",
+      "Burung hantu mengalami peningkatan ketersediaan mangsa tikus dalam jangka pendek"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Produsen (padi) tetap berfotosintesis sehingga aliran energi tidak berhenti total, tetapi terjadi gangguan keseimbangan trofik.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q044",
+    "indicatorId": "IND-09",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Komponen ekosistem, interaksi antarspesies, aliran energi, dan piramida ekologi",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Dalam ekologi kuantitatif, peneliti menyusun tiga jenis piramida ekologi untuk ekosistem laut terbuka: Piramida Jumlah, Piramida Biomassa, dan Piramida Energi.",
+    "question": "Manakah pernyataan yang BENAR mengenai bentuk ketiga piramida ekologi pada ekosistem laut terbuka tersebut?",
+    "options": [
+      "Piramida energi selalu berbentuk tegak lurus karena sekitar 90% energi hilang sebagai panas respirasi pada setiap transfer trofik",
+      "Piramida biomassa di laut terbuka sering kali tampak terbalik karena biomassa berdiri fitoplankton lebih kecil dari zooplankton",
+      "Fitoplankton mampu menopang zooplankton yang biomassanya lebih besar karena laju reproduksi dan pergantian (turnover) fitoplankton sangat cepat",
+      "Piramida energi di laut terbuka dapat berbentuk terbalik apabila suhu air permukaan turun",
+      "Hukum Termodinamika II menjelaskan mengapa jumlah tingkat trofik dalam rantai makanan umumnya terbatas hanya 4–5 tingkat"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Piramida energi TIDAK PERNAH terbalik dalam ekosistem apa pun karena setiap perpindahan energi selalu disertai kehilangan panas (Hukum Termodinamika II).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q045",
+    "indicatorId": "IND-09",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Komponen ekosistem, interaksi antarspesies, aliran energi, dan piramida ekologi",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Perhatikan tiga hubungan antarorganisme berikut: (1) Pohon pinus mengeluarkan senyawa fenolik yang menghambat perkecambahan tumbuhan lain di bawahnya; (2) Bakteri E. coli di usus besar manusia membantu sintesis vitamin K; (3) Tali putri (Cuscuta) melilit tanaman beluntas dan menyerap sari makanannya.",
+    "question": "Tentukan apakah identifikasi tipe interaksi berikut Benar atau Salah!",
+    "options": [
+      "Hubungan (1) antara pohon pinus dan tumbuhan bawahnya merupakan interaksi alelopati/amensalisme (-/0)",
+      "Hubungan (2) antara bakteri E. coli usus besar dan manusia merupakan interaksi mutualisme (+/+)",
+      "Hubungan (3) antara tali putri dan tanaman beluntas merupakan interaksi komensalisme (+/0)"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Tali putri memiliki haustoria yang menyerap sari makanan inang sehingga merugikan inang — ini adalah parasitisme (+/-), bukan komensalisme.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q046",
+    "indicatorId": "IND-10",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Daur biogeokimia (karbon, nitrogen, air, fosfor) dalam keseimbangan ekosistem",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Dalam daur nitrogen, gas N₂ yang melimpah di atmosfer (78%) tidak dapat langsung dimanfaatkan oleh tumbuhan tingkat tinggi sehingga harus diubah terlebih dahulu menjadi bentuk ion terlarut.",
+    "question": "Urutan tahapan perubahan senyawa nitrogen di tanah hingga siap diserap oleh akar tumbuhan adalah...",
+    "options": [
+      "Fiksasi N₂ → Amonifikasi (NH₄⁺) → Nitritasi (NO₂⁻) → Nitratasi (NO₃⁻)",
+      "Denitrifikasi → Nitrifikasi → Fiksasi N₂ → Asimilasi",
+      "Nitratasi → Nitritasi → Fiksasi N₂ → Amonifikasi",
+      "Fiksasi N₂ → Denitrifikasi → Nitratasi → Amonifikasi",
+      "Amonifikasi → Denitrifikasi → Nitritasi → Fiksasi N₂"
+    ],
+    "answer": 0,
+    "explanation": "Nitrogen atmosfer difiksasi menjadi amonia/amonium (NH₄⁺), dioksidasi menjadi nitrit (NO₂⁻) oleh Nitrosomonas, lalu menjadi nitrat (NO₃⁻) oleh Nitrobacter untuk diserap akar.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q047",
+    "indicatorId": "IND-10",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Daur biogeokimia (karbon, nitrogen, air, fosfor) dalam keseimbangan ekosistem",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Pada tanah sawah yang tergenang air terus-menerus sehingga miskin oksigen (kondisi anaerob), kadar ion nitrat (NO₃⁻) menurun drastis karena diubah kembali menjadi gas nitrogen bebas (N₂) ke atmosfer.",
+    "question": "Proses dan jenis bakteri yang menyebabkan hilangnya nitrat pada kondisi anaerob tersebut adalah...",
+    "options": [
+      "Denitrifikasi oleh bakteri Pseudomonas denitrificans",
+      "Fiksasi nitrogen oleh bakteri Rhizobium leguminosarum",
+      "Nitrifikasi oleh bakteri Nitrobacter winogradskyi",
+      "Amonifikasi oleh jamur saprofit tanah",
+      "Fotosintesis anoksigenik oleh bakteri ungu"
+    ],
+    "answer": 0,
+    "explanation": "Pada kondisi anaerob, bakteri denitrifikasi seperti Pseudomonas denitrificans menggunakan nitrat sebagai akseptor elektron dan mereduksinya menjadi gas N₂.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q048",
+    "indicatorId": "IND-10",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Daur biogeokimia (karbon, nitrogen, air, fosfor) dalam keseimbangan ekosistem",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Daur karbon dan oksigen berperan menjaga kestabilan komposisi gas atmosfer serta suhu permukaan bumi.",
+    "question": "Pilih SEMUA proses biologis dan geologis yang MELEPASKAN gas CO₂ kembali ke atmosfer!",
+    "options": [
+      "Respirasi seluler yang dilakukan oleh tumbuhan, hewan, dan mikroorganisme",
+      "Dekomposisi bahan organik mati oleh bakteri dan jamur pengurai",
+      "Pembakaran bahan bakar fosil (batu bara, minyak bumi, gas alam) dan kebakaran hutan",
+      "Fotosintesis yang dilakukan oleh hutan hujan tropis dan fitoplankton laut",
+      "Pengendapan karbonat menjadi batuan kapur di dasar samudra"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Fotosintesis dan pembentukan batuan karbonat justru menyerap/menyimpan karbon (carbon sink), bukan melepaskan CO₂ ke atmosfer.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q049",
+    "indicatorId": "IND-10",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Daur biogeokimia (karbon, nitrogen, air, fosfor) dalam keseimbangan ekosistem",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Berbeda dengan daur karbon dan daur nitrogen yang memiliki reservoir utama berupa gas di atmosfer, daur fosfor berlangsung melalui siklus sedimenter.",
+    "question": "Manakah pernyataan yang TEPAT mengenai daur fosfor di alam?",
+    "options": [
+      "Sumber utama fosfat anorganik (PO₄³⁻) bagi tumbuhan berasal dari pelapukan batuan fosfat",
+      "Fosfor tidak memiliki fase gas yang signifikan di atmosfer dalam kondisi suhu dan tekanan bumi normal",
+      "Fosfor sangat dibutuhkan makhluk hidup untuk menyusun ATP, asam nukleat (DNA/RNA), dan fosfolipid membran sel",
+      "Bakteri Rhizobium memfiksasi gas fosfor bebas dari atmosfer ke dalam bintil akar",
+      "Limpasan pupuk fosfat berlebih dari lahan pertanian ke danau memicu eutrofikasi"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Tidak ada gas fosfor di atmosfer dan Rhizobium memfiksasi nitrogen, bukan fosfor.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q050",
+    "indicatorId": "IND-10",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Daur biogeokimia (karbon, nitrogen, air, fosfor) dalam keseimbangan ekosistem",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Perhatikan peran mikroorganisme dalam daur nitrogen: Nitrosomonas, Nitrobacter, dan Pseudomonas denitrificans.",
+    "question": "Tentukan apakah pernyataan berikut Benar atau Salah!",
+    "options": [
+      "Nitrosomonas dan Nitrobacter adalah bakteri kemoautotrof aerob yang meningkatkan ketersediaan nitrat bagi tumbuhan",
+      "Penggemburan (pembajakan) tanah pertanian membantu suplai O₂ agar proses nitrifikasi berjalan optimal",
+      "Bakteri denitrifikasi bekerja paling aktif pada tanah yang gembur dan kaya oksigen"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Bakteri denitrifikasi bersifat anaerob fakultatif dan justru bekerja aktif saat tanah tergenang/miskin oksigen.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q051",
+    "indicatorId": "IND-11",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Dampak gangguan lingkungan (eutrofikasi, biomagnifikasi, deforestasi) dan pelestarian ekosistem",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Pembuangan limbah detergen dan sisa pupuk NPK secara terus-menerus ke sebuah waduk memicu pertumbuhan pesat enceng gondok dan fitoplankton hijau menutupi seluruh permukaan air.",
+    "question": "Fenomena pengayaan nutrien yang diikuti ledakan populasi tumbuhan air dan penurunan oksigen terlarut tersebut disebut...",
+    "options": [
+      "Eutrofikasi",
+      "Biomagnifikasi",
+      "Desertifikasi",
+      "Salinisasi",
+      "Nitrifikasi"
+    ],
+    "answer": 0,
+    "explanation": "Eutrofikasi adalah pengayaan nutrien nitrat dan fosfat di perairan yang memicu algal bloom, menghalangi cahaya matahari, dan menurunkan DO saat biomassa mati membusuk.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q052",
+    "indicatorId": "IND-11",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Dampak gangguan lingkungan (eutrofikasi, biomagnifikasi, deforestasi) dan pelestarian ekosistem",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Data pemantauan kualitas air sungai menunjukkan peningkatan nilai BOD (Biological Oxygen Demand) dari 3 mg/L di hulu menjadi 42 mg/L di hilir dekat pembuangan limbah organik pabrik tahu.",
+    "question": "Dampak langsung peningkatan nilai BOD tersebut terhadap ekosistem sungai adalah...",
+    "options": [
+      "Kadar oksigen terlarut (DO) menurun drastis karena habis digunakan bakteri aerob untuk menguraikan limbah organik",
+      "Kadar oksigen terlarut (DO) meningkat tajam sehingga populasi ikan sensitif bertambah pesat",
+      "Air sungai menjadi lebih jernih dan bebas dari mikroorganisme pengurai",
+      "Laju fotosintesis tumbuhan air dasar sungai meningkat dua kali lipat",
+      "pH air sungai berubah menjadi sangat basa di atas 12"
+    ],
+    "answer": 0,
+    "explanation": "BOD tinggi menunjukkan tingginya kebutuhan oksigen oleh mikroorganisme pengurai limbah organik, sehingga cadangan oksigen terlarut (DO) menipis dan biota air mati lemas.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q053",
+    "indicatorId": "IND-11",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Dampak gangguan lingkungan (eutrofikasi, biomagnifikasi, deforestasi) dan pelestarian ekosistem",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Penggunaan pestisida organoklorin (seperti DDT) yang sulit terurai di lingkungan pertanian dekat muara sungai menyebabkan penipisan cangkang telur burung elang laut pemakan ikan.",
+    "question": "Pilih SEMUA konsep ekologi yang BENAR menjelaskan kejadian tersebut!",
+    "options": [
+      "DDT bersifat lipofilik (larut lemak) dan persisten sehingga tidak diekskresikan melainkan menumpuk dalam jaringan tubuh organisme",
+      "Melalui biomagnifikasi, konsentrasi DDT pada elang laut (konsumen puncak) jauh lebih tinggi dibandingkan pada fitoplankton dan ikan kecil",
+      "DDT mengganggu metabolisme kalsium pada kelenjar cangkang telur burung sehingga telur mudah pecah saat dierami",
+      "Konsentrasi DDT paling tinggi ditemukan pada produsen (fitoplankton) karena menyerap langsung dari air",
+      "Penggantian pestisida persisten dengan pengendalian hama terpadu (musuh alami) merupakan solusi pelestarian ekosistem"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Pada biomagnifikasi, konsentrasi tertinggi selalu berada pada konsumen puncak (elang laut), bukan pada produsen.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q054",
+    "indicatorId": "IND-11",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Dampak gangguan lingkungan (eutrofikasi, biomagnifikasi, deforestasi) dan pelestarian ekosistem",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Untuk mengatasi pencemaran logam berat dan limbah organik di perairan, diterapkan teknologi fitoremediasi dan instalasi pengolahan air limbah (IPAL) terpadu.",
+    "question": "Tentukan apakah langkah pelestarian lingkungan berikut Tepat atau Tidak Tepat!",
+    "options": [
+      "Menanam tumbuhan air hiperakumulator tertentu pada kolam wetland buatan untuk menyerap logam berat sebelum air dibuang ke sungai",
+      "Membangun tanggul beton menutup seluruh hutan mangrove pesisir agar air laut tidak masuk ke daratan",
+      "Menerapkan prinsip ekologi berkelanjutan dengan mengolah limbah organik menjadi kompos dan biogas"
+    ],
+    "answer": [
+      0,
+      1,
+      0
+    ],
+    "explanation": "Menutup dan menggunduli mangrove justru merusak pemecah ombak alami dan habitat pemijahan ikan pesisir.",
+    "categories": [
+      "Tepat",
+      "Tidak Tepat"
+    ]
+  },
+  {
+    "id": "Q055",
+    "indicatorId": "IND-11",
+    "elementId": "EL1",
+    "subElement": "Ekosistem",
+    "indicatorLabel": "Dampak gangguan lingkungan (eutrofikasi, biomagnifikasi, deforestasi) dan pelestarian ekosistem",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Peningkatan emisi gas CO₂, CH₄ (metana), dan N₂O akibat pembakaran bahan bakar fosil serta deforestasi mempercepat pemanasan global.",
+    "question": "Tentukan apakah dampak perubahan iklim berikut Benar atau Salah!",
+    "options": [
+      "Peningkatan suhu permukaan laut memicu pemutihan karang (coral bleaching) karena alga simbiotik Zooxanthellae keluar dari jaringan karang",
+      "Meningkatnya penyerapan CO₂ oleh samudra menyebabkan pengasaman laut (ocean acidification) yang menghambat pembentukan cangkang kapur biota laut",
+      "Deforestasi hutan hujan tropis meningkatkan kapasitas penyerapan karbon atmosfer secara global"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Deforestasi justru mengurangi penyerap karbon (carbon sink) dan melepaskan karbon tersimpan ke atmosfer.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q056",
+    "indicatorId": "IND-12",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Sifat, cara kerja enzim, inhibitor, dan faktor yang memengaruhi aktivitas enzim",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Enzim merupakan biokatalisator yang mempercepat laju reaksi metabolisme di dalam sel makhluk hidup pada suhu fisiologis.",
+    "question": "Mekanisme utama enzim dalam mempercepat suatu reaksi biokimia adalah...",
+    "options": [
+      "Menurunkan energi aktivasi yang diperlukan agar substrat dapat bereaksi menjadi produk",
+      "Meningkatkan suhu sitoplasma hingga di atas 70°C",
+      "Menambah jumlah total energi bebas yang dikandung oleh substrat",
+      "Mengubah arah kesetimbangan reaksi kimia secara permanen",
+      "Ikut terurai habis bersama substrat setelah reaksi selesai"
+    ],
+    "answer": 0,
+    "explanation": "Enzim bekerja dengan menurunkan energi aktivasi reaksi tanpa mengubah kesetimbangan maupun ikut habis bereaksi.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q057",
+    "indicatorId": "IND-12",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Sifat, cara kerja enzim, inhibitor, dan faktor yang memengaruhi aktivitas enzim",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Dalam suatu percobaan kinetika enzim, penambahan senyawa inhibitor X menyebabkan laju reaksi enzim menurun tajam. Namun, ketika konsentrasi substrat ditambah hingga sangat tinggi, laju reaksi kembali mencapai kecepatan maksimum (Vmax) normalnya.",
+    "question": "Berdasarkan data tersebut, mekanisme kerja inhibitor X adalah...",
+    "options": [
+      "Inhibitor kompetitif yang memiliki struktur mirip substrat dan bersaing menempati sisi aktif enzim",
+      "Inhibitor nonkompetitif yang berikatan permanen pada sisi alosterik enzim",
+      "Denaturan kuat yang memutuskan ikatan peptida primer enzim",
+      "Kofaktor logam yang mengaktifkan apoenzim menjadi holoenzim",
+      "Inhibitor ireversibel yang merusak kovalen gugus fungsi enzim"
+    ],
+    "answer": 0,
+    "explanation": "Inhibitor kompetitif bersaing memperebutkan sisi aktif dengan substrat; penambahan substrat berlebih menggeser inhibitor sehingga Vmax tetap tercapai.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q058",
+    "indicatorId": "IND-12",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Sifat, cara kerja enzim, inhibitor, dan faktor yang memengaruhi aktivitas enzim",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Seorang siswa menguji aktivitas enzim katalase dari ekstrak hati ayam segar dengan larutan hidrogen peroksida (H₂O₂) pada lima perlakuan suhu: 5°C, 25°C, 37°C, 60°C, dan 85°C. Pada suhu 5°C dan 85°C tidak terbentuk gelembung gas. Ketika tabung 5°C dipindahkan ke penangas air 37°C, muncul banyak gelembung gas, sedangkan tabung 85°C yang dipindahkan ke 37°C tetap tidak bergelembung.",
+    "question": "Pilih SEMUA kesimpulan ilmiah yang TEPAT dari hasil percobaan tersebut!",
+    "options": [
+      "Pada suhu 5°C enzim katalase hanya mengalami inaktivasi sementara karena energi kinetik molekul rendah, namun struktur tiga dimensinya masih utuh",
+      "Pada suhu 85°C enzim mengalami denaturasi permanen akibat rusaknya ikatan hidrogen dan hidrofobik penyusun sisi aktifnya",
+      "Suhu 37°C merupakan suhu optimum kerja enzim katalase mamalia",
+      "Gelembung gas yang dihasilkan pada tabung aktif adalah gas O₂ hasil penguraian H₂O₂ menjadi H₂O dan O₂",
+      "Enzim katalase tersusun atas senyawa lipid jenuh yang membeku pada suhu 5°C dan menguap pada suhu 85°C"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Enzim tersusun atas protein (bukan lipid jenuh); suhu rendah menonaktifkan sementara, sedangkan suhu tinggi mendenaturasi protein enzim secara ireversibel.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q059",
+    "indicatorId": "IND-12",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Sifat, cara kerja enzim, inhibitor, dan faktor yang memengaruhi aktivitas enzim",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Perhatikan komponen penyusun enzim lengkap (holoenzim) dan cara kerjanya.",
+    "question": "Tentukan apakah pernyataan berikut Benar atau Salah!",
+    "options": [
+      "Apoenzim merupakan bagian enzim yang tersusun atas protein dan bersifat termolabil (peka terhadap panas)",
+      "Gugus prostetik adalah kofaktor yang terikat kuat secara kovalen pada apoenzim, contohnya ion Fe²⁺ pada enzim katalase",
+      "Model Induced Fit menyatakan bahwa sisi aktif enzim bersifat kaku mutlak dan tidak pernah menyesuaikan bentuk saat substrat menempel"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Model Induced Fit (Koshland) menyatakan sisi aktif enzim fleksibel dan menyesuaikan konformasinya saat substrat berikatan.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q060",
+    "indicatorId": "IND-12",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Sifat, cara kerja enzim, inhibitor, dan faktor yang memengaruhi aktivitas enzim",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Enzim pencernaan manusia bekerja optimal pada derajat keasaman (pH) yang spesifik sesuai lokasi organnya: amilase ludah (pH ~7), pepsin lambung (pH ~2), dan tripsin usus halus (pH ~8).",
+    "question": "Tentukan apakah prediksi aktivitas enzim berikut Benar atau Salah!",
+    "options": [
+      "Pepsin lambung akan kehilangan aktivitasnya ketika makanan yang bercampur getah lambung masuk ke usus halus yang bersifat basa",
+      "Amilase ludah tetap aktif mencerna amilum di dalam rongga mulut yang ber-pH netral",
+      "Penambahan NaOH pekat pada tabung reaksi berisi enzim amilase akan meningkatkan laju hidrolisis amilum menjadi maltosa"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "NaOH pekat menciptakan suasana basa ekstrem yang mendenaturasi enzim amilase sehingga aktivitasnya justru berhenti.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q061",
+    "indicatorId": "IND-13",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Katabolisme karbohidrat secara aerob (glikolisis, DO, siklus Krebs, STE) dan fermentasi",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Respirasi seluler aerob pada sel eukariotik memecah molekul glukosa secara bertahap untuk menghasilkan energi kimia dalam bentuk ATP.",
+    "question": "Tahap respirasi aerob yang berlangsung di sitoplasma tanpa memerlukan oksigen secara langsung dan menghasilkan 2 asam piruvat, 2 ATP, serta 2 NADH adalah...",
+    "options": [
+      "Glikolisis",
+      "Dekarboksilasi oksidatif",
+      "Siklus Krebs",
+      "Sistem transpor elektron",
+      "Fotofosforilasi siklik"
+    ],
+    "answer": 0,
+    "explanation": "Glikolisis berlangsung di sitosol (sitoplasma) dengan memecah 1 molekul glukosa (6C) menjadi 2 molekul asam piruvat (3C), 2 ATP bersih, dan 2 NADH.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q062",
+    "indicatorId": "IND-13",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Katabolisme karbohidrat secara aerob (glikolisis, DO, siklus Krebs, STE) dan fermentasi",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Dalam praktikum respirasi anaerob, dua tabung berisi suspensi ragi Saccharomyces cerevisiae dan larutan glukosa 5% diamati setelah 45 menit. Tabung A tertutup rapat tanpa O₂ dan dihubungkan ke larutan air kapur (Ca(OH)₂), sehingga air kapur menjadi keruh dan tercium aroma alkohol.",
+    "question": "Perubahan air kapur menjadi keruh pada percobaan tersebut membuktikan bahwa fermentasi alkohol menghasilkan...",
+    "options": [
+      "Gas CO₂ yang bereaksi dengan Ca(OH)₂ membentuk endapan kalsium karbonat (CaCO₃)",
+      "Gas O₂ hasil pemecahan glukosa secara anaerob",
+      "Asam laktat yang menguap melalui selang penghubung",
+      "Asetil-KoA yang mengendapkan ion kalsium",
+      "Gas amonia hasil deaminasi ragi"
+    ],
+    "answer": 0,
+    "explanation": "Pada fermentasi alkohol, asam piruvat didekarboksilasi menjadi asetaldehida dengan melepaskan gas CO₂, lalu direduksi oleh NADH menjadi etanol.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q063",
+    "indicatorId": "IND-13",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Katabolisme karbohidrat secara aerob (glikolisis, DO, siklus Krebs, STE) dan fermentasi",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Oksidasi sempurna 1 molekul glukosa melalui respirasi aerob menghasilkan jauh lebih banyak ATP (36–38 ATP) dibandingkan fermentasi asam laktat di sel otot (2 ATP).",
+    "question": "Pilih SEMUA pernyataan yang TEPAT mengenai perbandingan kedua jalur katabolisme tersebut!",
+    "options": [
+      "Pada respirasi aerob, sebagian besar ATP terbentuk melalui fosforilasi oksidatif di membran dalam mitokondria (krista)",
+      "Pada fermentasi asam laktat, NADH dioksidasi kembali menjadi NAD⁺ oleh asam piruvat agar glikolisis dapat terus berjalan",
+      "Fermentasi asam laktat di otot menghasilkan 2 molekul asam laktat dan 2 molekul gas CO₂ per glukosa",
+      "Gas CO₂ pada respirasi aerob dilepaskan pada tahap dekarboksilasi oksidatif dan siklus Krebs",
+      "Penumpukan asam laktat di otot saat olahraga berat menyebabkan kelelahan dan rasa pegal sementara"
+    ],
+    "answer": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explanation": "Fermentasi asam laktat TIDAK menghasilkan gas CO₂ (berbeda dengan fermentasi alkohol).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q064",
+    "indicatorId": "IND-13",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Katabolisme karbohidrat secara aerob (glikolisis, DO, siklus Krebs, STE) dan fermentasi",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Perhatikan tahap-tahap respirasi aerob: Glikolisis, Dekarboksilasi Oksidatif (DO), Siklus Krebs, dan Sistem Transpor Elektron (STE).",
+    "question": "Tentukan apakah pasangan tahap dan lokasi/produknya berikut Benar atau Salah!",
+    "options": [
+      "Dekarboksilasi oksidatif mengubah 2 asam piruvat menjadi 2 asetil-KoA di dalam matriks mitokondria",
+      "Siklus Krebs berlangsung di matriks mitokondria dan menghasilkan 6 NADH, 2 FADH₂, 2 ATP, serta 4 CO₂ per glukosa",
+      "Sistem transpor elektron berlangsung di sitoplasma dan menghasilkan asam piruvat"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Sistem transpor elektron berlangsung di membran dalam mitokondria (krista) dengan oksigen sebagai akseptor elektron terakhir.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q065",
+    "indicatorId": "IND-13",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Katabolisme karbohidrat secara aerob (glikolisis, DO, siklus Krebs, STE) dan fermentasi",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Sianida (CN⁻) merupakan racun seluler mematikan yang berikatan kuat dengan kompleks sitokrom c oksidase pada rantai transpor elektron mitokondria.",
+    "question": "Tentukan apakah dampak keracunan sianida pada sel berikut Benar atau Salah!",
+    "options": [
+      "Aliran elektron menuju molekul oksigen (O₂) terhenti total sehingga gradien proton H⁺ antar-membran mitokondria runtuh",
+      "Sintesis ATP melalui enzim ATP sintase di krista mitokondria terhenti meskipun penderita menghirup oksigen murni",
+      "Sel beralih ke Siklus Krebs yang justru menghasilkan 38 ATP tanpa bantuan transpor elektron"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Siklus Krebs membutuhkan pasokan NAD⁺ dan FAD hasil oksidasi di STE sehingga juga ikut terhenti, dan sel hanya bisa bertumpu pada 2 ATP dari glikolisis.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q066",
+    "indicatorId": "IND-14",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Anabolisme melalui fotosintesis (reaksi terang, siklus Calvin) dan faktor pembatasnya",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Fotosintesis pada tumbuhan hijau berlangsung di dalam organel kloroplas melalui dua rangkaian reaksi yang saling bergantung, yaitu reaksi terang dan reaksi gelap (Siklus Calvin).",
+    "question": "Lokasi terjadinya reaksi terang dan produk utama yang dihasilkan untuk menjalankan Siklus Calvin adalah...",
+    "options": [
+      "Membran tilakoid (grana); menghasilkan ATP dan NADPH",
+      "Stroma kloroplas; menghasilkan glukosa dan O₂",
+      "Matriks mitokondria; menghasilkan NADH dan FADH₂",
+      "Membran luar kloroplas; menghasilkan RuBP dan CO₂",
+      "Sitoplasma sel mesofil; menghasilkan asam piruvat"
+    ],
+    "answer": 0,
+    "explanation": "Reaksi terang terjadi di membran tilakoid (grana), memecah air menghasilkan O₂ serta membentuk ATP dan NADPH untuk digunakan di stroma pada Siklus Calvin.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q067",
+    "indicatorId": "IND-14",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Anabolisme melalui fotosintesis (reaksi terang, siklus Calvin) dan faktor pembatasnya",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Dalam percobaan Ingenhousz menggunakan tumbuhan air Hydrilla verticillata, jumlah gelembung gas yang keluar diamati pada berbagai perlakuan intensitas cahaya dan penambahan natrium bikarbonat (NaHCO₃).",
+    "question": "Penambahan larutan NaHCO₃ ke dalam air percobaan bertujuan untuk...",
+    "options": [
+      "Meningkatkan konsentrasi gas CO₂ terlarut sebagai substrat reaksi fiksasi karbon di Siklus Calvin",
+      "Menurunkan pH air hingga asam agar enzim RuBisCO terdenaturasi",
+      "Menghambat fotolisis air pada Fotosistem II",
+      "Menggantikan peran klorofil a dalam menyerap foton cahaya merah",
+      "Meningkatkan suhu air hingga mendidih"
+    ],
+    "answer": 0,
+    "explanation": "NaHCO₃ di dalam air terurai melepaskan CO₂ sehingga mempercepat laju Siklus Calvin dan keseluruhan laju fotosintesis selama cahaya mencukupi.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q068",
+    "indicatorId": "IND-14",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Anabolisme melalui fotosintesis (reaksi terang, siklus Calvin) dan faktor pembatasnya",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Perhatikan mekanisme fotofosforilasi nonsiklik pada reaksi terang fotosintesis yang melibatkan Fotosistem II (P680) dan Fotosistem I (P700).",
+    "question": "Pilih SEMUA pernyataan yang BENAR mengenai rangkaian peristiwa pada reaksi terang tersebut!",
+    "options": [
+      "Energi foton mengeksitasi elektron dari P680 sehingga kekosongan elektronnya diisi kembali oleh elektron hasil fotolisis H₂O",
+      "Fotolisis air di lumen tilakoid menghasilkan ion H⁺, elektron, dan gas oksigen (O₂) yang dilepaskan ke atmosfer",
+      "Elektron dari Fotosistem II mengalir melewati rantai transpor elektron (plastoquinon, kompleks sitokrom, plastosianin) menuju Fotosistem I sambil memompa H⁺ untuk sintesis ATP",
+      "Elektron teraksitasi dari Fotosistem I diterima oleh NADP⁺ reduktase untuk membentuk NADPH",
+      "Fiksasi CO₂ oleh enzim RuBisCO berlangsung langsung di dalam lumen tilakoid selama reaksi terang"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Fiksasi CO₂ oleh RuBisCO berlangsung di STROMA pada Siklus Calvin (reaksi gelap), bukan di lumen tilakoid.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q069",
+    "indicatorId": "IND-14",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Anabolisme melalui fotosintesis (reaksi terang, siklus Calvin) dan faktor pembatasnya",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Siklus Calvin di stroma kloroplas terdiri atas tiga fase utama: Fiksasi karbon, Reduksi, dan Regenerasi RuBP.",
+    "question": "Tentukan apakah pernyataan mengenai Siklus Calvin berikut Benar atau Salah!",
+    "options": [
+      "Enzim RuBisCO mengikat molekul CO₂ ke senyawa berkarbon lima RuBP membentuk molekul berkarbon tiga (3-PGA)",
+      "Pada fase reduksi, ATP dan NADPH dari reaksi terang digunakan untuk mengubah 3-PGA menjadi gliseraldehida-3-fosfat (G3P/PGAL)",
+      "Sebagian besar molekul G3P langsung keluar menjadi glukosa tanpa perlu meregenerasi RuBP"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Dari setiap 6 molekul G3P yang terbentuk (dari 3 CO₂), 5 molekul G3P harus digunakan kembali untuk meregenerasi 3 RuBP agar siklus terus berlanjut.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q070",
+    "indicatorId": "IND-14",
+    "elementId": "EL2",
+    "subElement": "Metabolisme Sel",
+    "indicatorLabel": "Anabolisme melalui fotosintesis (reaksi terang, siklus Calvin) dan faktor pembatasnya",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Grafik laju fotosintesis terhadap intensitas cahaya menunjukkan kenaikan tajam pada intensitas rendah, kemudian mendatar (datar/konstan) setelah melewati titik jenuh cahaya tertentu.",
+    "question": "Tentukan apakah analisis faktor pembatas fotosintesis berikut Benar atau Salah!",
+    "options": [
+      "Setelah melewati titik jenuh cahaya, intensitas cahaya bukan lagi faktor pembatas utama melainkan konsentrasi CO₂ atau suhu kerja enzim",
+      "Jika pada kondisi jenuh cahaya tersebut kadar CO₂ dinaikkan, laju fotosintesis dapat meningkat kembali ke tingkat maksimum yang baru",
+      "Pada intensitas cahaya nol (gelap total), tumbuhan hanya melakukan fotosintesis tanpa respirasi seluler"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Pada kondisi gelap total, fotosintesis berhenti sedangkan respirasi seluler tetap berlangsung terus-menerus.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q071",
+    "indicatorId": "IND-15",
+    "elementId": "EL3",
+    "subElement": "Sistem Sirkulasi",
+    "indicatorLabel": "Komponen darah, mekanisme pembekuan darah, serta golongan darah ABO dan Rhesus",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Ketika kulit tergores benda tajam, keping darah (trombosit) yang menyentuh permukaan luka kasar akan pecah dan memicu serangkaian reaksi enzimatik pembekuan darah.",
+    "question": "Urutan mekanisme penutupan luka oleh komponen pembekuan darah yang paling tepat adalah...",
+    "options": [
+      "Trombosit pecah → trombokinase + Ca²⁺ + Vit K mengubah protrombin → trombin → mengubah fibrinogen menjadi benang fibrin",
+      "Fibrinogen pecah → mengubah trombin menjadi protrombin → menghasilkan trombosit",
+      "Eritrosit pecah → melepaskan hemoglobin → mengubah fibrin menjadi fibrinogen",
+      "Leukosit pecah → melepaskan histamin → mengubah protrombin menjadi fibrin",
+      "Plasma membeku → mengubah trombokinase menjadi ion kalsium"
+    ],
+    "answer": 0,
+    "explanation": "Trombokinase bersama ion Ca²⁺ dan vitamin K mengaktifkan protrombin menjadi trombin, lalu trombin mengkatalisis perubahan fibrinogen larut menjadi jaring fibrin tak larut.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q072",
+    "indicatorId": "IND-15",
+    "elementId": "EL3",
+    "subElement": "Sistem Sirkulasi",
+    "indicatorLabel": "Komponen darah, mekanisme pembekuan darah, serta golongan darah ABO dan Rhesus",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Dalam uji golongan darah sistem ABO dan Rhesus di laboratorium klinik, setetes darah pasien ditetesi serum anti-A, anti-B, dan anti-D (Rhesus). Hasil pengamatan menunjukkan: tidak menggumpal pada anti-A, menggumpal pada anti-B, dan menggumpal pada anti-D.",
+    "question": "Golongan darah pasien beserta kandungan aglutinogen dan aglutininnya adalah...",
+    "options": [
+      "Golongan B⁺; memiliki aglutinogen B & Rh di eritrosit serta aglutinin anti-A di plasma",
+      "Golongan A⁺; memiliki aglutinogen A di eritrosit serta aglutinin anti-B di plasma",
+      "Golongan AB⁻; memiliki aglutinogen A dan B tanpa aglutinin",
+      "Golongan O⁺; tidak memiliki aglutinogen di eritrosit",
+      "Golongan B⁻; memiliki aglutinin anti-B dan anti-D"
+    ],
+    "answer": 0,
+    "explanation": "Penggumpalan oleh serum anti-B dan anti-D menandakan eritrosit pasien memiliki antigen B dan antigen Rhesus (B⁺), sedangkan plasmanya mengandung antibodi anti-A.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q073",
+    "indicatorId": "IND-15",
+    "elementId": "EL3",
+    "subElement": "Sistem Sirkulasi",
+    "indicatorLabel": "Komponen darah, mekanisme pembekuan darah, serta golongan darah ABO dan Rhesus",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Seorang ibu bergolongan darah Rhesus negatif (Rh⁻) mengandung janin kedua yang bergolongan darah Rhesus positif (Rh⁺), setelah pada kehamilan pertama ia juga melahirkan bayi Rh⁺ tanpa mendapatkan suntikan imunoglobulin anti-D (RhoGAM).",
+    "question": "Pilih SEMUA pernyataan yang TEPAT mengenai risiko eritroblastosis fetalis pada kehamilan kedua tersebut!",
+    "options": [
+      "Pada persalinan pertama, darah janin Rh⁺ masuk ke sirkulasi ibu dan merangsang tubuh ibu membentuk antibodi anti-Rh (IgG)",
+      "Pada kehamilan kedua, antibodi anti-Rh (IgG) ibu dapat menembus plasenta dan melisiskan eritrosit janin Rh⁺ (hemolisis)",
+      "Janin kedua berisiko mengalami anemia berat, penumpukan bilirubin (ikterus), hingga gagal jantung",
+      "Risiko ini juga terjadi apabila ibu bergolongan darah Rh⁺ mengandung janin Rh⁻",
+      "Pemberian suntikan antibodi anti-D (RhoGAM) segera setelah persalinan pertama mencegah sensitisasi sistem imun ibu"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Jika ibu bergolongan Rh⁺, ibu tidak akan membentuk antibodi anti-Rh sehingga eritroblastosis fetalis tidak terjadi.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q074",
+    "indicatorId": "IND-15",
+    "elementId": "EL3",
+    "subElement": "Sistem Sirkulasi",
+    "indicatorLabel": "Komponen darah, mekanisme pembekuan darah, serta golongan darah ABO dan Rhesus",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Perhatikan tiga komponen sel darah manusia: Eritrosit, Leukosit (neutrofil/limfosit), dan Trombosit.",
+    "question": "Tentukan apakah pernyataan mengenai karakteristik sel darah berikut Benar atau Salah!",
+    "options": [
+      "Eritrosit matang manusia berbentuk bikonkaf dan tidak berinti sehingga memaksimalkan ruang muat hemoglobin untuk transpor O₂",
+      "Leukosit memiliki kemampuan diapedesis (menembus dinding kapiler) untuk menuju jaringan yang terinfeksi patogen",
+      "Trombosit memiliki inti sel berukuran besar berlobus lima yang berfungsi menghasilkan antibodi"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Trombosit merupakan fragmen sitoplasma megakariosit yang tidak berinti dan berfungsi dalam hemostasis/pembekuan darah, bukan penghasil antibodi.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q075",
+    "indicatorId": "IND-15",
+    "elementId": "EL3",
+    "subElement": "Sistem Sirkulasi",
+    "indicatorLabel": "Komponen darah, mekanisme pembekuan darah, serta golongan darah ABO dan Rhesus",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Seorang pasien bergolongan darah A⁻ membutuhkan transfusi sel darah merah (packed red cells) darurat.",
+    "question": "Tentukan apakah darah donor berikut Aman atau Tidak Aman untuk ditransfusikan kepada pasien A⁻!",
+    "options": [
+      "Donor bergolongan darah A⁻",
+      "Donor bergolongan darah O⁻",
+      "Donor bergolongan darah AB⁺"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Pasien A⁻ memiliki antibodi anti-B dan dapat membentuk anti-Rh jika terpapar Rh⁺; donor AB⁺ memiliki antigen A, B, dan Rh sehingga akan digumpalkan berat.",
+    "categories": [
+      "Aman",
+      "Tidak Aman"
+    ]
+  },
+  {
+    "id": "Q076",
+    "indicatorId": "IND-16",
+    "elementId": "EL3",
+    "subElement": "Sistem Sirkulasi",
+    "indicatorLabel": "Struktur jantung, pembuluh darah, peredaran darah ganda, dan kelainan sistem sirkulasi",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Jantung manusia terbagi menjadi empat ruang yang bekerja secara terkoordinasi memompa darah dalam sistem peredaran darah tertutup dan ganda.",
+    "question": "Ruang jantung yang memiliki dinding otot miokardium paling tebal dan pembuluh darah yang keluar darinya menuju seluruh tubuh adalah...",
+    "options": [
+      "Bilik kiri (ventrikel sinister) menuju aorta",
+      "Bilik kanan (ventrikel dekster) menuju arteri pulmonalis",
+      "Serambi kiri (atrium sinister) menuju vena pulmonalis",
+      "Serambi kanan (atrium dekster) menuju vena kava superior",
+      "Bilik kiri menuju vena kava inferior"
+    ],
+    "answer": 0,
+    "explanation": "Bilik kiri harus memompa darah beroksigen dengan tekanan tinggi ke seluruh sirkulasi sistemik melalui aorta sehingga dinding ototnya paling tebal.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q077",
+    "indicatorId": "IND-16",
+    "elementId": "EL3",
+    "subElement": "Sistem Sirkulasi",
+    "indicatorLabel": "Struktur jantung, pembuluh darah, peredaran darah ganda, dan kelainan sistem sirkulasi",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Hasil pemeriksaan tekanan darah seorang pria dewasa menunjukkan angka 165/105 mmHg secara berulang disertai pemeriksaan angiografi yang memperlihatkan penyempitan lumen arteri koroner akibat timbunan plak kolesterol dan kalsium.",
+    "question": "Kelainan yang dialami pasien tersebut dan risiko langsungnya adalah...",
+    "options": [
+      "Hipertensi dan aterosklerosis koroner yang berisiko memicu infark miokard (serangan jantung)",
+      "Hipotensi dan anemia pernisiosa akibat kekurangan zat besi",
+      "Hemofilia akibat mutasi faktor pembekuan darah VIII",
+      "Leukemia akibat proliferasi leukosit abnormal",
+      "Varises akibat pelebaran katup vena tungkai"
+    ],
+    "answer": 0,
+    "explanation": "Tekanan darah ≥140/90 mmHg adalah hipertensi, sedangkan plak lemak/kolesterol di dinding arteri adalah aterosklerosis yang dapat menyumbat aliran O₂ ke otot jantung.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q078",
+    "indicatorId": "IND-16",
+    "elementId": "EL3",
+    "subElement": "Sistem Sirkulasi",
+    "indicatorLabel": "Struktur jantung, pembuluh darah, peredaran darah ganda, dan kelainan sistem sirkulasi",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Perhatikan perbandingan struktur dan fungsi antara pembuluh nadi (arteri), pembuluh balik (vena), dan pembuluh kapiler.",
+    "question": "Pilih SEMUA pernyataan yang BENAR mengenai ketiga jenis pembuluh darah tersebut!",
+    "options": [
+      "Arteri memiliki dinding elastis dan lapisan otot polos tebal untuk menahan tekanan tinggi sistole jantung",
+      "Vena memiliki katup-katup semilunar di sepanjang lumennya untuk mencegah aliran balik darah menuju bagian tubuh bawah",
+      "Pertukaran gas O₂, CO₂, nutrien, dan zat sisa hanya berlangsung di kapiler karena dindingnya tersusun atas selapis sel endotel",
+      "Semua arteri di dalam tubuh manusia membawa darah yang kaya oksigen tanpa pengecualian",
+      "Kecepatan aliran darah paling lambat terjadi di jaringan kapiler sehingga memberi waktu cukup untuk difusi zat"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Arteri pulmonalis dan arteri umbilikalis janin membawa darah yang kaya CO₂ (miskin O₂), sehingga pernyataan keempat salah.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q079",
+    "indicatorId": "IND-16",
+    "elementId": "EL3",
+    "subElement": "Sistem Sirkulasi",
+    "indicatorLabel": "Struktur jantung, pembuluh darah, peredaran darah ganda, dan kelainan sistem sirkulasi",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Urutan lintasan peredaran darah kecil (pulmonalis) dan peredaran darah besar (sistemik) pada manusia.",
+    "question": "Tentukan apakah pernyataan jalur sirkulasi darah berikut Benar atau Salah!",
+    "options": [
+      "Peredaran darah pulmonalis dimulai dari bilik kanan → arteri pulmonalis → kapiler paru-paru → vena pulmonalis → serambi kiri",
+      "Katup bikuspidalis (mitral) mencegah aliran balik darah dari bilik kiri kembali ke serambi kiri saat ventrikel berkontraksi",
+      "Vena pulmonalis membawa darah kaya karbon dioksida dari paru-paru menuju serambi kanan jantung"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Vena pulmonalis membawa darah kaya oksigen dari paru-paru menuju serambi kiri jantung.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q080",
+    "indicatorId": "IND-16",
+    "elementId": "EL3",
+    "subElement": "Sistem Sirkulasi",
+    "indicatorLabel": "Struktur jantung, pembuluh darah, peredaran darah ganda, dan kelainan sistem sirkulasi",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Pada pemeriksaan elektrokardiogram (EKG) dan pengukuran tekanan darah sistole-diastole.",
+    "question": "Tentukan apakah pernyataan fisiologi jantung berikut Benar atau Salah!",
+    "options": [
+      "Tekanan sistole (misal 120 mmHg) terjadi saat otot ventrikel jantung berkontraksi memompa darah keluar menuju arteri",
+      "Tekanan diastole (misal 80 mmHg) terjadi saat otot ventrikel jantung berelaksasi dan darah mengisi ruang ventrikel",
+      "Nodus sinoatrial (SA node) di dinding serambi kanan berfungsi sebagai alat pacu jantung alami (pacemaker)"
+    ],
+    "answer": [
+      0,
+      0,
+      0
+    ],
+    "explanation": "Ketiga pernyataan mengenai tekanan sistole, diastole, dan peran SA node sebagai pacemaker alami sangat tepat.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q081",
+    "indicatorId": "IND-17",
+    "elementId": "EL3",
+    "subElement": "Sistem Respirasi",
+    "indicatorLabel": "Mekanisme pernapasan, volume paru-paru, serta pertukaran dan transpor gas O₂ dan CO₂",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Pada mekanisme pernapasan perut (diafragma), perubahan bentuk otot diafragma mengatur volume rongga dada dan tekanan udara di dalam paru-paru.",
+    "question": "Peristiwa yang terjadi pada fase inspirasi pernapasan perut adalah...",
+    "options": [
+      "Otot diafragma berkontraksi sehingga posisinya mendatar, volume rongga dada membesar, dan tekanan paru-paru lebih kecil dari tekanan udara luar",
+      "Otot diafragma berelaksasi sehingga melengkung ke atas, volume dada mengecil, dan udara keluar",
+      "Otot antartulang rusuk dalam berkontraksi menekan tulang rusuk ke bawah",
+      "Tekanan intrapulmoner meningkat hingga 765 mmHg sementara tekanan atmosfer 760 mmHg",
+      "Alveolus mengempis total akibat hilangnya surfaktan"
+    ],
+    "answer": 0,
+    "explanation": "Kontraksi diafragma menarik kubah diafragma menjadi datar → volume toraks bertambah → tekanan paru turun (<760 mmHg) → udara mengalir masuk.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q082",
+    "indicatorId": "IND-17",
+    "elementId": "EL3",
+    "subElement": "Sistem Respirasi",
+    "indicatorLabel": "Mekanisme pernapasan, volume paru-paru, serta pertukaran dan transpor gas O₂ dan CO₂",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Hasil pemeriksaan spirometri seorang atlet renang menunjukkan data: Volume Tidal (VT) = 600 mL, Volume Cadangan Inspirasi (VCI) = 3.200 mL, Volume Cadangan Ekspirasi (VCE) = 1.300 mL, dan Volume Residu (VR) = 1.200 mL.",
+    "question": "Berapakah Kapasitas Vital (KV) dan Kapasitas Total Paru-Paru (KTP) atlet tersebut secara berturut-turut?",
+    "options": [
+      "5.100 mL dan 6.300 mL",
+      "3.800 mL dan 5.000 mL",
+      "4.500 mL dan 5.700 mL",
+      "5.100 mL dan 5.100 mL",
+      "6.300 mL dan 7.500 mL"
+    ],
+    "answer": 0,
+    "explanation": "Kapasitas Vital (KV) = VT + VCI + VCE = 600 + 3.200 + 1.300 = 5.100 mL. Kapasitas Total Paru-Paru (KTP) = KV + VR = 5.100 + 1.200 = 6.300 mL.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q083",
+    "indicatorId": "IND-17",
+    "elementId": "EL3",
+    "subElement": "Sistem Respirasi",
+    "indicatorLabel": "Mekanisme pernapasan, volume paru-paru, serta pertukaran dan transpor gas O₂ dan CO₂",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Di dalam jaringan tubuh yang aktif bermetabolisme, karbon dioksida (CO₂) berdifusi masuk ke kapiler darah dan selanjutnya ke dalam eritrosit sebelum diangkut menuju paru-paru.",
+    "question": "Pilih SEMUA pernyataan yang BENAR mengenai mekanisme pengangkutan gas CO₂ dan O₂ dalam darah!",
+    "options": [
+      "Di dalam eritrosit, enzim karbonat anhidrase mempercepat reaksi CO₂ + H₂O membentuk asam karbonat (H₂CO₃) yang terurai menjadi H⁺ dan HCO₃⁻",
+      "Sekitar 70% CO₂ diangkut dalam bentuk ion bikarbonat (HCO₃⁻) yang berdifusi keluar ke plasma darah",
+      "Peningkatan kadar CO₂ dan ion H⁺ menurunkan pH darah (efek Bohr) sehingga mempermudah hemoglobin melepaskan O₂ ke jaringan aktif",
+      "Sekitar 97% oksigen diangkut dalam bentuk terlarut bebas di plasma tanpa berikatan dengan hemoglobin",
+      "Di kapiler alveolus paru-paru, reaksi pembentukan bikarbonat berlangsung terbalik sehingga CO₂ dilepaskan untuk diekspirasikan"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Sebagian besar oksigen (97%) diangkut dalam bentuk oksihemoglobin (HbO₂) di dalam eritrosit, hanya 3% yang larut bebas di plasma.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q084",
+    "indicatorId": "IND-17",
+    "elementId": "EL3",
+    "subElement": "Sistem Respirasi",
+    "indicatorLabel": "Mekanisme pernapasan, volume paru-paru, serta pertukaran dan transpor gas O₂ dan CO₂",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Pertukaran gas oksigen dan karbon dioksida di alveolus berlangsung secara difusi sederhana mengikuti perbedaan tekanan parsial gas.",
+    "question": "Tentukan apakah pernyataan mengenai difusi gas pernapasan berikut Benar atau Salah!",
+    "options": [
+      "Tekanan parsial O₂ di dalam udara alveolus (±104 mmHg) lebih tinggi daripada darah vena di kapiler paru (±40 mmHg) sehingga O₂ berdifusi masuk ke darah",
+      "Dinding alveolus dan kapiler darah sangat tipis (selapis sel epitel pipih) dan selalu lembap sehingga mempercepat laju difusi",
+      "Pengangkutan gas O₂ dan CO₂ melintasi membran alveolus membutuhkan pompa transpor aktif berenergi ATP"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Pertukaran gas O₂ dan CO₂ melintasi membran alveolus-kapiler terjadi secara difusi pasif tanpa memerlukan ATP.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q085",
+    "indicatorId": "IND-17",
+    "elementId": "EL3",
+    "subElement": "Sistem Respirasi",
+    "indicatorLabel": "Mekanisme pernapasan, volume paru-paru, serta pertukaran dan transpor gas O₂ dan CO₂",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Perhatikan peran otot-otot pernapasan pada fase inspirasi dan ekspirasi normal.",
+    "question": "Tentukan apakah mekanisme berikut terjadi pada Inspirasi atau Ekspirasi!",
+    "options": [
+      "Kontraksi otot interkostalis eksternus (antartulang rusuk luar) yang mengangkat tulang rusuk ke atas dan ke depan",
+      "Relaksasi diafragma dan otot antartulang rusuk luar yang mengecilkan volume rongga dada",
+      "Peningkatan tekanan udara di dalam alveolus melebihi tekanan atmosfer sehingga udara keluar dari paru"
+    ],
+    "answer": [
+      0,
+      1,
+      1
+    ],
+    "explanation": "Kontraksi interkostalis eksternus memicu inspirasi, sedangkan relaksasi otot toraks dan kenaikan tekanan alveolus memicu ekspirasi.",
+    "categories": [
+      "Inspirasi",
+      "Ekspirasi"
+    ]
+  },
+  {
+    "id": "Q086",
+    "indicatorId": "IND-18",
+    "elementId": "EL3",
+    "subElement": "Sistem Respirasi",
+    "indicatorLabel": "Gangguan sistem respirasi (hipoksia, asidosis, asma, emfisema, keracunan CO)",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Menghirup asap kendaraan bermotor atau asap pembakaran di ruang tertutup sangat berbahaya karena mengandung gas karbon monoksida (CO) yang tidak berwarna dan tidak berbau.",
+    "question": "Mekanisme toksisitas utama gas karbon monoksida (CO) di dalam sistem pernapasan dan sirkulasi manusia adalah...",
+    "options": [
+      "Afinitas ikatan CO terhadap hemoglobin sekitar 200–250 kali lebih kuat daripada O₂ membentuk karboksihemoglobin sehingga sel mengalami hipoksia",
+      "Gas CO melarutkan tulang rawan cincin trakea dalam hitungan detik",
+      "Gas CO membekukan plasma darah menjadi gel padat di dalam vena kava",
+      "Gas CO meningkatkan kapasitas pengikatan O₂ oleh hemoglobin hingga 100%",
+      "Gas CO merangsang pembelahan sel epitel alveolus menjadi sel otot lurik"
+    ],
+    "answer": 0,
+    "explanation": "CO berikatan sangat kuat dengan gugus heme hemoglobin membentuk karboksihemoglobin (HbCO), menghalangi pengikatan dan pelepasan O₂ sehingga jaringan kekurangan oksigen (hipoksia).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q087",
+    "indicatorId": "IND-18",
+    "elementId": "EL3",
+    "subElement": "Sistem Respirasi",
+    "indicatorLabel": "Gangguan sistem respirasi (hipoksia, asidosis, asma, emfisema, keracunan CO)",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Seorang perokok berat menahun mengalami sesak napas kronis. Hasil radiologi dan histopatologi paru menunjukkan dinding-dinding alveolus banyak yang rusak dan melebur menjadi kantong udara besar sehingga luas permukaan difusi gas menyusut drastis.",
+    "question": "Gangguan sistem respirasi yang dialami pasien tersebut adalah...",
+    "options": [
+      "Emfisema",
+      "Laringitis akut",
+      "Sinusitis maksilaris",
+      "Pleuritis kering",
+      "Tonsilitis"
+    ],
+    "answer": 0,
+    "explanation": "Emfisema ditandai kerusakan permanen dinding alveolus dan hilangnya elastisitas jaringan paru sehingga luas area pertukaran gas berkurang drastis.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q088",
+    "indicatorId": "IND-18",
+    "elementId": "EL3",
+    "subElement": "Sistem Respirasi",
+    "indicatorLabel": "Gangguan sistem respirasi (hipoksia, asidosis, asma, emfisema, keracunan CO)",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Seorang pasien dengan serangan asma bronkial berat mengalami penyempitan saluran bronkiolus (bronkokonstriksi) dan penumpukan mukus kental sehingga ventilasi paru terganggu.",
+    "question": "Pilih SEMUA dampak fisiologis yang TEPAT akibat hambatan pembuangan CO₂ pada pasien tersebut!",
+    "options": [
+      "Kadar CO₂ dalam darah meningkat (hiperkapnia) sehingga reaksi CO₂ + H₂O → H₂CO₃ → H⁺ + HCO₃⁻ bergeser ke kanan",
+      "Peningkatan konsentrasi ion H⁺ menurunkan pH darah di bawah 7,35 menyebabkan kondisi asidosis respiratorik",
+      "Kemoreseptor di medula oblongata terangsang untuk meningkatkan usaha dan frekuensi pernapasan",
+      "pH darah meningkat menjadi sangat basa (>7,8) akibat penumpukan CO₂",
+      "Pemberian obat bronkodilator bertujuan merelaksasikan otot polos bronkiolus agar saluran napas melebar kembali"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Penumpukan CO₂ meningkatkan kadar ion H⁺ (asam karbonat), sehingga pH darah TURUN (asidosis respiratorik), bukan naik menjadi basa.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q089",
+    "indicatorId": "IND-18",
+    "elementId": "EL3",
+    "subElement": "Sistem Respirasi",
+    "indicatorLabel": "Gangguan sistem respirasi (hipoksia, asidosis, asma, emfisema, keracunan CO)",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Asap rokok mengandung ribuan senyawa toksik antara lain nikotin, tar, dan karbon monoksida.",
+    "question": "Tentukan apakah dampak komponen asap rokok berikut Benar atau Salah!",
+    "options": [
+      "Tar bersifat karsinogenik dan mengendap di saluran napas sehingga merusak silia trakea serta memicu kanker paru",
+      "Nikotin memicu pelepasan adrenalin yang menyempitkan pembuluh darah dan meningkatkan tekanan darah",
+      "Karbon monoksida membantu meningkatkan pasokan oksigen ke otot jantung perokok"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Karbon monoksida justru menurunkan pasokan oksigen ke jaringan (termasuk otot jantung) karena mengikat hemoglobin membentuk HbCO.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q090",
+    "indicatorId": "IND-18",
+    "elementId": "EL3",
+    "subElement": "Sistem Respirasi",
+    "indicatorLabel": "Gangguan sistem respirasi (hipoksia, asidosis, asma, emfisema, keracunan CO)",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Perhatikan tiga kelainan pernapasan: Asma, Pneumonia, dan Tuberkulosis (TBC).",
+    "question": "Tentukan apakah pernyataan mengenai penyebab kelainan tersebut Benar atau Salah!",
+    "options": [
+      "Asma merupakan reaksi hipersensitivitas saluran napas terhadap alergen (debu, dingin, serbuk sari) yang menyebabkan penyempitan bronkiolus",
+      "Pneumonia adalah peradangan parenkim paru di mana alveolus terisi cairan/eksudat radang akibat infeksi bakteri Streptococcus pneumoniae atau virus",
+      "Tuberkulosis disebabkan oleh infeksi jamur Aspergillus pada rongga hidung"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Tuberkulosis (TBC) disebabkan oleh bakteri Mycobacterium tuberculosis, bukan jamur Aspergillus.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q091",
+    "indicatorId": "IND-19",
+    "elementId": "EL3",
+    "subElement": "Sistem Ekskresi",
+    "indicatorLabel": "Struktur nefron ginjal, tahapan pembentukan urin, serta regulasi hormon ADH dan aldosteron",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Nefron merupakan unit struktural dan fungsional terkecil penyusun ginjal manusia yang memproses darah menjadi urin melalui tiga tahap berurutan.",
+    "question": "Tahap pembentukan urin yang terjadi di glomerulus dan menghasilkan filtrat (urin primer) yang bebas dari protein berukuran besar adalah...",
+    "options": [
+      "Filtrasi",
+      "Reabsorpsi",
+      "Augmentasi",
+      "Sekresi tubuler",
+      "Mikturisi"
+    ],
+    "answer": 0,
+    "explanation": "Filtrasi glomerulus menyaring plasma darah berdasarkan ukuran pori membran filtrasi; sel darah dan protein besar (albumin) tertahan di kapiler.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q092",
+    "indicatorId": "IND-19",
+    "elementId": "EL3",
+    "subElement": "Sistem Ekskresi",
+    "indicatorLabel": "Struktur nefron ginjal, tahapan pembentukan urin, serta regulasi hormon ADH dan aldosteron",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Setelah berolahraga berat di siang terik dan berkeringat banyak tanpa minum air, hipotalamus mendeteksi peningkatan osmolaritas plasma darah.",
+    "question": "Respons hormonal ginjal untuk mempertahankan keseimbangan cairan tubuh pada kondisi tersebut adalah...",
+    "options": [
+      "Hipofisis posterior meningkatkan sekresi ADH sehingga permeabilitas tubulus kolektivus terhadap air meningkat dan volume urin sedikit pekat",
+      "Hipofisis anterior menurunkan sekresi insulin sehingga glukosa dibuang lewat urin",
+      "Kelenjar adrenal menghentikan aldosteron sehingga seluruh ion Na⁺ dibuang",
+      "Glomerulus meningkatkan laju filtrasi hingga 3 kali lipat",
+      "Tubulus proksimal memompa air keluar menuju kandung kemih"
+    ],
+    "answer": 0,
+    "explanation": "ADH (Antidiuretic Hormone / vasopresin) membuka saluran air (akuaporin) di tubulus distal dan kolektivus sehingga air diserap kembali ke darah dan urin menjadi pekat.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q093",
+    "indicatorId": "IND-19",
+    "elementId": "EL3",
+    "subElement": "Sistem Ekskresi",
+    "indicatorLabel": "Struktur nefron ginjal, tahapan pembentukan urin, serta regulasi hormon ADH dan aldosteron",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Perhatikan proses transpor zat di sepanjang tubulus nefron ginjal mulai dari kapsula Bowman hingga tubulus kolektivus.",
+    "question": "Pilih SEMUA pernyataan yang TEPAT mengenai tahapan pembentukan urin di nefron!",
+    "options": [
+      "Pada kondisi normal, 100% glukosa dan asam amino dalam urin primer diserap kembali melalui transpor aktif di tubulus kontortus proksimal (TKP)",
+      "Lengkung Henle desendens permeabel terhadap air sedangkan lengkung Henle asendens aktif memompa keluar ion Na⁺ dan Cl⁻",
+      "Augmentasi di tubulus kontortus distal (TKD) mensekresikan kelebihan ion H⁺, K⁺, amonia, dan kreatinin ke dalam lumen tubulus",
+      "Hormon aldosteron dari korteks adrenal merangsang penyerapan kembali ion Na⁺ yang diikuti reabsorpsi air",
+      "Urin primer di kapsula Bowman memiliki komposisi yang sudah identik 100% dengan urin sesungguhnya"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Urin primer masih mengandung glukosa, asam amino, dan banyak air/ion berguna sehingga sangat berbeda dari urin sesungguhnya.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q094",
+    "indicatorId": "IND-19",
+    "elementId": "EL3",
+    "subElement": "Sistem Ekskresi",
+    "indicatorLabel": "Struktur nefron ginjal, tahapan pembentukan urin, serta regulasi hormon ADH dan aldosteron",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Perhatikan pasangan bagian nefron dan proses utama yang berlangsung di dalamnya.",
+    "question": "Tentukan apakah pasangan bagian nefron dan prosesnya berikut Sesuai atau Tidak Sesuai!",
+    "options": [
+      "Glomerulus dan kapsula Bowman — Filtrasi darah membentuk urin primer",
+      "Tubulus kontortus proksimal — Reabsorpsi glukosa, asam amino, dan sebagian besar air",
+      "Tubulus kontortus distal — Penyaringan sel darah merah dan protein plasma"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Penyaringan sel darah dan protein berlangsung di glomerulus (filtrasi), sedangkan tubulus distal berperan dalam augmentasi dan regulasi ion/air.",
+    "categories": [
+      "Sesuai",
+      "Tidak Sesuai"
+    ]
+  },
+  {
+    "id": "Q095",
+    "indicatorId": "IND-19",
+    "elementId": "EL3",
+    "subElement": "Sistem Ekskresi",
+    "indicatorLabel": "Struktur nefron ginjal, tahapan pembentukan urin, serta regulasi hormon ADH dan aldosteron",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Konsumsi minuman berkafein atau alkohol menghambat sekresi hormon ADH dari kelenjar hipofisis posterior.",
+    "question": "Tentukan apakah akibat penghambatan hormon ADH tersebut Benar atau Salah!",
+    "options": [
+      "Permeabilitas dinding tubulus kolektivus terhadap air menurun sehingga penyerapan kembali air berkurang",
+      "Volume urin yang dihasilkan menjadi lebih banyak dan lebih encer (diuresis)",
+      "Kadar gula dalam urin meningkat tajam akibat rusaknya glomerulus"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Penghambatan ADH hanya mengurangi reabsorpsi air di tubulus kolektivus (poliuria encer), bukan menyebabkan keluarnya glukosa (glukosuria).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q096",
+    "indicatorId": "IND-20",
+    "elementId": "EL3",
+    "subElement": "Sistem Ekskresi",
+    "indicatorLabel": "Peran organ ekskresi (hati, paru-paru, kulit) dan analisis diagnostik kelainan urin",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Selain ginjal, tubuh manusia memiliki tiga organ ekskresi lain yaitu hati, paru-paru, dan kulit yang mengeluarkan zat sisa metabolisme berbeda.",
+    "question": "Zat sisa metabolisme yang diekskresikan oleh organ hati ke dalam cairan empedu berasal dari perombakan hemoglobin eritrosit tua adalah...",
+    "options": [
+      "Bilirubin dan biliverdin",
+      "Asam laktat dan glikogen",
+      "Karbon dioksida dan uap air",
+      "Kreatinin dan asam urat",
+      "Sebum dan keratin"
+    ],
+    "answer": 0,
+    "explanation": "Hati merombak hemoglobin eritrosit tua menjadi zat warna empedu (bilirubin dan biliverdin) yang kemudian memberi warna pada feses dan urin (urobilin).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q097",
+    "indicatorId": "IND-20",
+    "elementId": "EL3",
+    "subElement": "Sistem Ekskresi",
+    "indicatorLabel": "Peran organ ekskresi (hati, paru-paru, kulit) dan analisis diagnostik kelainan urin",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Hasil uji laboratorium sampel urin seorang pasien menunjukkan terbentuknya cincin ungu saat diuji dengan reagen Biuret, namun tetap berwarna biru jernih saat diuji dengan reagen Benedict.",
+    "question": "Diagnosis kelainan sistem ekskresi beserta bagian ginjal yang mengalami kerusakan adalah...",
+    "options": [
+      "Albuminuria akibat kerusakan membran filtrasi glomerulus sehingga protein lolos ke urin",
+      "Diabetes melitus akibat kekurangan hormon insulin",
+      "Diabetes insipidus akibat kekurangan hormon ADH",
+      "Batu ginjal akibat endapan kalsium oksalat di uretra",
+      "Nefritis akibat kegagalan augmentasi kreatinin di kandung kemih"
+    ],
+    "answer": 0,
+    "explanation": "Reagen Biuret positif (ungu) membuktikan adanya protein (albumin) dalam urin (albuminuria), yang menandakan kebocoran/kerusakan pada glomerulus.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q098",
+    "indicatorId": "IND-20",
+    "elementId": "EL3",
+    "subElement": "Sistem Ekskresi",
+    "indicatorLabel": "Peran organ ekskresi (hati, paru-paru, kulit) dan analisis diagnostik kelainan urin",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Hati memegang peranan krusial dalam detoksifikasi senyawa nitrogen beracun hasil deaminasi asam amino sebelum diekskresikan oleh ginjal.",
+    "question": "Pilih SEMUA pernyataan yang TEPAT mengenai peran ekskresi hati dan kulit!",
+    "options": [
+      "Di dalam sel hati, amonia (NH₃) yang sangat toksik diubah melalui siklus ornitin menjadi urea yang jauh lebih aman untuk diangkut darah ke ginjal",
+      "Kelenjar keringat (glandula sudorifera) di lapisan dermis kulit mengekskresikan air, garam NaCl, dan sedikit urea sekaligus membantu termoregulasi",
+      "Penguapan keringat di permukaan kulit menyerap panas tubuh sehingga suhu tubuh tetap stabil saat cuaca panas",
+      "Hati mengekskresikan gas CO₂ secara langsung melalui saluran trakea ke atmosfer",
+      "Kerusakan hati berat dapat menyebabkan penumpukan bilirubin dalam darah sehingga kulit dan sklera mata menguning (jaundice/ikterus)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Gas CO₂ diekskresikan melalui paru-paru, bukan melalui hati.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q099",
+    "indicatorId": "IND-20",
+    "elementId": "EL3",
+    "subElement": "Sistem Ekskresi",
+    "indicatorLabel": "Peran organ ekskresi (hati, paru-paru, kulit) dan analisis diagnostik kelainan urin",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Dalam praktikum uji kandungan urin, siswa menggunakan tiga reagen: Benedict (uji glukosa), Biuret (uji protein), dan AgNO₃ (uji ion klorida Cl⁻).",
+    "question": "Tentukan apakah kesimpulan hasil uji urin berikut Benar atau Salah!",
+    "options": [
+      "Urin orang sehat akan menghasilkan endapan putih AgCl saat ditetesi larutan AgNO₃ karena mengandung garam klorida",
+      "Urin orang sehat harus menunjukkan hasil negatif (biru jernih) pada uji Benedict maupun uji Biuret",
+      "Munculnya endapan merah bata pada uji Benedict menandakan ginjal bekerja sangat sehat dalam menyaring protein"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Endapan merah bata pada uji Benedict menunjukkan adanya glukosa dalam urin (glukosuria/indikasi diabetes melitus), bukan tanda ginjal sehat.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q100",
+    "indicatorId": "IND-20",
+    "elementId": "EL3",
+    "subElement": "Sistem Ekskresi",
+    "indicatorLabel": "Peran organ ekskresi (hati, paru-paru, kulit) dan analisis diagnostik kelainan urin",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Perhatikan perbandingan fungsi organ ekskresi: Ginjal, Hati, Paru-paru, dan Kulit.",
+    "question": "Tentukan apakah pasangan organ ekskresi dan zat sisa yang dikeluarkannya berikut Benar atau Salah!",
+    "options": [
+      "Paru-paru — mengeluarkan karbon dioksida (CO₂) dan uap air (H₂O) hasil respirasi seluler",
+      "Hati — menghasilkan urea melalui siklus ornitin dan merombak hemoglobin menjadi pigmen empedu",
+      "Kulit — mengekskresikan glukosa dan asam amino berlebih melalui kelenjar minyak (sebasea)"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Kulit mengekskresikan air, garam mineral, dan sedikit urea melalui kelenjar keringat (sudorifera), bukan glukosa melalui kelenjar minyak.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q101",
+    "indicatorId": "IND-21",
+    "elementId": "EL3",
+    "subElement": "Sistem Koordinasi",
+    "indicatorLabel": "Struktur neuron, mekanisme potensial aksi, sinapsis, serta gerak sadar dan refleks",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Ketika jari tangan tanpa sengaja menyentuh panci panas, tangan segera ditarik menjauh dalam waktu sepersekian detik sebelum otak sempat menyadari rasa nyeri sepenuhnya.",
+    "question": "Urutan lintasan impuls pada gerak refleks tersebut yang paling tepat adalah...",
+    "options": [
+      "Reseptor kulit → neuron sensorik → interneuron sumsum tulang belakang → neuron motorik → otot efektor",
+      "Reseptor kulit → neuron motorik → otak besar → neuron sensorik → otot efektor",
+      "Otot efektor → neuron sensorik → sumsum tulang belakang → neuron motorik → reseptor",
+      "Reseptor kulit → neuron sensorik → serebelum → neuron motorik → kelenjar",
+      "Interneuron → reseptor kulit → neuron sensorik → neuron motorik → otak"
+    ],
+    "answer": 0,
+    "explanation": "Gerak refleks somatik diproses cepat di sumsum tulang belakang (medula spinalis) dengan jalur: reseptor → neuron sensorik → interneuron medula spinalis → neuron motorik → efektor.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q102",
+    "indicatorId": "IND-21",
+    "elementId": "EL3",
+    "subElement": "Sistem Koordinasi",
+    "indicatorLabel": "Struktur neuron, mekanisme potensial aksi, sinapsis, serta gerak sadar dan refleks",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Perhatikan mekanisme penghantaran impuls listrik sepanjang membran akson neuron bermielin serta transmisi kimiawi di celah sinapsis.",
+    "question": "Pilih SEMUA pernyataan yang BENAR mengenai penghantaran impuls saraf tersebut!",
+    "options": [
+      "Pada tahap depolarisasi potensial aksi, saluran Na⁺ berpintu voltase terbuka sehingga ion Na⁺ masuk deras ke dalam akson",
+      "Pada tahap repolarisasi, saluran K⁺ terbuka sehingga ion K⁺ berdifusi keluar akson memulihkan muatan negatif di dalam membran",
+      "Pada akson bermielin, potensial aksi hanya terjadi di Nodus Ranvier (konduksi saltatori) sehingga menghantarkan impuls jauh lebih cepat",
+      "Di ujung akson prasinapsis, masuknya ion Ca²⁺ memicu eksositosis vesikel neurotransmiter (seperti asetilkolin) ke celah sinapsis",
+      "Impuls listrik melompat langsung melewati celah sinapsis tanpa memerlukan senyawa kimia neurotransmiter"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Pada sinapsis kimiawi (yang paling umum pada manusia), sinyal listrik diubah menjadi sinyal kimiawi berupa neurotransmiter untuk menyeberangi celah sinapsis.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q103",
+    "indicatorId": "IND-21",
+    "elementId": "EL3",
+    "subElement": "Sistem Koordinasi",
+    "indicatorLabel": "Struktur neuron, mekanisme potensial aksi, sinapsis, serta gerak sadar dan refleks",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Sistem saraf otonom mengatur kerja organ-organ viseral secara tak sadar melalui dua divisi yang bekerja berlawanan (antagonis), yaitu saraf simpatik dan saraf parasimpatik.",
+    "question": "Manakah respons tubuh yang dipicu oleh aktivasi SISTEM SARAF SIMPATIK saat seseorang menghadapi situasi bahaya mendadak?",
+    "options": [
+      "Denyut jantung dan tekanan darah meningkat untuk menyuplai darah ke otot rangka",
+      "Bronkiolus saluran pernapasan melebar (dilatasi) untuk meningkatkan pemasukan oksigen",
+      "Pupil mata melebar (midriasis) untuk memperluas lapang pandang cahaya",
+      "Gerak peristaltik lambung dan sekresi getah pencernaan meningkat tajam",
+      "Kelenjar adrenal dirangsang melepaskan hormon adrenalin (epinefrin)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Saat darurat (simpatik), aktivitas saluran pencernaan justru DIHAMBAT (diturunkan), bukan ditingkatkan; pencernaan ditingkatkan oleh saraf parasimpatik.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q104",
+    "indicatorId": "IND-21",
+    "elementId": "EL3",
+    "subElement": "Sistem Koordinasi",
+    "indicatorLabel": "Struktur neuron, mekanisme potensial aksi, sinapsis, serta gerak sadar dan refleks",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Perhatikan bagian-bagian struktur sel saraf (neuron): Dendrit, Badan sel, Akson, dan Selubung mielin.",
+    "question": "Tentukan apakah fungsi bagian neuron berikut Benar atau Salah!",
+    "options": [
+      "Dendrit berfungsi menerima rangsang dari reseptor atau neuron lain dan meneruskannya menuju badan sel",
+      "Akson berfungsi menghantarkan impuls menjauhi badan sel menuju ujung sinapsis",
+      "Selubung mielin yang dibentuk oleh sel Schwann di sistem saraf tepi berfungsi mempercepat jalannya impuls dan sebagai isolator listrik"
+    ],
+    "answer": [
+      0,
+      0,
+      0
+    ],
+    "explanation": "Ketiga pernyataan mengenai dendrit, akson, dan selubung mielin tepat.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q105",
+    "indicatorId": "IND-21",
+    "elementId": "EL3",
+    "subElement": "Sistem Koordinasi",
+    "indicatorLabel": "Struktur neuron, mekanisme potensial aksi, sinapsis, serta gerak sadar dan refleks",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Pestisida golongan organofosfat bekerja menghambat enzim asetilkolinesterase yang bertugas menguraikan neurotransmiter asetilkolin di celah sinapsis neuromuskular.",
+    "question": "Tentukan apakah dampak paparan organofosfat berikut Benar atau Salah!",
+    "options": [
+      "Asetilkolin menumpuk terus-menerus di celah sinapsis dan merangsang reseptor otot secara berlebihan",
+      "Otot rangka dan otot pernapasan mengalami kejang kontraksi terus-menerus (spasme) yang berbahaya",
+      "Penghambatan asetilkolinesterase menghentikan seluruh pelepasan asetilkolin dari neuron prasinapsis"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Enzim asetilkolinesterase bertugas memecah asetilkolin setelah berikatan dengan reseptor pascasinapsis, bukan menghentikan pelepasan dari prasinapsis.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q106",
+    "indicatorId": "IND-22",
+    "elementId": "EL3",
+    "subElement": "Sistem Koordinasi",
+    "indicatorLabel": "Sistem endokrin (hormon) dan integrasi neuroendokrin dalam homeostasis tubuh",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Kelenjar hipofisis (pituitari) terletak di dasar otak di bawah kendali hipotalamus dan menyekresikan berbagai hormon tropik yang mengatur aktivitas kelenjar endokrin lainnya.",
+    "question": "Hormon dari hipofisis anterior yang merangsang kelenjar tiroid untuk menyekresikan hormon tiroksin (T₄) adalah...",
+    "options": [
+      "TSH (Thyroid Stimulating Hormone)",
+      "ACTH (Adrenocorticotropic Hormone)",
+      "ADH (Antidiuretic Hormone)",
+      "Oksitosin",
+      "Kalsitonin"
+    ],
+    "answer": 0,
+    "explanation": "TSH (tirotropin) disekresikan hipofisis anterior untuk merangsang folikel kelenjar tiroid memproduksi tiroksin.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q107",
+    "indicatorId": "IND-22",
+    "elementId": "EL3",
+    "subElement": "Sistem Koordinasi",
+    "indicatorLabel": "Sistem endokrin (hormon) dan integrasi neuroendokrin dalam homeostasis tubuh",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Pada daerah pegunungan tinggi yang tanah dan airnya sangat miskin unsur yodium, banyak penduduk mengalami pembengkakan kelenjar tiroid di bagian leher (penyakit gondok endemik).",
+    "question": "Pilih SEMUA pernyataan yang TEPAT menjelaskan mekanisme neuroendokrin di balik pembengkakan kelenjar tiroid tersebut!",
+    "options": [
+      "Yodium merupakan bahan baku mutlak untuk menyintesis hormon tiroksin (T₃ dan T₄) di kelenjar tiroid",
+      "Kekurangan yodium menyebabkan kadar tiroksin darah rendah sehingga tidak ada umpan balik negatif ke hipotalamus dan hipofisis anterior",
+      "Hipofisis anterior terus-menerus menyekresikan TSH dalam kadar tinggi untuk memacu kelenjar tiroid",
+      "Stimulasi TSH yang berlebihan secara kronis menyebabkan sel-sel folikel tiroid membesar (hipertrofi) membentuk gondok",
+      "Penyakit gondok akibat kurang yodium disebabkan oleh kelebihan hormon insulin dan glukagon"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Gondok endemik terjadi akibat defisiensi yodium → T₃/T₄ rendah → tidak ada umpan balik negatif → TSH tinggi memacu pembesaran tiroid.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q108",
+    "indicatorId": "IND-22",
+    "elementId": "EL3",
+    "subElement": "Sistem Koordinasi",
+    "indicatorLabel": "Sistem endokrin (hormon) dan integrasi neuroendokrin dalam homeostasis tubuh",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Setelah makan makanan manis, kadar glukosa darah meningkat dari 85 mg/dL menjadi 145 mg/dL, lalu kembali normal ke 90 mg/dL dalam waktu dua jam.",
+    "question": "Manakah mekanisme homeostasis hormonal yang bekerja mengembalikan kadar glukosa darah tersebut?",
+    "options": [
+      "Sel beta pulau Langerhans pankreas mendeteksi kenaikan glukosa darah dan menyekresikan hormon insulin",
+      "Insulin merangsang sel-sel hati dan otot rangka mengambil glukosa dari darah dan menyimpannya sebagai glikogen (glikogenesis)",
+      "Sel alfa pankreas menyekresikan hormon glukagon untuk memecah glikogen menjadi glukosa ke darah",
+      "Mekanisme ini merupakan contoh umpan balik negatif karena respons menurunkan kembali rangsang awal",
+      "Apabila kadar glukosa turun di bawah 70 mg/dL saat berpuasa, giliran hormon glukagon yang dilepaskan"
+    ],
+    "answer": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explanation": "Glukagon bekerja saat gula darah RENDAH (memecah glikogen menjadi glukosa), bukan saat gula darah tinggi.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q109",
+    "indicatorId": "IND-22",
+    "elementId": "EL3",
+    "subElement": "Sistem Koordinasi",
+    "indicatorLabel": "Sistem endokrin (hormon) dan integrasi neuroendokrin dalam homeostasis tubuh",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Perhatikan kelenjar endokrin beserta hormon yang dihasilkannya: Kelenjar Adrenal (medula & korteks), Kelenjar Paratiroid, dan Kelenjar Pineal.",
+    "question": "Tentukan apakah pasangan kelenjar endokrin dan fungsi hormonnya berikut Benar atau Salah!",
+    "options": [
+      "Medula adrenal menghasilkan hormon adrenalin (epinefrin) yang mempercepat denyut jantung dan mengubah glikogen menjadi glukosa saat stres",
+      "Kelenjar paratiroid menghasilkan parathormon (PTH) yang meningkatkan kadar ion Ca²⁺ dalam darah",
+      "Kelenjar pineal menghasilkan hormon melatonin yang mengatur irama sirkadian (siklus tidur-bangun) tubuh"
+    ],
+    "answer": [
+      0,
+      0,
+      0
+    ],
+    "explanation": "Ketiga pernyataan mengenai medula adrenal, paratiroid, dan kelenjar pineal sangat tepat.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q110",
+    "indicatorId": "IND-22",
+    "elementId": "EL3",
+    "subElement": "Sistem Koordinasi",
+    "indicatorLabel": "Sistem endokrin (hormon) dan integrasi neuroendokrin dalam homeostasis tubuh",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Integrasi sistem saraf dan sistem endokrin tampak jelas pada proses menyusui (refleks ejeksi ASI).",
+    "question": "Tentukan apakah pernyataan mengenai mekanisme hormon menyusui berikut Benar atau Salah!",
+    "options": [
+      "Isapan bayi pada puting merangsang saraf sensorik menuju hipotalamus yang memicu hipofisis posterior melepas hormon oksitosin",
+      "Hormon oksitosin merangsang kontraksi sel-sel mioepitel di sekitar alveoli kelenjar susu sehingga ASI mengalir keluar",
+      "Hormon prolaktin dari hipofisis anterior berfungsi merangsang produksi (sintesis) ASI oleh sel sekretori kelenjar mamae"
+    ],
+    "answer": [
+      0,
+      0,
+      0
+    ],
+    "explanation": "Prolaktin memicu produksi ASI, sedangkan oksitosin memicu pengeluaran (ejeksi) ASI melalui umpan balik positif selama bayi menyusu.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q111",
+    "indicatorId": "IND-23",
+    "elementId": "EL3",
+    "subElement": "Sistem Imun",
+    "indicatorLabel": "Pertahanan tubuh nonspesifik (barier, fagosit, inflamasi) dan spesifik (limfosit B & T)",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Air mata, air ludah, dan sekresi mukosa hidung mengandung suatu enzim antimikroba bawaan yang mampu menghancurkan dinding peptidoglikan bakteri yang masuk.",
+    "question": "Enzim pertahanan tubuh nonspesifik eksternal yang dimaksud adalah...",
+    "options": [
+      "Lisozim",
+      "Amilase",
+      "Pepsin",
+      "Renin",
+      "Lipase"
+    ],
+    "answer": 0,
+    "explanation": "Lisozim adalah enzim antimikroba dalam air mata, saliva, dan mukus yang menghidrolisis ikatan glikosidik pada peptidoglikan dinding sel bakteri.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q112",
+    "indicatorId": "IND-23",
+    "elementId": "EL3",
+    "subElement": "Sistem Imun",
+    "indicatorLabel": "Pertahanan tubuh nonspesifik (barier, fagosit, inflamasi) dan spesifik (limfosit B & T)",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Ketika kulit tertusuk duri yang terkontaminasi bakteri, dalam beberapa menit area di sekitar tusukan tampak memerah, membengkak, terasa hangat, dan nyeri.",
+    "question": "Pilih SEMUA peristiwa seluler yang TEPAT menjelaskan terjadinya respons inflamasi lokal tersebut!",
+    "options": [
+      "Sel mast pada jaringan ikat yang rusak melepaskan histamin dan prostaglandin",
+      "Histamin menyebabkan vasodilatasi (pelebaran) arteriol lokal sehingga aliran darah meningkat dan kulit tampak memerah serta hangat",
+      "Peningkatan permeabilitas dinding kapiler menyebabkan cairan plasma dan protein bocor ke ruang antarsel memicu pembengkakan (edema)",
+      "Sinyal kemotaksis menarik sel fagosit (neutrofil dan makrofag) bermigrasi keluar kapiler untuk memfagosit bakteri",
+      "Antibodi IgG spesifik langsung dihasilkan dalam waktu 2 menit oleh sel mast tanpa melibatkan limfosit B"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Antibodi hanya dihasilkan oleh sel plasma (diferensiasi Limfosit B) dalam beberapa hari, bukan dalam 2 menit oleh sel mast.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q113",
+    "indicatorId": "IND-23",
+    "elementId": "EL3",
+    "subElement": "Sistem Imun",
+    "indicatorLabel": "Pertahanan tubuh nonspesifik (barier, fagosit, inflamasi) dan spesifik (limfosit B & T)",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Sistem pertahanan tubuh spesifik (adaptif) dibagi menjadi imunitas humoral dan imunitas seluler yang bekerja sama melumpuhkan patogen.",
+    "question": "Pilih SEMUA pernyataan yang BENAR mengenai cara kerja antibodi dalam imunitas humoral!",
+    "options": [
+      "Netralisasi: antibodi mengikat bagian toksin atau permukaan virus sehingga tidak dapat menempel pada sel inang",
+      "Aglutinasi: antibodi menggumpalkan bakteri atau antigen berpartikel sehingga lebih mudah ditelan oleh fagosit",
+      "Opsonisasi: antibodi melapisi permukaan patogen sebagai penanda yang meningkatkan efisiensi fagositosis makrofag",
+      "Aktivasi sistem komplemen yang melubangi membran sel bakteri hingga lisis",
+      "Antibodi secara langsung memfagosit bakteri dengan membentuk kaki semu (pseudopodia)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Antibodi adalah molekul protein imunoglobulin (bukan sel), sehingga tidak memiliki pseudopodia untuk memfagosit; fagositosis dilakukan oleh makrofag/neutrofil.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q114",
+    "indicatorId": "IND-23",
+    "elementId": "EL3",
+    "subElement": "Sistem Imun",
+    "indicatorLabel": "Pertahanan tubuh nonspesifik (barier, fagosit, inflamasi) dan spesifik (limfosit B & T)",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Perhatikan perbandingan pertahanan nonspesifik (bawaan) dan pertahanan spesifik (adaptif).",
+    "question": "Tentukan apakah pernyataan perbandingan berikut Benar atau Salah!",
+    "options": [
+      "Pertahanan nonspesifik bekerja cepat sejak paparan pertama tetapi tidak membentuk sel memori jangka panjang",
+      "Sel Natural Killer (NK) dan interferon merupakan komponen pertahanan nonspesifik internal dalam melawan sel terinfeksi virus",
+      "Limfosit B dan Limfosit T mengenali epitop antigen spesifik dan membentuk sel memori imunologis"
+    ],
+    "answer": [
+      0,
+      0,
+      0
+    ],
+    "explanation": "Ketiga pernyataan tepat membedakan imunitas nonspesifik dan spesifik.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q115",
+    "indicatorId": "IND-23",
+    "elementId": "EL3",
+    "subElement": "Sistem Imun",
+    "indicatorLabel": "Pertahanan tubuh nonspesifik (barier, fagosit, inflamasi) dan spesifik (limfosit B & T)",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Dalam respons imun spesifik, sel penyaji antigen (APC seperti makrofag dan sel dendritik) mempresentasikan fragmen antigen melalui molekul MHC kepada limfosit.",
+    "question": "Tentukan apakah pernyataan peran limfosit berikut Benar atau Salah!",
+    "options": [
+      "Sel T Helper (CD4⁺) menyekresikan sitokin yang mengaktifkan Limfosit B dan Sel T Sitotoksik",
+      "Sel T Sitotoksik (CD8⁺) membunuh sel inang yang telah terinfeksi virus dengan melepaskan protein perforin dan granzim",
+      "Sel B Plasma berfungsi langsung memakan sel kanker secara fagositosis"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Sel B Plasma berfungsi memproduksi dan menyekresikan antibodi dalam jumlah besar, bukan memakan sel kanker secara fagositosis.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q116",
+    "indicatorId": "IND-24",
+    "elementId": "EL3",
+    "subElement": "Sistem Imun",
+    "indicatorLabel": "Kekebalan aktif-pasif, mekanisme vaksinasi (respons primer-sekunder), dan gangguan imun",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Bayi yang baru lahir memperoleh antibodi IgG melalui transfer plasenta selama dalam kandungan serta antibodi IgA melalui pemberian ASI kolostrum.",
+    "question": "Perlindungan imunologis yang diperoleh bayi dari ibunya tersebut termasuk jenis kekebalan...",
+    "options": [
+      "Pasif alami",
+      "Aktif alami",
+      "Aktif buatan",
+      "Pasif buatan",
+      "Nonspesifik mekanik"
+    ],
+    "answer": 0,
+    "explanation": "Bayi menerima antibodi jadi langsung dari ibu secara alamiah tanpa membuatnya sendiri sehingga disebut kekebalan pasif alami.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q117",
+    "indicatorId": "IND-24",
+    "elementId": "EL3",
+    "subElement": "Sistem Imun",
+    "indicatorLabel": "Kekebalan aktif-pasif, mekanisme vaksinasi (respons primer-sekunder), dan gangguan imun",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Grafik respons imun menunjukkan bahwa setelah penyuntikan vaksin dosis pertama (hari ke-0), antibodi baru terdeteksi pada hari ke-10 dengan kadar puncak 20 unit. Namun, setelah dosis booster kedua diberikan pada hari ke-30, antibodi melonjak drastis hanya dalam 3 hari hingga mencapai puncak 450 unit yang didominasi IgG.",
+    "question": "Pilih SEMUA kesimpulan imunologis yang TEPAT dari grafik tersebut!",
+    "options": [
+      "Lonjakan cepat dan tinggi setelah dosis booster merupakan respons imun sekunder akibat aktivasi sel B memori dan sel T memori",
+      "Sel B memori yang terbentuk pada paparan pertama segera berdiferensiasi menjadi sel plasma penghasil antibodi IgG berafinitas tinggi",
+      "Pada respons primer, tubuh membutuhkan fase lag lebih lama untuk menyeleksi dan memperbanyak klon limfosit spesifik yang masih naif",
+      "Dosis booster bekerja karena vaksin kedua berisi serum antibodi jadi dari hewan",
+      "Kadar antibodi pada respons sekunder bertahan jauh lebih lama dibandingkan respons primer"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Vaksin booster berisi antigen (bukan serum antibodi jadi) yang membangkitkan sel memori hasil imunisasi primer.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q118",
+    "indicatorId": "IND-24",
+    "elementId": "EL3",
+    "subElement": "Sistem Imun",
+    "indicatorLabel": "Kekebalan aktif-pasif, mekanisme vaksinasi (respons primer-sekunder), dan gangguan imun",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Beberapa individu mengalami bersin hebat, gatal-gatal (biduran), hingga sesak napas segera setelah menghirup serbuk sari bunga atau mengonsumsi udang.",
+    "question": "Manakah penjelasan yang BENAR mengenai reaksi alergi (hipersensitivitas tipe I) tersebut?",
+    "options": [
+      "Alergen memicu sel plasma memproduksi antibodi kelas IgE yang menempel pada permukaan sel mast dan basofil",
+      "Pada paparan ulang alergen, ikatan silang alergen pada IgE memicu sel mast melepaskan histamin dalam jumlah besar",
+      "Histamin memicu vasodilatasi, peningkatan sekresi mukus, dan kontraksi otot polos bronkiolus",
+      "Alergi disebabkan oleh rusaknya seluruh sel T Helper akibat infeksi virus HIV",
+      "Antihistamin bekerja menghambat ikatan histamin pada reseptor jaringan sehingga meredakan gejala alergi"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Alergi adalah reaksi imun berlebihan (hipersensitivitas) yang diperantarai IgE dan histamin, bukan imunodefisiensi HIV.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q119",
+    "indicatorId": "IND-24",
+    "elementId": "EL3",
+    "subElement": "Sistem Imun",
+    "indicatorLabel": "Kekebalan aktif-pasif, mekanisme vaksinasi (respons primer-sekunder), dan gangguan imun",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Perhatikan tiga contoh perolehan kekebalan berikut: (1) Sembuh dari penyakit campak; (2) Imunisasi vaksin BCG; (3) Suntikan serum antitetanus (ATS).",
+    "question": "Tentukan apakah jenis kekebalan dan pembentukan sel memorinya berikut Benar atau Salah!",
+    "options": [
+      "Contoh (1) merupakan kekebalan aktif alami dan menghasilkan sel memori seumur hidup",
+      "Contoh (2) merupakan kekebalan aktif buatan yang merangsang pembentukan antibodi dan sel memori",
+      "Contoh (3) merupakan kekebalan pasif buatan yang juga membentuk sel memori permanen untuk 20 tahun"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Suntikan serum ATS adalah kekebalan pasif buatan yang hanya memberikan antibodi sementara tanpa membentuk sel memori.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q120",
+    "indicatorId": "IND-24",
+    "elementId": "EL3",
+    "subElement": "Sistem Imun",
+    "indicatorLabel": "Kekebalan aktif-pasif, mekanisme vaksinasi (respons primer-sekunder), dan gangguan imun",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Penyakit autoimun (seperti Lupus Eritematosus Sistemik / SLE dan Diabetes Melitus Tipe 1) terjadi akibat kegagalan toleransi sistem imun.",
+    "question": "Tentukan apakah pernyataan mengenai penyakit autoimun berikut Benar atau Salah!",
+    "options": [
+      "Pada penyakit autoimun, sistem imun gagal membedakan antigen diri (self) dengan antigen asing sehingga menyerang sel/jaringan tubuh sendiri",
+      "Pada Diabetes Melitus Tipe 1, limfosit T sitotoksik menghancurkan sel beta pulau Langerhans pankreas penghasil insulin",
+      "Penyakit autoimun dapat disembuhkan dengan pemberian vaksin penguat agar antibodi menyerang jaringan lebih cepat"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Penyakit autoimun justru ditangani dengan obat imunosupresan untuk menekan reaksi imun berlebih terhadap jaringan sendiri, bukan diperkuat dengan vaksin.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q121",
+    "indicatorId": "IND-25",
+    "elementId": "EL3",
+    "subElement": "Sistem Reproduksi",
+    "indicatorLabel": "Organ reproduksi pria & wanita, gametogenesis, regulasi hormon siklus menstruasi, dan fertilisasi",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Setelah peristiwa ovulasi pada hari ke-14 siklus menstruasi, oosit sekunder ditangkap oleh fimbriae dan bergerak memasuki saluran telur (tuba fallopi).",
+    "question": "Peristiwa penting yang secara normal berlangsung di sepertiga atas (ampula) tuba fallopi adalah...",
+    "options": [
+      "Fertilisasi (peleburan inti sperma dan ovum membentuk zigot)",
+      "Implantasi embrio blastokista ke dalam lapisan miometrium",
+      "Pembentukan hormon FSH dan LH oleh folikel primer",
+      "Spermatogenesis menghasilkan empat spermatozoa haploid",
+      "Peluruhan lapisan endometrium saat menstruasi"
+    ],
+    "answer": 0,
+    "explanation": "Fertilisasi normal berlangsung di ampula tuba fallopi (oviduk), kemudian zigot membelah sambil menuju uterus untuk implantasi di endometrium.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q122",
+    "indicatorId": "IND-25",
+    "elementId": "EL3",
+    "subElement": "Sistem Reproduksi",
+    "indicatorLabel": "Organ reproduksi pria & wanita, gametogenesis, regulasi hormon siklus menstruasi, dan fertilisasi",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Perhatikan dinamika hormon reproduksi wanita selama siklus menstruasi 28 hari mulai dari hari ke-1 hingga hari ke-28.",
+    "question": "Pilih SEMUA pernyataan yang TEPAT mengenai regulasi hormon pada siklus menstruasi tersebut!",
+    "options": [
+      "Pada fase folikuler (hari 6–13), FSH merangsang pertumbuhan folikel ovarium yang menyekresikan estrogen untuk menebalkan endometrium",
+      "Kadar estrogen yang tinggi menjelang pertengahan siklus memberikan umpan balik positif yang memicu lonjakan LH (LH surge) penyebab ovulasi",
+      "Setelah ovulasi, sisa folikel berubah menjadi korpus luteum yang menyekresikan progesteron dan estrogen pada fase luteal",
+      "Apabila tidak terjadi fertilisasi, korpus luteum berdegenerasi menjadi korpus albikans sehingga progesteron turun dan memicu menstruasi",
+      "Jika terjadi fertilisasi dan implantasi, embrio menghasilkan hormon hCG yang mempertahankan korpus luteum tetap menyekresikan progesteron"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Kelima pernyataan tersebut secara utuh dan akurat menjelaskan regulasi hormon siklus menstruasi hingga awal kehamilan.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q123",
+    "indicatorId": "IND-25",
+    "elementId": "EL3",
+    "subElement": "Sistem Reproduksi",
+    "indicatorLabel": "Organ reproduksi pria & wanita, gametogenesis, regulasi hormon siklus menstruasi, dan fertilisasi",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Perhatikan perbandingan gametogenesis pada pria (spermatogenesis) dan wanita (oogenesis).",
+    "question": "Pilih SEMUA perbedaan yang BENAR antara spermatogenesis dan oogenesis!",
+    "options": [
+      "Satu spermatogonium diploid menghasilkan 4 spermatozoa fungsional, sedangkan satu oogonium diploid menghasilkan 1 ovum fungsional dan badan polar",
+      "Spermatogenesis dimulai saat pubertas secara terus-menerus, sedangkan oogenesis sudah dimulai sejak masa perkembangan janin",
+      "Pembagian sitoplasma pada oogenesis berlangsung tidak merata (asimetris) untuk menyimpan cadangan nutrisi bagi perkembangan awal zigot",
+      "Spermatosit sekunder dan oosit sekunder keduanya bersifat diploid (2n)",
+      "Pada oogenesis, pembelahan Meiosis II baru selesai sepenuhnya apabila oosit sekunder dibuahi oleh sperma"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Spermatosit sekunder dan oosit sekunder sudah melewati Meiosis I (pembelahan reduksi) sehingga keduanya bersifat haploid (n), bukan diploid.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q124",
+    "indicatorId": "IND-25",
+    "elementId": "EL3",
+    "subElement": "Sistem Reproduksi",
+    "indicatorLabel": "Organ reproduksi pria & wanita, gametogenesis, regulasi hormon siklus menstruasi, dan fertilisasi",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Perhatikan struktur dan fungsi organ reproduksi pria: Testis, Epididimis, Vas deferens, dan Vesikula seminalis.",
+    "question": "Tentukan apakah pasangan organ reproduksi pria dan fungsinya berikut Benar atau Salah!",
+    "options": [
+      "Testis — tempat berlangsungnya spermatogenesis di tubulus seminiferus dan produksi hormon testosteron oleh sel Leydig",
+      "Epididimis — tempat pematangan motilitas sperma dan penyimpanan sementara sebelum ejakulasi",
+      "Vesikula seminalis — menghasilkan cairan basa kaya fruktosa sebagai sumber energi ATP bagi pergerakan flagela sperma"
+    ],
+    "answer": [
+      0,
+      0,
+      0
+    ],
+    "explanation": "Ketiga pernyataan mengenai fungsi testis, epididimis, dan vesikula seminalis pada pria tepat.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q125",
+    "indicatorId": "IND-25",
+    "elementId": "EL3",
+    "subElement": "Sistem Reproduksi",
+    "indicatorLabel": "Organ reproduksi pria & wanita, gametogenesis, regulasi hormon siklus menstruasi, dan fertilisasi",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Metode kontrasepsi tubektomi (ligasi tuba fallopi) pada wanita dan vasektomi (pemotongan/pengikatan vas deferens) pada pria merupakan metode kontrasepsi mantap.",
+    "question": "Tentukan apakah dampak fisiologis tubektomi dan vasektomi berikut Benar atau Salah!",
+    "options": [
+      "Tubektomi mencegah pertemuan sel sperma dan oosit sekunder di tuba fallopi tanpa menghentikan produksi estrogen dan progesteron oleh ovarium",
+      "Vasektomi mencegah keluarnya sel sperma ke dalam cairan semen saat ejakulasi tanpa menghentikan produksi hormon testosteron oleh testis",
+      "Setelah menjalani vasektomi, pria tidak lagi menghasilkan cairan semen sama sekali karena kelenjar prostat dan vesikula seminalis ikut diangkat"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Kelenjar prostat dan vesikula seminalis tetap menghasilkan cairan semen; cairan semen pada pria vasektomi hanya tidak mengandung sel sperma.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q126",
+    "indicatorId": "IND-26",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menentukan pertanyaan ilmiah yang relevan dari suatu percobaan sederhana",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Seorang siswa meletakkan empat pot kecambah kacang hijau identik di empat kotak dengan warna filter cahaya berbeda: merah, hijau, biru, dan gelap total selama 7 hari dengan penyiraman air yang sama.",
+    "question": "Pertanyaan ilmiah yang PALING RELEVAN untuk percobaan sederhana tersebut adalah...",
+    "options": [
+      "Bagaimana pengaruh perbedaan spektrum warna cahaya terhadap laju pertambahan tinggi kecambah kacang hijau?",
+      "Mengapa biji kacang hijau memiliki dua keping kotiledon di dalam kulit bijinya?",
+      "Berapa harga jual kecambah kacang hijau di pasar tradisional setiap pagi?",
+      "Apakah jenis tanah berpasir lebih banyak mengandung cacing tanah daripada tanah liat?",
+      "Bagaimana struktur molekul klorofil b pada daun tanaman paku?"
+    ],
+    "answer": 0,
+    "explanation": "Pertanyaan ilmiah percobaan wajib menghubungkan variabel bebas yang dimanipulasi (warna cahaya) dengan variabel terikat yang diukur (pertambahan tinggi kecambah).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q127",
+    "indicatorId": "IND-26",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menentukan pertanyaan ilmiah yang relevan dari suatu percobaan sederhana",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Dalam praktikum osmosis menggunakan potongan kentang berbentuk silinder dengan massa awal seragam (5,0 gram), siswa merendam potongan kentang dalam larutan sukrosa konsentrasi 0%, 5%, 10%, 20%, dan 30% selama 60 menit lalu menimbang massa akhirnya.",
+    "question": "Pilih SEMUA pertanyaan ilmiah yang RELEVAN dan dapat dijawab langsung melalui rancangan percobaan tersebut!",
+    "options": [
+      "Bagaimana pengaruh variasi konsentrasi larutan sukrosa terhadap perubahan massa silinder umbi kentang?",
+      "Pada konsentrasi larutan sukrosa berapakah sel-sel umbi kentang berada dalam kondisi isotonik (massa tetap 5,0 gram)?",
+      "Apakah larutan sukrosa hipertonik (20%–30%) menyebabkan penurunan massa umbi kentang akibat keluarnya air secara osmosis?",
+      "Bagaimana urutan basa nitrogen penyusun gen penyandi enzim amilase pada tanaman kentang?",
+      "Berapa persen kadar vitamin C pada umbi kentang yang direbus selama 30 menit?"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Ketiga pertanyaan pertama langsung menguji hubungan antara konsentrasi larutan sukrosa (variabel bebas) dan perubahan massa osmosis kentang (variabel terikat).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q128",
+    "indicatorId": "IND-26",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menentukan pertanyaan ilmiah yang relevan dari suatu percobaan sederhana",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Siswa mengamati tabung fermentasi berisi ragi roti dan larutan gula pada suhu berbeda (15°C, 30°C, 45°C, dan 70°C) dengan mengukur volume gas yang tertampung pada balon di mulut tabung setiap 10 menit.",
+    "question": "Manakah rumusan pertanyaan ilmiah yang TEPAT berdasarkan rancangan percobaan tersebut?",
+    "options": [
+      "Bagaimana pengaruh variasi suhu inkubasi terhadap volume gas CO₂ yang dihasilkan oleh fermentasi ragi Saccharomyces cerevisiae?",
+      "Pada suhu berapakah aktivitas enzim fermentasi ragi menghasilkan volume gas CO₂ paling optimum?",
+      "Apakah suhu ekstrem 70°C menghentikan produksi gas pada fermentasi ragi akibat denaturasi enzim?",
+      "Mengapa roti tawar yang disimpan di tempat lembap mudah ditumbuhi jamur Rhizopus stolonifer?",
+      "Berapa jumlah kromosom haploid pada sel jamur tiram putih?"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Ketiga rumusan pertama secara spesifik memfokuskan pada pengaruh suhu (variabel bebas) terhadap laju produksi gas CO₂ ragi (variabel terikat).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q129",
+    "indicatorId": "IND-26",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menentukan pertanyaan ilmiah yang relevan dari suatu percobaan sederhana",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Pada percobaan faktor yang memengaruhi frekuensi denyut nadi, siswa mencatat denyut nadi per menit saat duduk tenang, setelah jalan santai 3 menit, dan setelah naik-turun tangga 3 menit.",
+    "question": "Tentukan apakah pertanyaan berikut Relevan atau Tidak Relevan sebagai pertanyaan ilmiah percobaan tersebut!",
+    "options": [
+      "Bagaimana pengaruh peningkatan intensitas aktivitas fisik terhadap frekuensi denyut nadi per menit pada siswa SMA?",
+      "Apakah terdapat perbedaan waktu pemulihan denyut nadi menuju kondisi istirahat antara aktivitas jalan santai dan naik-turun tangga?",
+      "Mengapa golongan darah AB disebut sebagai resipien universal dalam sistem ABO?"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Pertanyaan ketiga membahas penggolongan darah ABO yang sama sekali tidak diuji maupun diukur dalam percobaan denyut nadi tersebut.",
+    "categories": [
+      "Relevan",
+      "Tidak Relevan"
+    ]
+  },
+  {
+    "id": "Q130",
+    "indicatorId": "IND-26",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menentukan pertanyaan ilmiah yang relevan dari suatu percobaan sederhana",
+    "type": "KAT",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Sebuah pertanyaan ilmiah eksperimental yang baik harus dapat diuji secara empiris (testable), terukur, dan memuat hubungan antara variabel bebas dan variabel terikat.",
+    "question": "Tentukan apakah kriteria perumusan pertanyaan ilmiah berikut Benar atau Salah!",
+    "options": [
+      "Pertanyaan ilmiah percobaan harus menyebutkan variabel bebas yang diubah-ubah dan variabel terikat yang diamati",
+      "Pertanyaan yang bersifat opini subjektif seperti \"Bunga manakah yang paling indah baunya?\" bukan merupakan pertanyaan ilmiah eksperimental",
+      "Pertanyaan ilmiah harus dapat dijawab dengan pengumpulan data kuantitatif maupun kualitatif yang objektif"
+    ],
+    "answer": [
+      0,
+      0,
+      0
+    ],
+    "explanation": "Ketiga pernyataan merupakan prinsip dasar dalam merumuskan pertanyaan ilmiah pada metode ilmiah biologi.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q131",
+    "indicatorId": "IND-27",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Merumuskan pertanyaan ilmiah kompleks lintas konsep dan sistem biologi",
+    "type": "PG",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Dalam praktikum terpadu fisiologi manusia, siswa diminta berlari di tempat selama 10 menit di ruangan bersuhu 30°C. Sebelum dan sesudah lari, diukur frekuensi pernapasan, denyut nadi, suhu permukaan kulit, serta volume dan kepekatan urin 1 jam kemudian.",
+    "question": "Rumusan pertanyaan ilmiah kompleks yang PALING TEPAT mengintegrasikan berbagai konsep dan sistem biologi pada praktikum tersebut adalah...",
+    "options": [
+      "Bagaimana mekanisme koordinasi antara peningkatan respirasi seluler otot dengan sistem respirasi, sistem sirkulasi, dan regulasi hormon ADH pada sistem ekskresi dalam menjaga homeostasis tubuh?",
+      "Berapakah jumlah tulang penyusun rangka anggota gerak bawah manusia dewasa?",
+      "Apakah merek sepatu olahraga memengaruhi warna urin setelah berlari selama 10 menit?",
+      "Bagaimana struktur jaringan epitel kubus selapis pada kelenjar tiroid?",
+      "Mengapa otot polos usus bekerja secara tak sadar saat tidur malam?"
+    ],
+    "answer": 0,
+    "explanation": "Rumusan tersebut mengintegrasikan metabolisme sel (respirasi otot), sistem respirasi, sistem sirkulasi, koordinasi neuroendokrin (ADH), dan sistem ekskresi secara utuh.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q132",
+    "indicatorId": "IND-27",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Merumuskan pertanyaan ilmiah kompleks lintas konsep dan sistem biologi",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Sebuah tim praktikum biologi lingkungan mengamati ekosistem kolam sekolah yang menerima limpasan pupuk organik dari kebun sayur. Mereka mengukur kadar nitrat/fosfat air, kelimpahan fitoplankton, kadar oksigen terlarut (DO) siang dan malam hari, serta laju pernapasan operkulum ikan nila di kolam tersebut.",
+    "question": "Pilih SEMUA pertanyaan ilmiah kompleks lintas konsep biologi yang TEPAT dirumuskan dari konteks praktikum tersebut!",
+    "options": [
+      "Bagaimana keterkaitan antara pengayaan nutrien (daur biogeokimia) dan ledakan fitoplankton terhadap fluktuasi kadar O₂ terlarut (fotosintesis vs respirasi) serta respons fisiologis sistem respirasi ikan?",
+      "Bagaimana penurunan kadar DO pada malam hari memengaruhi frekuensi gerakan operkulum ikan dalam mempertahankan suplai oksigen ke sistem sirkulasi?",
+      "Apakah peningkatan biomassa produsen akibat eutrofikasi selalu meningkatkan kelangsungan hidup konsumen tingkat II dalam jaring makanan kolam?",
+      "Berapa jumlah sisik pada gurat sisi ikan nila jantan dibandingkan ikan nila betina?",
+      "Bagaimana struktur molekul pigmen fikosianin pada Cyanobacteria laut dalam?"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Ketiga pertanyaan pertama mengintegrasikan konsep ekosistem (eutrofikasi, daur nutrien), metabolisme (fotosintesis-respirasi), dan fisiologi respirasi-sirkulasi ikan.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q133",
+    "indicatorId": "IND-27",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Merumuskan pertanyaan ilmiah kompleks lintas konsep dan sistem biologi",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Dalam praktikum mikrobiologi-imunologi terapan, siswa menguji efek pemberian berbagai konsentrasi ekstrak bawang putih (allicin) terhadap pertumbuhan bakteri Staphylococcus aureus pada cawan agar sekaligus mengkaji kaitannya dengan struktur dinding sel bakteri dan mekanisme pertahanan tubuh manusia.",
+    "question": "Manakah pertanyaan ilmiah kompleks yang mengintegrasikan berbagai konsep biologi secara tepat?",
+    "options": [
+      "Bagaimana perbedaan struktur dinding sel bakteri Gram positif dan Gram negatif memengaruhi sensitivitasnya terhadap senyawa antibakteri alami serta efektivitas fagositosis makrofag?",
+      "Bagaimana kombinasi kerja senyawa antibakteri eksogen dengan enzim lisozim pertahanan nonspesifik dalam menghambat kolonisasi patogen?",
+      "Apakah penghambatan sintesis peptidoglikan oleh agen antibakteri menurunkan ketahanan osmotik sel bakteri terhadap lisis?",
+      "Bagaimana cara membuat acar bawang putih dengan cuka makan di dapur rumah tangga?",
+      "Berapa luas lahan pertanian bawang putih di Provinsi Jawa Tengah pada tahun 2020?"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Ketiga pertanyaan pertama mengintegrasikan struktur sel bakteri (Gram +/-), biokimia/osmoregulasi sel, dan sistem imun nonspesifik manusia.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q134",
+    "indicatorId": "IND-27",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Merumuskan pertanyaan ilmiah kompleks lintas konsep dan sistem biologi",
+    "type": "KAT",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Konteks praktikum: Siswa menguji dampak konsumsi minuman berenergi tinggi gula dan kafein terhadap perubahan kadar glukosa darah, denyut nadi, tekanan darah, dan volume produksi urin selama 2 jam.",
+    "question": "Tentukan apakah rumusan pertanyaan berikut merupakan Pertanyaan Ilmiah Kompleks Lintas Sistem atau Pertanyaan Sederhana Satu Variabel!",
+    "options": [
+      "Bagaimana integrasi respons sistem endokrin (sekresi insulin), sistem saraf simpatik, dan penghambatan hormon ADH ginjal setelah konsumsi minuman tinggi glukosa dan kafein?",
+      "Bagaimana mekanisme umpan balik negatif pankreas berinteraksi dengan sistem sirkulasi untuk menormalkan osmolaritas plasma setelah beban glukosa tinggi?",
+      "Berapa mililiter volume air di dalam satu botol minuman berenergi?"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Dua pertanyaan pertama memadukan sistem endokrin, saraf, sirkulasi, dan ekskresi secara terpadu; pertanyaan ketiga hanya menanyakan fakta tunggal.",
+    "categories": [
+      "Pertanyaan Ilmiah Kompleks Lintas Sistem",
+      "Pertanyaan Sederhana Satu Variabel"
+    ]
+  },
+  {
+    "id": "Q135",
+    "indicatorId": "IND-27",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Merumuskan pertanyaan ilmiah kompleks lintas konsep dan sistem biologi",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Dalam merumuskan pertanyaan ilmiah kompleks yang mengintegrasikan berbagai sistem biologi berdasarkan suatu fenomena praktikum.",
+    "question": "Tentukan apakah prinsip penyusunan pertanyaan ilmiah kompleks berikut Benar atau Salah!",
+    "options": [
+      "Pertanyaan harus menghubungkan mekanisme tingkat seluler/biokimia dengan respons tingkat organ maupun sistem organ secara kausal",
+      "Pertanyaan harus tetap berpijak pada variabel dan fenomena yang diamati dalam konteks praktikum",
+      "Pertanyaan kompleks sebaiknya menggabungkan istilah-istilah acak yang tidak saling berhubungan agar tampak rumit"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Pertanyaan ilmiah kompleks harus koheren secara konseptual dan relevan dengan konteks penyelidikan, bukan sekadar menumpuk istilah acak.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q136",
+    "indicatorId": "IND-28",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menentukan metode pengumpulan data yang tepat berdasarkan kegiatan observasi",
+    "type": "PG",
+    "difficulty": "Mudah",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Seorang peneliti ingin mengetahui kerapatan dan frekuensi kehadiran berbagai jenis tumbuhan herba penutup tanah di padang rumput taman nasional seluas 5 hektar.",
+    "question": "Metode pengumpulan data observasi lapangan yang PALING TEPAT digunakan adalah...",
+    "options": [
+      "Metode kuadrat (plot/petak contoh) yang diletakkan secara acak atau sistematis di sepanjang garis transek",
+      "Metode penangkapan langsung dengan jaring kabut (mist net) pada malam hari",
+      "Metode wawancara kepada pengunjung taman nasional",
+      "Metode pewarnaan Gram di bawah mikroskop elektron",
+      "Metode kultur jaringan di dalam botol kaca steril"
+    ],
+    "answer": 0,
+    "explanation": "Untuk tumbuhan herba atau vegetasi lantai yang tidak berpindah tempat, metode kuadrat (petak ukur) sepanjang transek merupakan standar baku analisis vegetasi.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q137",
+    "indicatorId": "IND-28",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menentukan metode pengumpulan data yang tepat berdasarkan kegiatan observasi",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Tim peneliti konservasi ingin memperkirakan ukuran populasi kupu-kupu endemik yang aktif terbang di kawasan hutan lindung tanpa membunuh satwa tersebut.",
+    "question": "Pilih SEMUA langkah metode pengumpulan data yang TEPAT untuk tujuan observasi tersebut!",
+    "options": [
+      "Menggunakan metode Capture-Mark-Recapture (tangkap-tandai-lepas kembali) dengan penandaan ringan yang tidak mengganggu terbang kupu-kupu",
+      "Mencatat faktor abiotik seperti suhu udara, kelembapan, dan intensitas cahaya pada saat pencuplikan karena memengaruhi aktivitas terbang serangga",
+      "Melakukan pencuplikan pada jam dan cuaca yang seragam antar hari pengamatan sebagai variabel kontrol",
+      "Menangkap seluruh kupu-kupu lalu mengawetkannya dalam botol sianida sebelum dihitung",
+      "Menghitung rumus estimasi populasi Lincoln-Petersen berdasarkan proporsi individu bertanda pada tangkapan kedua"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Untuk satwa mobil (bergerak aktif) yang dilindungi, metode Capture-Mark-Recapture (CMR) non-destruktif merupakan metode observasi yang paling tepat.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q138",
+    "indicatorId": "IND-28",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menentukan metode pengumpulan data yang tepat berdasarkan kegiatan observasi",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Dalam kegiatan observasi pengaruh intensitas cahaya matahari terhadap ketebalan dan luas daun tanaman mangga pada satu pohon yang sama (daun yang ternaungi di bagian dalam tajuk vs daun yang terpapar matahari penuh di luar tajuk).",
+    "question": "Manakah prosedur pengumpulan data yang PALING TEPAT untuk menjamin validitas hasil observasi?",
+    "options": [
+      "Mengambil sampel daun dengan tingkat kematangan/urutan nodus yang sama (misal daun ke-4 dari pucuk) pada kedua sisi tajuk",
+      "Mengukur intensitas cahaya (lux) di titik pengambilan daun ternaungi dan daun terpapar menggunakan luxmeter",
+      "Mengambil minimal 15–20 helai daun ulangan untuk masing-masing kelompok perlakuan agar data representatif",
+      "Membandingkan daun tua yang sudah menguning di dalam tajuk dengan kuncup daun muda di luar tajuk",
+      "Mengukur luas daun menggunakan kertas milimeter blok atau aplikasi citra daun terkalibrasi serta ketebalannya dengan mikrometer sekrup"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Membandingkan daun tua menguning dengan kuncup daun muda memasukkan variabel pengganggu (umur daun) yang merusak validitas perbandingan.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q139",
+    "indicatorId": "IND-28",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menentukan metode pengumpulan data yang tepat berdasarkan kegiatan observasi",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Pemahaman",
+    "stimulus": "Dalam penelitian biologi lapangan, pemilihan metode sampling harus disesuaikan dengan karakteristik objek pengamatan.",
+    "question": "Tentukan apakah pasangan objek observasi dan metode pengumpulan datanya berikut Tepat atau Tidak Tepat!",
+    "options": [
+      "Komunitas terumbu karang dan ikan karang — metode transek garis (Line Intercept Transect) dan sensus visual bawah air",
+      "Populasi cacing tanah di lapisan serasah hutan — metode hand-sorting pada plot tanah bervolume seragam",
+      "Populasi pohon jati dewasa di hutan produksi — metode jaring serangga ayun (sweep net)"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Pohon jati dewasa diukur menggunakan petak ukur (kuadrat luas seperti 20×20 m) dan pita ukur diameter batang (DBH), bukan sweep net serangga.",
+    "categories": [
+      "Tepat",
+      "Tidak Tepat"
+    ]
+  },
+  {
+    "id": "Q140",
+    "indicatorId": "IND-28",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menentukan metode pengumpulan data yang tepat berdasarkan kegiatan observasi",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penerapan",
+    "stimulus": "Dalam pengamatan kualitas perairan sungai di hulu, tengah, dan hilir, siswa mencatat keberadaan makroinvertebrata bentos (seperti larva capung, cacing Tubifex) sekaligus mengukur pH, suhu, kekeruhan, dan DO.",
+    "question": "Tentukan apakah langkah metode observasi berikut Tepat atau Tidak Tepat!",
+    "options": [
+      "Penggabungan bioindikator (makroinvertebrata) dan parameter fisika-kimia (DO, pH) memberikan gambaran kualitas ekosistem sungai yang lebih komprehensif",
+      "Pengambilan sampel di tiap stasiun sebaiknya dilakukan dengan pengulangan (minimal 3 titik/kali) untuk mengurangi galat acak",
+      "Semua data pengamatan di hulu dan hilir sebaiknya dicampur ke dalam satu wadah agar lebih cepat dianalisis"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Bioindikator + fisika-kimia + replikasi sangat tepat; mencampur sampel antar stasiun merusak informasi perbedaan spasial antara hulu dan hilir.",
+    "categories": [
+      "Tepat",
+      "Tidak Tepat"
+    ]
+  },
+  {
+    "id": "Q141",
+    "indicatorId": "IND-29",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Mengevaluasi kualitas data hasil penelitian dari beberapa eksperimen",
+    "type": "PG",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Dua kelompok siswa menguji efek ekstrak bawang putih terhadap diameter zona hambat E. coli. Kelompok A (n=1 cawan, tanpa kontrol negatif, suhu inkubasi bervariasi 25–38°C) melaporkan zona hambat 18 mm. Kelompok B (n=5 ulangan per konsentrasi, memakai kontrol negatif pelarut aquades = 0 mm dan kontrol positif gentamisin = 22 mm, suhu stabil 37°C) melaporkan rata-rata zona hambat 14,2 ± 0,6 mm.",
+    "question": "Evaluasi kualitas data eksperimen manakah yang PALING TEPAT secara ilmiah?",
+    "options": [
+      "Data Kelompok B jauh lebih valid dan reliabel karena memiliki replikasi memadai, kontrol positif-negatif, serta pengendalian suhu yang konsisten",
+      "Data Kelompok A lebih unggul karena menghasilkan angka zona hambat lebih besar (18 mm)",
+      "Kedua data sama validnya karena sama-sama memakai ekstrak bawang putih",
+      "Data Kelompok B tidak valid karena terdapat standar deviasi ± 0,6 mm",
+      "Kontrol negatif tidak diperlukan dalam uji antibakteri"
+    ],
+    "answer": 0,
+    "explanation": "Kualitas data ilmiah ditentukan oleh validitas internal (kontrol positif & negatif, pengendalian variabel suhu) dan reliabilitas (replikasi n=5 dengan sebaran konsisten), bukan besar kecilnya angka tunggal.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q142",
+    "indicatorId": "IND-29",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Mengevaluasi kualitas data hasil penelitian dari beberapa eksperimen",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Tiga tim praktikum mengukur laju fotosintesis Hydrilla (gelembung/menit) pada jarak lampu 20 cm dengan 4 kali ulangan: Tim 1 (12, 13, 12, 14); Tim 2 (4, 28, 7, 31); Tim 3 (15, 16, 15, 15 — namun lupa mencatat apakah memakai NaHCO₃ atau air keran biasa).",
+    "question": "Pilih SEMUA evaluasi kualitas data yang TEPAT dari hasil ketiga tim tersebut!",
+    "options": [
+      "Data Tim 1 memiliki presisi/reliabilitas tinggi karena variasi antar ulangan sangat kecil",
+      "Data Tim 2 memiliki variabilitas ekstrem yang mengindikasikan galat pengukuran atau variabel kontrol tidak stabil",
+      "Data Tim 3 memiliki keterbatasan validitas/reproduksibilitas karena dokumentasi perlakuan (kontrol NaHCO₃) tidak tercatat jelas",
+      "Variasi besar pada Tim 2 membuktikan bahwa fotosintesis berlangsung secara acak tanpa hukum biologi",
+      "Rata-rata saja tanpa melihat sebaran data (simpangan baku) dapat menyesatkan dalam menilai kualitas eksperimen"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Presisi terlihat dari konsistensi ulangan (Tim 1); sebaran ekstrem (Tim 2) menandakan galat/ketidakstabilan kontrol; pencatatan perlakuan yang hilang (Tim 3) merusak validitas reproduksibilitas.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q143",
+    "indicatorId": "IND-29",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Mengevaluasi kualitas data hasil penelitian dari beberapa eksperimen",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Sebuah artikel daring mengklaim minuman herbal X menyembuhkan hipertensi 100% hanya berdasarkan testimoni 3 orang sukarelawan selama 2 hari tanpa kelompok plasebo, tanpa pengukuran tensimeter terkalibrasi, dan sukarelawan juga tetap meminum obat dokter.",
+    "question": "Kelemahan metodologis manakah yang membuat kualitas data klaim tersebut SANGAT RENDAH?",
+    "options": [
+      "Ukuran sampel terlalu kecil (n=3) dan durasi pengamatan terlalu singkat",
+      "Adanya variabel pengganggu (confounding variable) karena subjek tetap mengonsumsi obat hipertensi dokter",
+      "Tidak adanya kelompok kontrol/plasebo dan tidak menggunakan alat ukur objektif terkalibrasi",
+      "Penggunaan tensimeter terkalibrasi seharusnya memang dihindari pada uji klinis",
+      "Tidak adanya pengacakan (randomisasi) maupun uji statistik"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Sampel terlalu kecil, variabel pengganggu obat dokter, ketiadaan kontrol/plasebo, dan tidak adanya pengukuran objektif terkalibrasi menjadikan data tidak valid sebagai bukti ilmiah.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q144",
+    "indicatorId": "IND-29",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Mengevaluasi kualitas data hasil penelitian dari beberapa eksperimen",
+    "type": "KAT",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Pada pengukuran aktivitas enzim amilase, siswa mendapati satu angka pencilan (outlier) yang sangat jauh berbeda dari 4 ulangan lain, lalu menemukan catatan bahwa pada tabung tersebut stopwatch lupa dimatikan selama 3 menit.",
+    "question": "Tentukan apakah tindakan penanganan kualitas data berikut Tepat atau Tidak Tepat secara etika dan metode ilmiah!",
+    "options": [
+      "Mencatat adanya kesalahan prosedural secara transparan di logbook dan melakukan pengulangan pengukuran pada perlakuan tersebut",
+      "Langsung mengubah angka pencilan secara manual agar sama persis dengan rata-rata tanpa keterangan apa pun",
+      "Mengevaluasi sumber galat sistematis maupun galat acak sebelum menarik kesimpulan akhir"
+    ],
+    "answer": [
+      0,
+      1,
+      0
+    ],
+    "explanation": "Transparansi logbook, evaluasi sumber galat, dan pengulangan sah secara ilmiah; memanipulasi/memalsukan data adalah pelanggaran etika ilmiah berat.",
+    "categories": [
+      "Tepat",
+      "Tidak Tepat"
+    ]
+  },
+  {
+    "id": "Q145",
+    "indicatorId": "IND-29",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Mengevaluasi kualitas data hasil penelitian dari beberapa eksperimen",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Tabel hasil uji kadar glukosa urin menunjukkan bahwa alat uji strip A memberikan hasil positif pada sampel air murni (kontrol negatif), sedangkan alat uji strip B memberikan hasil negatif pada air murni dan positif pada larutan glukosa 2%.",
+    "question": "Tentukan apakah pernyataan evaluasi alat ukur berikut Benar atau Salah!",
+    "options": [
+      "Alat uji strip A mengalami hasil positif palsu (false positive) sehingga validitas datanya meragukan",
+      "Pengujian kontrol negatif dan kontrol positif berfungsi memverifikasi akurasi serta kalibrasi instrumen sebelum mengukur sampel sesungguhnya",
+      "Alat uji strip A tetap layak dipakai asalkan dilakukan 10 kali pengulangan"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Alat yang memberi positif palsu pada air murni memiliki galat sistematis/kerusakan reagen; mengulang 10 kali dengan alat rusak hanya menghasilkan data bias berulang (tidak valid).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q146",
+    "indicatorId": "IND-30",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menghubungkan hasil analisis data eksperimen dengan hipotesis awal",
+    "type": "PG",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Hipotesis awal siswa: \"Semakin tinggi suhu air (dari 10°C hingga 80°C), semakin cepat laju kerja enzim katalase hati ayam.\" Hasil eksperimen menunjukkan tinggi busa: 10°C = 1,2 cm; 25°C = 3,5 cm; 37°C = 6,8 cm; 55°C = 1,5 cm; 80°C = 0 cm.",
+    "question": "Kesimpulan yang PALING TEPAT menghubungkan hasil analisis data dengan hipotesis awal adalah...",
+    "options": [
+      "Hipotesis awal DITOLAK sebagian (tidak sepenuhnya didukung); laju katalase memang meningkat hingga suhu optimum 37°C, namun turun drastis dan berhenti di atas 55–80°C akibat denaturasi protein enzim",
+      "Hipotesis awal DITERIMA SEPENUHNYA karena suhu 37°C lebih tinggi dari 10°C",
+      "Eksperimen gagal total sehingga data 55°C dan 80°C harus dihapus agar hipotesis diterima",
+      "Enzim katalase bekerja paling cepat pada suhu 80°C",
+      "Suhu sama sekali tidak memengaruhi kerja enzim katalase"
+    ],
+    "answer": 0,
+    "explanation": "Data menunjukkan kurva optimum (naik sampai 37°C lalu anjlok hingga 0 cm di 80°C karena denaturasi), sehingga hipotesis linier \"semakin tinggi suhu semakin cepat\" ditolak/perlu direvisi sesuai kurva optimum.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q147",
+    "indicatorId": "IND-30",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menghubungkan hasil analisis data eksperimen dengan hipotesis awal",
+    "type": "MCMA",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Hipotesis awal peneliti: \"Pemberian vaksin dosis booster (dosis ke-2) akan memicu peningkatan kadar antibodi IgG yang lebih cepat dan lebih tinggi dibandingkan dosis pertama.\" Data rata-rata IgG (n=40 subjek): Pasca dosis 1 (hari ke-7 = 5 U/mL, hari ke-14 = 24 U/mL); Pasca booster (hari ke-7 = 180 U/mL, hari ke-14 = 420 U/mL, p < 0,001).",
+    "question": "Pilih SEMUA pernyataan yang TEPAT dalam menghubungkan data tersebut dengan hipotesis awal!",
+    "options": [
+      "Data empiris MENDUKUNG hipotesis awal secara kuat baik dari aspek kecepatan (hari ke-7 sudah 180 U/mL) maupun besaran kadar IgG (17,5 kali lebih tinggi pada hari ke-14)",
+      "Temuan data tersebut selaras dengan teori biologi tentang aktivasi cepat sel Limfosit B Memori pada respons imun sekunder",
+      "Nilai signifikansi p < 0,001 menunjukkan bahwa perbedaan besar tersebut sangat kecil kemungkinannya terjadi karena kebetulan semata",
+      "Hipotesis harus ditolak karena kadar IgG pada hari ke-7 pasca dosis 1 belum mencapai 100 U/mL",
+      "Hasil ini memperkuat dasar ilmiah program imunisasi bertahap (primer dan booster)"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Data mendukung penuh hipotesis awal (lebih cepat & jauh lebih tinggi pada booster), signifikan secara statistik, dan konsisten dengan mekanisme sel memori imunologi.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q148",
+    "indicatorId": "IND-30",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menghubungkan hasil analisis data eksperimen dengan hipotesis awal",
+    "type": "MCMA",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Hipotesis awal siswa: \"Penambahan pupuk cair organik dengan dosis makin tinggi (0 mL, 10 mL, 20 mL, 40 mL, 80 mL per liter) akan selalu meningkatkan pertumbuhan tinggi kecambah kacang hijau.\" Data hari ke-10: 0 mL = 12 cm; 10 mL = 16 cm; 20 mL = 21 cm; 40 mL = 15 cm; 80 mL = 4 cm (akar layu kecokelatan).",
+    "question": "Analisis manakah yang paling tepat untuk menjelaskan hubungan data dengan hipotesis awal?",
+    "options": [
+      "Hipotesis awal tidak sepenuhnya didukung karena pertumbuhan hanya meningkat hingga dosis optimum 20 mL/L lalu menurun pada 40–80 mL/L",
+      "Penurunan drastis pada dosis 80 mL/L dapat dijelaskan secara biologis akibat larutan tanah menjadi hipertonik sehingga akar mengalami plasmolisis/stres osmotik",
+      "Siswa perlu merevisi hipotesis bahwa pupuk cair meningkatkan pertumbuhan hingga batas konsentrasi optimum tertentu",
+      "Data dosis 40 mL dan 80 mL sebaiknya dibuang agar grafik tampak selalu naik",
+      "Hipotesis yang ditolak oleh data valid tetap bernilai ilmiah tinggi karena menghasilkan pemahaman tentang batas toleransi fisiologis"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Data menolak asumsi linier dan mengungkap dosis optimum (20 mL/L) serta toksisitas/stres osmotik pada dosis berlebih. Menolak dan merevisi hipotesis berdasarkan data valid adalah inti metode ilmiah.",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q149",
+    "indicatorId": "IND-30",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menghubungkan hasil analisis data eksperimen dengan hipotesis awal",
+    "type": "KAT",
+    "difficulty": "Sulit",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Hipotesis awal: \"Bakteri Gram positif lebih sensitif terhadap penisilin dibandingkan bakteri Gram negatif.\" Data rata-rata zona hambat cakram penisilin 10 µg (n=6): S. aureus (Gram +) = 24,5 mm; B. subtilis (Gram +) = 21,0 mm; E. coli (Gram -) = 6,2 mm; P. aeruginosa (Gram -) = 0 mm.",
+    "question": "Tentukan apakah kesimpulan penghubungan data dengan hipotesis berikut Benar atau Salah!",
+    "options": [
+      "Hasil analisis data mendukung hipotesis awal karena kedua spesies Gram positif menghasilkan zona hambat jauh lebih lebar dibandingkan kedua spesies Gram negatif",
+      "Perbedaan sensitivitas tersebut konsisten dengan perbedaan struktur membran luar LPS pada Gram negatif yang membatasi penetrasi penisilin",
+      "Data menunjukkan bahwa semua bakteri Gram negatif tidak memiliki dinding sel peptidoglikan sama sekali"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Data kuat mendukung hipotesis awal dan konsisten dengan struktur membran luar LPS. Pernyataan ketiga salah karena Gram negatif TETAP memiliki peptidoglikan (lapisan tipis).",
+    "categories": [
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": "Q150",
+    "indicatorId": "IND-30",
+    "elementId": "EL4",
+    "subElement": "Keterampilan Proses",
+    "indicatorLabel": "Menghubungkan hasil analisis data eksperimen dengan hipotesis awal",
+    "type": "KAT",
+    "difficulty": "Sedang",
+    "cognitiveLevel": "Penalaran",
+    "stimulus": "Hipotesis awal: \"Aktivitas lari 5 menit tidak memengaruhi frekuensi napas maupun denyut nadi.\" Data 15 siswa (rata-rata): Sebelum lari (Nadi 74/mnt, Napas 16/mnt); Sesaat setelah lari (Nadi 138/mnt, Napas 32/mnt).",
+    "question": "Tentukan apakah pernyataan hubungan data dan hipotesis berikut Tepat atau Tidak Tepat!",
+    "options": [
+      "Hipotesis awal (hipotesis nol) DITOLAK karena terjadi peningkatan tajam hampir dua kali lipat pada frekuensi nadi dan pernapasan setelah berlari",
+      "Peningkatan tersebut secara biologis dibutuhkan untuk mempercepat suplai O₂ dan pembuangan CO₂ hasil peningkatan respirasi seluler otot",
+      "Karena hipotesis awal ditolak, maka seluruh data pengukuran denyut nadi dan napas siswa dianggap salah dan tidak dapat dilaporkan"
+    ],
+    "answer": [
+      0,
+      0,
+      1
+    ],
+    "explanation": "Penolakan hipotesis awal (H0) justru menunjukkan adanya efek nyata dari aktivitas fisik terhadap sistem kardiorespirasi; data valid wajib dilaporkan apa adanya.",
+    "categories": [
+      "Tepat",
+      "Tidak Tepat"
+    ]
+  }
+]

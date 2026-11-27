@@ -1,0 +1,125 @@
+[
+  {
+    "id": "CT-01",
+    "indicatorId": "IND-26",
+    "title": "Aktivitas 1: Merumuskan Pertanyaan Ilmiah Percobaan Sederhana",
+    "badge": "Mempertanyakan & Memprediksi",
+    "context": "Seorang siswa meletakkan 3 tabung reaksi berisi 5 mL ekstrak hati ayam segar dan 2 mL H₂O₂ 3%. Tabung 1 ditambah 5 tetes HCl 1M (pH 2), Tabung 2 ditambah 5 tetes aquades (pH 7), dan Tabung 3 ditambah 5 tetes NaOH 1M (pH 11). Hasil pengamatan: Tabung 1 tidak ada gelembung, Tabung 2 menghasilkan busa sangat tinggi dan bara menyala terang, Tabung 3 hanya menghasilkan sedikit gelembung.",
+    "prompt": "Pilih rumusan pertanyaan ilmiah yang PALING tepat untuk percobaan tersebut, lalu tuliskan alasan ilmiah Anda terkait variabel bebas dan variabel terikatnya.",
+    "choices": [
+      "Bagaimana pengaruh variasi derajat keasaman (pH) lingkungan terhadap laju aktivitas enzim katalase pada ekstrak hati ayam?",
+      "Mengapa hati ayam memiliki kandungan zat besi lebih banyak dibandingkan otot dada?",
+      "Berapa suhu didih larutan hidrogen peroksida di laboratorium sekolah?",
+      "Apakah warna larutan HCl memengaruhi nafsu makan ayam petelur?"
+    ],
+    "correctChoice": 0,
+    "rubricKeywords": [
+      "variabel bebas",
+      "pH",
+      "variabel terikat",
+      "katalase",
+      "gelembung",
+      "denaturasi"
+    ],
+    "modelAnswer": "Pertanyaan ilmiah yang tepat wajib menghubungkan variabel bebas yang divariasikan (pH: asam, netral, basa) dengan variabel terikat yang diamati (aktivitas katalase berupa tinggi busa/nyala bara). Pada pH netral (7), konformasi sisi aktif katalase paling optimal."
+  },
+  {
+    "id": "CT-02",
+    "indicatorId": "IND-27",
+    "title": "Aktivitas 2: Pertanyaan Ilmiah Kompleks Lintas Sistem Biologi",
+    "badge": "Integrasi Sistem Biologi",
+    "context": "Dalam praktikum fisiologi terpadu, 10 siswa berlari di treadmill selama 25 menit di ruangan hangat (31°C) tanpa minum. Data yang dicatat meliputi: frekuensi napas (naik 16→34 kali/menit), denyut nadi (naik 72→152 kali/menit), kadar laktat darah kapiler (naik 1,1→5,4 mmol/L), serta volume urin 2 jam berikutnya (turun 60% dan berwarna kuning pekat).",
+    "prompt": "Pilih rumusan pertanyaan ilmiah kompleks yang paling utuh mengintegrasikan seluruh sistem biologi pada praktikum tersebut, lalu uraikan bukti keterkaitan antarsistemnya.",
+    "choices": [
+      "Bagaimana mekanisme koordinasi terpadu antara respirasi seluler otot, sistem respirasi, sistem sirkulasi, dan regulasi hormon ADH pada sistem ekskresi untuk mempertahankan homeostasis pH darah dan cairan tubuh saat olahraga di suhu tinggi?",
+      "Apakah sepatu lari bermerek lebih nyaman digunakan pada treadmill bersuhu 31°C?",
+      "Bagaimana bentuk struktur tulang rawan hialin pada saluran bronkus kanan manusia?",
+      "Apakah warna urin kuning hanya dipengaruhi oleh warna kaus olahraga yang dipakai?"
+    ],
+    "correctChoice": 0,
+    "rubricKeywords": [
+      "homeostasis",
+      "CO2",
+      "pH",
+      "sirkulasi",
+      "respirasi",
+      "ADH",
+      "ekskresi",
+      "laktat"
+    ],
+    "modelAnswer": "Aktivitas otot meningkatkan respirasi aerob & fermentasi asam laktat → CO₂ & H⁺ naik (pH turun) → medula oblongata memicu napas cepat (respirasi) & detak jantung cepat (sirkulasi). Sementara keringat banyak menurunkan cairan plasma → hipofisis melepas ADH → ginjal (ekskresi) menyerap air lebih banyak sehingga urin sedikit dan pekat."
+  },
+  {
+    "id": "CT-03",
+    "indicatorId": "IND-28",
+    "title": "Aktivitas 3: Menentukan Metode Pengumpulan Data Observasi Biologi",
+    "badge": "Merencanakan Penyelidikan",
+    "context": "Tim KIR SMA ingin mengetahui dampak pembuangan limbah cair tahu terhadap keanekaragaman biota air di sepanjang 3 km aliran sungai desa (Zona Hulu sebelum pabrik, Zona Tengah tepat di saluran buangan, dan Zona Hilir 2 km setelah pabrik).",
+    "prompt": "Pilih desain metode pengumpulan data yang PALING tepat dan jelaskan variabel kontrol serta alasan pemilihan indikator biologis-kimiawinya.",
+    "choices": [
+      "Sampling bertingkat di 3 stasiun (Hulu, Tengah, Hilir) masing-masing 3 ulangan titik dengan pengukuran DO, BOD, pH, suhu, serta identifikasi makroinvertebrata bentos (bioindikator) pada waktu dan kedalaman yang seragam",
+      "Mengambil 1 botol air hanya di dekat saluran pabrik lalu mencium baunya tanpa dibandingkan dengan zona hulu",
+      "Menghitung jumlah pohon pisang di tepi jalan raya sekitar desa selama 1 hari",
+      "Mencampurkan sampel air dari hulu, tengah, dan hilir ke satu jeriken besar sebelum diuji pH-nya"
+    ],
+    "correctChoice": 0,
+    "rubricKeywords": [
+      "kontrol",
+      "hulu",
+      "replikasi",
+      "ulangan",
+      "DO",
+      "BOD",
+      "bioindikator"
+    ],
+    "modelAnswer": "Zona Hulu berfungsi sebagai kontrol pembanding alami. Replikasi 3 titik per stasiun mengurangi galat acak. Kombinasi parameter fisika-kimia (DO, BOD, pH) dan bioindikator (makroinvertebrata sensitif vs toleran) menghasilkan bukti ekologis komprehensif."
+  },
+  {
+    "id": "CT-04",
+    "indicatorId": "IND-29",
+    "title": "Aktivitas 4: Mengevaluasi Kualitas Data Multi-Eksperimen",
+    "badge": "Validitas & Reliabilitas Data",
+    "context": "Tiga eksperimen menguji daya hambat ekstrak daun kelor terhadap bakteri Staphylococcus aureus:\n• Eksperimen I: n=1 cawan, tanpa kontrol negatif, inkubasi 12 jam suhu ruang berubah-ubah → zona hambat 16 mm.\n• Eksperimen II: n=5 ulangan, kontrol negatif etanol 70% = 9 mm, ekstrak kelor dalam etanol 70% = 10 mm, suhu 37°C 24 jam.\n• Eksperimen III: n=5 ulangan, kontrol negatif aquades = 0 mm, kontrol positif amoksisilin = 23 mm, ekstrak air kelor = 12,4 ± 0,5 mm, suhu 37°C 24 jam.",
+    "prompt": "Pilih evaluasi kualitas data yang PALING kritis dan jelaskan mengapa pelarut kontrol negatif pada Eksperimen II menjadi kunci penilaian!",
+    "choices": [
+      "Eksperimen III memiliki validitas dan reliabilitas tertinggi; pada Eksperimen II efek hambat 10 mm hampir seluruhnya berasal dari pelarut etanol 70% (9 mm) bukan murni ekstrak kelor; Eksperimen I lemah karena tanpa kontrol dan tanpa replikasi",
+      "Eksperimen I paling terpercaya karena menunjukkan diameter zona hambat paling besar yaitu 16 mm",
+      "Eksperimen II membuktikan ekstrak daun kelor sangat ampuh karena 10 mm lebih besar dari 0 mm",
+      "Ketiga eksperimen sama-sama tidak perlu menggunakan kontrol negatif asalkan memakai bakteri yang sama"
+    ],
+    "correctChoice": 0,
+    "rubricKeywords": [
+      "kontrol negatif",
+      "etanol",
+      "replikasi",
+      "validitas",
+      "reliabilitas",
+      "variabel pengganggu"
+    ],
+    "modelAnswer": "Pada Eksperimen II, kontrol negatif etanol 70% sendiri sudah menghasilkan zona hambat 9 mm (bersifat antibakteri/confounding), sehingga tambahan efek ekstrak hanya 1 mm. Eksperimen III terkontrol sempurna (aquades = 0 mm, kontrol positif jelas, n=5, simpangan kecil)."
+  },
+  {
+    "id": "CT-05",
+    "indicatorId": "IND-30",
+    "title": "Aktivitas 5: Menghubungkan Analisis Data dengan Hipotesis Awal",
+    "badge": "Analisis Data & Kesimpulan",
+    "context": "Hipotesis Awal: \"Peningkatan kadar garam (salinitas) air irigasi dari 0% hingga 4% tidak akan memengaruhi perkecambahan dan pertumbuhan bibit padi lokal.\" Hasil uji 30 benih per perlakuan selama 10 hari: Salinitas 0% (tumbuh 97%, tinggi rata-rata 14,2 cm); Salinitas 1% (tumbuh 80%, tinggi 10,1 cm); Salinitas 2% (tumbuh 43%, tinggi 5,4 cm); Salinitas 4% (tumbuh 3%, tinggi 1,1 cm).",
+    "prompt": "Pilih kesimpulan yang paling tepat menghubungkan data dengan hipotesis awal, lalu jelaskan mekanisme fisiologi sel (osmosis) di balik tren data tersebut!",
+    "choices": [
+      "Hipotesis awal DITOLAK; peningkatan salinitas secara konsisten menekan persentase perkecambahan dan tinggi bibit padi karena lingkungan hipertonik menghambat imbibisi air dan memicu stres osmotik/plasmolisis pada sel akar",
+      "Hipotesis awal DITERIMA karena masih ada 3% benih yang mampu berkecambah pada salinitas 4%",
+      "Data tidak berhubungan dengan hipotesis karena pertumbuhan padi hanya ditentukan oleh fase bulan",
+      "Salinitas 4% terbukti menjadi kondisi paling optimal untuk budidaya padi sawah"
+    ],
+    "correctChoice": 0,
+    "rubricKeywords": [
+      "ditolak",
+      "hipertonik",
+      "osmosis",
+      "plasmolisis",
+      "imbibisi",
+      "salinitas"
+    ],
+    "modelAnswer": "Hipotesis awal (tidak berpengaruh) jelas DITOLAK oleh data penurunan tajam dari 97% (14,2 cm) menjadi 3% (1,1 cm). Secara seluler, kadar garam tinggi menciptakan potensial air rendah (hipertonik) di luar biji/akar sehingga air sulit masuk secara osmosis dan sel kehilangan tekanan turgor."
+  }
+]
